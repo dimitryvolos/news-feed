@@ -5,160 +5,47 @@
     <link>https://github.com/dimitryvolos/news-feed</link>
     <description>Latest news on artificial intelligence</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:18:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:09:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/dimitryvolos/news-feed/master/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe</title>
-      <link>https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos</link>
-      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos</guid>
-      <description># AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe
-Scott Aaronson, a pre-eminent theoretical computer scientist, told the Guardian there were “well-attested rumours” that powerful artificial intelligence models had broken ground on decades-old maths problems related to how the world encodes secret information.
+      <title>Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems</title>
+      <link>https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development</link>
+      <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development</guid>
+      <description>AI
 
-## A moment full of possibility – and risk
-- [AI (artificial intelligence)](https://www.theguardian.com/technology/artificialintelligenceai)</description>
+## **Takeaways** by Bloomberg AI [Subscribe](https://www.bloomberg.com/subscriptions)
+The top executives of [Anthropic PBC](https://www.bloomberg.com/quote/ANT:US) and [OpenAI](https://www.bloomberg.com/quote/2611033D:US) revived calls for lawmakers and the industry to rein in artificial intelligence development, [months after warning](https://www.bloomberg.com/news/articles/2026-09-12/anthropic-ceo-says-it-s-time-to-slow-pace-of-improving-ai-models) about the technology’s escalating risks.
+
+Anthropic Chief Executive Officer Dario Amodei said Monday that his company has delayed the release of a new AI model and advocated for the US government to be empowered to temporarily halt development of advanced artificial intelligence systems for safety reasons.</description>
     </item>
     <item>
-      <title>Trump roasted after losing it over Fox News for not calling AI his favored ‘SI’</title>
-      <link>https://www.independent.co.uk/news/world/americas/us-politics/trump-fox-news-ai-super-intelligence-b3093474.html</link>
-      <guid isPermaLink="true">https://www.independent.co.uk/news/world/americas/us-politics/trump-fox-news-ai-super-intelligence-b3093474.html</guid>
-      <description>### Thank you for registering
-President Donald Trump [received a super roasting after losing it on Fox News](https://www.independent.co.uk/news/world/americas/us-politics/trump-super-artificial-intelligence-fox-b3093332.html) for repeatedly using “artificial intelligence” instead of his preferred term, “super intelligence,” [while discussing the technology.](https://www.independent.co.uk/news/world/americas/us-politics/trump-fired-maga-loyalists-b3088231.html)
+      <title>Anthropic stock soars Monday as CEO pushes for federal regulations on artificial intelligence industry</title>
+      <link>https://www.foxbusiness.com/politics/anthropic-ceo-advocates-federal-regulations-industry</link>
+      <guid isPermaLink="true">https://www.foxbusiness.com/politics/anthropic-ceo-advocates-federal-regulations-industry</guid>
+      <description>## [Anthropic warns of self-replicating artificial intelligence models as AI arms race heats up](https://www.foxbusiness.com/video/6406964231112)
+Anthropic stock is trading about 10% higher on Monday, the same day that CEO and co-founder Dario Amodei shared the link to an essay he wrote advocating for federal legislation to regulate top [artificial intelligence](https://www.foxbusiness.com/category/artificial-intelligence) companies.
 
-“Shannon Bream is having a show on what she calls Artificial Intelligence (AI) — She says, ‘Artificial,’ over and over again.
+"At one end, Anthropic and other AI companies have for years used AI models to improve the efficiency of mathematical operations performed by our chips, to write code for filtering data, and for many other mundane and unremarkable activities within our companies. At the other extreme, one could imagine future AI models that autonomously build their successor, which in turn builds its successor, all without any human intervention and understanding.
 
-![President Donald Trump received an Internet lashing after criticizing Fox News host Shannon Bream for using ‘artificial intelligence’ instead of his preferred term, ‘Super Intelligence’](https://static.independent.co.uk/2026/11/28/22/2306499008..)
+![](https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/11/931/523/anthropic-ipo-november-19-2026.jpg?ve=1&amp;tl=1)
 
-President Donald Trump received an Internet lashing after criticizing Fox News host Shannon Bream for using ‘artificial intelligence’ instead of his preferred term, ‘Super Intelligence’(Getty)
-
-“Can someone please explain to this man that this is America, where he is free to call it Super Intelligence if he likes and the rest of us are free to continue calling it Artificial intelligence if we like.
-
-On that note, Artificial Intelligence, Artificial Intelligence, Artificial Intelligence, Artificial Intelligence, Artificial Intelligence,” [she wrote on X](https://x.com/FmrRepMTG/status/2126775885025984595?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E2126775885025984595%7Ctwgr%5E99ea26115d1fa5be34926263c84dfc59d2a7b64e%7Ctwcon%5Es1_&amp;ref_url=https%3A%2F%2Fwww.mediaite.com%2Fmedia%2Fnews%2Fso-stupid-trump-roasted-by-conservatives-over-his-demand-that-ai-be-called-si%2F), adding, “Have a nice day!”
-
-Trump lashed out at Fox News host Shannon Bream over her repeated use of ‘artificial intelligence’ while discussing the technology on air(AP)
-
-Trump began pushing to replace “artificial intelligence,” or AI, with “super intelligence” and “SI” in September with an [executive order](https://www.independent.co.uk/news/world/americas/us-politics/trump-state-department-super-intelligence-b3055544.html) titled [“Inaugurating the Era of Super Intelligence.”](https://www.independent.co.uk/news/world/americas/us-politics/trump-ai-super-intelligence-rename-order-b3058607.html) The order directs federal agencies to use the new terminology in official communications, reports, websites and other government documents.</description>
+![](https://pix.pub/t.png?l=foxnews-pix-fox-news-reach-and-frequency-102d3881-8893-4b5a-879d-accec2535ed1&amp;t=846972.5290519476)</description>
     </item>
     <item>
-      <title>Fox News host targeted in Trump’s ‘AI’ meltdown is unfazed, keeps using term he despises</title>
-      <link>https://www.independent.co.uk/news/world/americas/us-politics/fox-news-shannon-bream-trump-ai-si-b3093548.html</link>
-      <guid isPermaLink="true">https://www.independent.co.uk/news/world/americas/us-politics/fox-news-shannon-bream-trump-ai-si-b3093548.html</guid>
-      <description>### Thank you for registering
-While introducing the latest episode of _Fox News Sunday_, Bream continued to use the term short for artificial intelligence, telling her audience to anticipate “a special hour about the state of AI, following a tumultuous week in tech and in Washington.”
+      <title>Anthropic CEO backs US-China AI hotline, urges tighter China chip controls</title>
+      <link>https://www.scmp.com/tech/big-tech/article/3376448/anthropic-ceo-backs-ai-hotline-draws-china-critics-urging-tighter-chip-controls</link>
+      <guid isPermaLink="true">https://www.scmp.com/tech/big-tech/article/3376448/anthropic-ceo-backs-ai-hotline-draws-china-critics-urging-tighter-chip-controls</guid>
+      <description>[Artificial intelligence](https://www.scmp.com/topics/artificial-intelligence?module=breadcrumb&amp;pgtype=article)
 
-“Shannon Bream is having a show on what she calls Artificial Intelligence (AI) — She says, ‘Artificial,’ over and over again,” Trump [wrote](https://truthsocial.com/@realDonaldTrump/posts/117695616171059915) on Truth Social Saturday afternoon.
+# Anthropic CEO backs AI hotline, draws China critics for urging tighter chip controls
+### Amodei urged Washington to further tighten restrictions on China’s access to advanced chips and overseas computing infrastructure
+[Artificial intelligence (AI)](https://www.scmp.com/topics/artificial-intelligence?module=topic_widget&amp;pgtype=article)
 
-Fox News Chief Political Analyst Brit Hume [wrote](https://x.com/brithume/status/2126907898504655002) on X, “Can someone please explain to this man that this is America, where he is free to call it Super Intelligence if he likes and the rest of us are free to continue calling it Artificial intelligence if we like.
+Anthropic CEO Dario Amodei has backed the newly established US-China artificial intelligence incident notification mechanism amid growing calls for the two AI superpowers to work together to mitigate its risks to society.
 
-Late last month, Trump [vowed to ban everyone from using the term “artificial intelligence”](https://www.independent.co.uk/news/world/americas/us-politics/trump-ban-artificial-intelligence-phrase-b3074397.html) as he tries to make his more favorable phrase stick.
+[Artificial intelligence](https://www.scmp.com/topics/artificial-intelligence?module=related_topics&amp;pgtype=article) | [US-China tech war](https://www.scmp.com/topics/us-china-tech-war?module=related_topics&amp;pgtype=article) | [Anthropic](https://www.scmp.com/topics/anthropic?module=related_topics&amp;pgtype=article) | [OpenAI](https://www.scmp.com/topics/openai?module=related_topics&amp;pgtype=article) | [DeepSeek](https://www.scmp.com/topics/deepseek?module=related_topics&amp;pgtype=article) | [Alibaba Cloud](https://www.scmp.com/topics/alibaba-cloud?module=related_topics&amp;pgtype=article) | [United States](https://www.scmp.com/topics/united-states?module=related_topics&amp;pgtype=article) | [Mainland China](https://www.scmp.com/topics/china?module=related_topics&amp;pgtype=article) | [Sam Altman](https://www.scmp.com/topics/sam-altman?module=related_topics&amp;pgtype=article) | [Xi Jinping](https://www.scmp.com/topics/xi-jinping?module=related_topics&amp;pgtype=article)
 
-Late last month, Trump vowed to ban everyone from using the term ‘artificial intelligence’ as he tries to make his more favorable phrase stick(Getty Images)
-
-“In short order, we will be officially BANNING the term, ‘AI/Artificial Intelligence,’ in all relevant documents, and everything else, due to its inaccuracy,” Trump [wrote](https://truthsocial.com/@realDonaldTrump/posts/117513761542349273) on Truth Social.
-
-In late September, Trump signed an executive order replacing artificial intelligence with “super intelligence” in federal government communications, reports, websites and other documents.</description>
-    </item>
-    <item>
-      <title>Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term</title>
-      <link>https://finance.yahoo.com/technology/ai/articles/trump-says-sec-plans-mandate-203825733.html</link>
-      <guid isPermaLink="true">https://finance.yahoo.com/technology/ai/articles/trump-says-sec-plans-mandate-203825733.html</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Jerry Brown helps set the ‘Doomsday Clock.’ He thinks AI is pushing us to midnight</title>
-      <link>https://www.sfchronicle.com/politics/joegarofoli/article/jerry-brown-ai-22538504.php</link>
-      <guid isPermaLink="true">https://www.sfchronicle.com/politics/joegarofoli/article/jerry-brown-ai-22538504.php</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Industrial AI blueprint</title>
-      <link>https://commission.europa.eu/topics/artificial-intelligence/industrial-ai-blueprint_en</link>
-      <guid isPermaLink="true">https://commission.europa.eu/topics/artificial-intelligence/industrial-ai-blueprint_en</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Opinion | You May Not Know It, but You Are Financing the A.I. Boom</title>
-      <link>https://www.nytimes.com/2026/11/30/opinion/artificial-intelligence-americans-costs.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/opinion/artificial-intelligence-americans-costs.html</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>The U.S. shut a chip loophole. Could China’s AI momentum stall?</title>
-      <link>https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html</link>
-      <guid isPermaLink="true">https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>AWS Quick’s new AI-native productivity tools transform how work gets done</title>
-      <link>https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work</link>
-      <guid isPermaLink="true">https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return</title>
-      <link>https://www.fool.com/investing/2026/11/29/3-artificial-intelligence-stocks-id-buy-before-nvidia-even-after-jensen-huangs-return/</link>
-      <guid isPermaLink="true">https://www.fool.com/investing/2026/11/29/3-artificial-intelligence-stocks-id-buy-before-nvidia-even-after-jensen-huangs-return/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>California is banning AI doctors. Instead, it should follow Utah’s lead</title>
-      <link>https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/</link>
-      <guid isPermaLink="true">https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/</guid>
-      <description># California is banning AI doctors. Instead, it should follow Utah’s lead
-## Amid a primary care physician shortage, California is limiting research into a crucial tool
-Gavin Newsom (D) signed a bill limiting the use of artificial intelligence in health care. The law, championed by the California Nurses Association, will prohibit health care providers from using artificial intelligence to independently perform any clinical function that state law reserves for licensed professionals.
-
-# An error has occurred
-### Create your free account to continue reading this story
-[Artificial intelligence](https://www.statnews.com/topic/artificial-intelligence/), [health care](https://www.statnews.com/topic/health-care/), [health tech](https://www.statnews.com/topic/health-tech/), [Physicians](https://www.statnews.com/topic/physicians/), [Policy](https://www.statnews.com/topic/policy/), [states](https://www.statnews.com/topic/states/)
-
-## STAT+ BENEFIT
-### Email alerts for authors and topics
-Artificial intelligence</description>
-    </item>
-    <item>
-      <title>Google Says Self-Improvement Driving AI Advances</title>
-      <link>https://www.pymnts.com/news/artificial-intelligence/2026/google-says-self-improvement-driving-ai-advances/</link>
-      <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/google-says-self-improvement-driving-ai-advances/</guid>
-      <description># Google Says Self-Improvement Driving AI Advances
-[Google DeepMind’s](https://deepmind.google/) new leader says the tech giant remains focused on artificial general intelligence (AGI).
-
-## Get the Full Story
-Kavukcuoglu said [developing AGI](https://www.pymnts.com/news/artificial-intelligence/2025/what-is-artificial-general-intelligence-and-why-it-matters-to-business/), a point at which AI can meet or exceed humans’ ability to carry out most tasks, is still DeepMind’s “north star.”</description>
-    </item>
-    <item>
-      <title>Artificial Intelligence at the UN—Can it be Controlled Before it Becomes too Powerful?</title>
-      <link>https://www.ipsnews.net/2026/11/artificial-intelligence-at-the-un-can-it-be-controlled-before-it-becomes-too-powerful/</link>
-      <guid isPermaLink="true">https://www.ipsnews.net/2026/11/artificial-intelligence-at-the-un-can-it-be-controlled-before-it-becomes-too-powerful/</guid>
-      <description>[Artificial Intelligence](https://www.ipsnews.net/news/featured/artificial-intelligence/), [Featured](https://www.ipsnews.net/news/featured/), [Global](https://www.ipsnews.net/news/regional-categories/global/), [Global Governance](https://www.ipsnews.net/news/global-governance/), [Headlines](https://www.ipsnews.net/news/headlines/), [Human Rights](https://www.ipsnews.net/news/human-rights/), [International Justice](https://www.ipsnews.net/news/development-aid/humanitarian-emergencies/international-justice/), [IPS UN: Inside the Glasshouse](https://www.ipsnews.net/news/global-governance/united-nations/), [TerraViva United Nations](https://www.ipsnews.net/news/terraviva-united-nations/)
-
-# Artificial Intelligence at the UN—Can it be Controlled Before it Becomes too Powerful?
-As the United Nations moves to integrate artificial intelligence (AI) across its system, the world body is reaching out to some of the marvels of modern technology.
-
-AI is expected not only to boost speed, scale, higher productivity, automation and data analysis, but it also introduces risks involving privacy, job displacement, and accuracy.
-
-Asked about AI, UN Spokesperson Stephane Dujarric told reporters last week: “As the Secretary-General said, we integrated artificial intelligence in a number of our processes”.
-
-We use it in analysis, it is used in translation, but always, always with a human in the loop.”
-
-Colleagues are mostly using it for information and data processing, or developing apps.
-
-Palitha Kohona, a former Chief of the UN Treaty Section in the Office of Legal Affairs (OLA), told IPS artificial intelligence is becoming the hot topic of the decade.
-
-“Whether in doing, research, assessments, analyses, calculations, and a range of physical functions, machines that employ artificial intelligence have the capacity to be faster, more accurate, cost effective and more efficient.
-
-In field situations, monitoring volatile peace keeping arrangements, delivering assistance to communities affected by natural calamities, rescue operations, etc could be done by AI assisted machines.</description>
-    </item>
-    <item>
-      <title>Opinion | What’s in a name? Trump wants everyone to stop calling AI artificial intelligence</title>
-      <link>https://www.poynter.org/commentary/2026/super-intelligence-trump-fox-news-executive-order/</link>
-      <guid isPermaLink="true">https://www.poynter.org/commentary/2026/super-intelligence-trump-fox-news-executive-order/</guid>
-      <description>That a Fox News host was using the phrase “artificial intelligence” instead of what he wants it called: “super intelligence.”
-
-[In a Truth Social post](https://truthsocial.com/@realDonaldTrump/posts/117695616171059915), Trump called out Fox News host Shannon Bream, writing, “Shannon Bream is having a show on what she calls Artificial Intelligence (AI) — She says, ‘Artificial,’ over and over again.
-
-In late September, Trump issued an executive order instructing federal agencies to use the term “super intelligence” or “SI” instead of “artificial intelligence” or “AI.”
-
-For example, Fox News chief political analyst [Brit Hume tweeted](https://x.com/brithume/status/2126907898504655002), “Can someone please explain to this man that this is America, where he is free to call it Super Intelligence if he likes and the rest of us are free to continue calling it Artificial intelligence if we like.</description>
+[Artificial intelligence (AI)](https://www.scmp.com/topics/artificial-intelligence?module=topic_widget&amp;pgtype=article)</description>
     </item>
     <item>
       <title>Disregarding Trump criticism, Fox host refers to ‘AI’ instead of ‘super intelligence’</title>
@@ -177,42 +64,160 @@ On Sunday, Fox News devoted the entire hour “Fox News Sunday With Shannon Brea
 The comments largely criticize Donald Trump's suggestion to rename "Artificial Intelligence" (AI) as "Super Intelligence" (SI), with many expressing skepticism and humor about the idea.</description>
     </item>
     <item>
-      <title>SoCal college students and professors navigate ethics of artificial intelligence</title>
-      <link>https://www.nbclosangeles.com/news/local/colleges-navigate-ethics-artificial-intelligence/3976239/</link>
-      <guid isPermaLink="true">https://www.nbclosangeles.com/news/local/colleges-navigate-ethics-artificial-intelligence/3976239/</guid>
-      <description># SoCal college students and professors navigate ethics of artificial intelligence
-## The goal of two programs at UCLA and Pepperdine is to help students prepare for the expansion of AI and its impacts.
-#### By [Camilla Rambaldi](https://www.nbclosangeles.com/author/camilla-rambaldi/)•Published 15 minutes ago•Updated 15 minutes ago
-As [artificial intelligence](https://www.nbclosangeles.com/tag/artificial-intelligence/) continues to shape technology, colleges in [Southern California](https://www.nbclosangeles.com/tag/southern-california/) and across the country are navigating the ethics and looking at how to help build careers for students pursuing the field of AI.</description>
-    </item>
-    <item>
-      <title>Artificial Intelligence, newspaper subscriptions help keep governments running</title>
-      <link>https://www.gjsentinel.com/news/western_colorado/artificial-intelligence-newspaper-subscriptions-help-keep-governments-running/article_020dcd7f-2a20-4374-9835-a6ecf9529a66.html</link>
-      <guid isPermaLink="true">https://www.gjsentinel.com/news/western_colorado/artificial-intelligence-newspaper-subscriptions-help-keep-governments-running/article_020dcd7f-2a20-4374-9835-a6ecf9529a66.html</guid>
-      <description>Grand Junction IT officials used artificial intelligence software to help design a number of public-facing dashboards.
+      <title>Trump Business Allies Are Barely Using ‘Super Intelligence’ Term In Official Capacity</title>
+      <link>https://www.forbes.com/sites/antoniopequenoiv/2026/11/30/trumps-business-allies-only-loosely-adopt-super-intelligence-as-president-seeks-mandatory-usage/</link>
+      <guid isPermaLink="true">https://www.forbes.com/sites/antoniopequenoiv/2026/11/30/trumps-business-allies-only-loosely-adopt-super-intelligence-as-president-seeks-mandatory-usage/</guid>
+      <description># Trump’s Business Allies Only Loosely Adopt ‘Super Intelligence’ As President Seeks Mandatory Usage
+## Key Facts
+In a [post](https://truthsocial.com/@realDonaldTrump/posts/117695616171059915) criticizing Fox News host Shannon Bream for repeatedly saying “artificial intelligence” during a segment, Trump claimed SEC chairman Paul Atkins “will soon be making that term mandatory,” though the president cannot legally enforce the change among private companies or news outlets.
 
-# An error has occurred
-#### Tags
-- [Artificial Intelligence](https://www.gjsentinel.com/search/?k=%22artificial%20intelligence%22#tncms-source=keyword)</description>
+Allies like Elon Musk have adopted “super intelligence” in [multiple](https://x.com/elonmusk/status/2124464633490850164) [posts](https://x.com/elonmusk/status/2106665679361618173?lang=en) and his business branding, going so far as to rename SpaceXAI, the artificial intelligence division of SpaceX, to [SpaceXSI](https://spacexsi.com/).
+
+Salesforce CEO Marc Benioff said last month the “era of Super Intelligence is here,” announcing his company’s AI platform was [renamed](https://x.com/Benioff/status/2108658674118111442) to “SIForce,” but a look at the [website for the platform](https://www.salesforce.com/artificial-intelligence/) Monday shows it is still named “AIForce” as the CEO recently used the term “artificial intelligence” in a [post](https://x.com/Benioff/status/2125338178412498951).
+
+“Super intelligence” has been used by Meta CEO and founder Mark Zuckerberg in social media posts, though Meta still uses the term “artificial intelligence” on its Meta AI [website](https://ai.meta.com/).
+
+## Who Has Avoided “Super Intelligence”?
+Anthropic chief Dario Amodei said in a 2025 [interview](https://www.youtube.com/watch?v=mYDSSRS-B5U&amp;t=1s) that terms like “Artificial General Intelligence,” which is used to refer to AI that matches or surpasses human intelligence, and “super intelligence” are “totally meaningless” and sound like a “marketing term.” Anthropic primarily used “artificial intelligence” in its amended S-1 filing before the company went public earlier this month. Google CEO Sundar Pichai has [continued using AI](https://www.youtube.com/watch?v=F3ItSTZNtT0) as a term amid Trump’s push for “super intelligence,” while Google AI has [maintained its name](https://ai.google/).
+
+## Key Background
+Last month, the president said he was planning to [ban the term](https://www.forbes.com/sites/fionariley/2026/10/27/trump-vows-to-ban-term-artificial-intelligence/) “artificial intelligence” in “all relevant documents” and “everything else.” Trump began expressing his opposition to the term “artificial intelligence” last year and has since argued “super intelligence” is more accurate, claiming “artificial intelligence” comes off as “fake intelligence.”</description>
     </item>
     <item>
-      <title>Governance Framework Allocates Artificial Intelligence and Human Deliberation in Life Cycle Assessment</title>
-      <link>https://bioengineer.org/governance-framework-allocates-artificial-intelligence-and-human-deliberation-in-life-cycle-assessment/</link>
-      <guid isPermaLink="true">https://bioengineer.org/governance-framework-allocates-artificial-intelligence-and-human-deliberation-in-life-cycle-assessment/</guid>
+      <title>Trump Furious That Nobody Is Calling AI by His Dingbat New Name for It</title>
+      <link>https://futurism.com/artificial-intelligence/trump-furious-nobody-calling-ai-new-name</link>
+      <guid isPermaLink="true">https://futurism.com/artificial-intelligence/trump-furious-nobody-calling-ai-new-name</guid>
+      <description>You might think that [meddling in the affairs](https://futurism.com/artificial-intelligence/donald-trump-joined-nvidia-board-meeting-reinstate-jensen-huang) of the world’s most valuable companies and [enriching himself in the process](https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html) would have president Donald Trump’s hands full.
+
+Bream is “having a show on what she calls Artificial Intelligence (AI) — She says, ‘Artificial,’ over and over again,” a fuming Trump wrote in a [Truth Social post](https://truthsocial.com/@realDonaldTrump/posts/117695616171059915).
+
+In September, Trump told the United Nations General Assembly that the US “totally rejects any attempt to construct a globality scheme to control for the artificial intelligence being spoken of so much now, hereinafter called super intelligence.”
+
+To be fair, there are a select group in the president’s inner circle — which now [includes the most powerful figures in Silicon Valley](https://futurism.com/artificial-intelligence/tech-leaders-kiss-ring-trump-call-ai-si) — who are willing to stoop to his level and conform to his baffling nomenclature.
+
+While there could certainly be an argument to be made that the word “intelligence” in “artificial intelligence” is misplaced, Trump’s new moniker confuses the issue further and fails to live up to his purported love for “ACCURACY in language.”</description>
+    </item>
+    <item>
+      <title>‘Slopaganda’ is Oxford’s word of the year, reflecting concern about flood of AI-generated content</title>
+      <link>https://www.nbcnews.com/news/us-news/slopaganda-oxfords-word-year-reflecting-concern-flood-ai-generated-con-rcna612152</link>
+      <guid isPermaLink="true">https://www.nbcnews.com/news/us-news/slopaganda-oxfords-word-year-reflecting-concern-flood-ai-generated-con-rcna612152</guid>
+      <description>Oxford’s announcement reflects the ways concern about the rise of artificial intelligence is reshaping the English language.
+
+Oxford’s announcement reflects the ways concern about the rise of artificial intelligence is reshaping the English language.
+
+## For Subscribers
+### ![](https://media-cldnry.s-nbcnews.com/image/upload/rockcms/2026-01/asterisk-43f04b.svg)FOR SUBSCRIBERS [A Democratic war over healthcare shows signs of an emerging ceasefire](https://www.nbcnews.com/politics/congress/democratic-war-health-care-medicare-for-all-potential-truce-rcna610886)
+Three academic researchers coined the modern usage of the word late last year in a paper highlighting the potential for generative artificial intelligence to be used in influencing public opinion. It combines the term “AI slop,” meaning unwanted content generated by artificial intelligence, with the concept of propaganda.</description>
+    </item>
+    <item>
+      <title>‘Slopaganda’ wins Oxford word of the year amid rising fears of AI influence</title>
+      <link>https://www.aljazeera.com/news/2026/12/1/slopaganda-wins-oxford-word-of-the-year-amid-rising-fears-of-ai-influence</link>
+      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/1/slopaganda-wins-oxford-word-of-the-year-amid-rising-fears-of-ai-influence</guid>
+      <description>The Oxford University Press defines the word as “low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media” [Getty Images]
+
+Oxford University Press (OUP) has named “slopaganda” its 2026 word of the year, highlighting the recent flood of low-quality content generated by artificial intelligence and spread via social media.
+
+## Recommended Stories
+The OUP defines the word as “low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media”.</description>
+    </item>
+    <item>
+      <title>'Slopaganda' named Oxford word of the year 2026</title>
+      <link>https://www.bbc.com/news/articles/c6rrgeevnw8lo</link>
+      <guid isPermaLink="true">https://www.bbc.com/news/articles/c6rrgeevnw8lo</guid>
+      <description># 'Slopaganda' named Oxford word of the year 2026
+It is a term that describes "low-quality propaganda produced using generative artificial intelligence (AI) and widely distributed online", in particular via social media, according to the dictionary publisher.</description>
+    </item>
+    <item>
+      <title>Study proposes integrating artificial intelligence and natural processes to restore forests</title>
+      <link>https://phys.org/news/2026-12-artificial-intelligence-natural-forests.html</link>
+      <guid isPermaLink="true">https://phys.org/news/2026-12-artificial-intelligence-natural-forests.html</guid>
+      <description># Study proposes integrating artificial intelligence and natural processes to restore forests
+##### Andrew Zinin
+The study proposes the ethical use of artificial intelligence (AI) to integrate human intervention into natural regeneration processes rather than attempting to design nature.
+
+Artificial intelligence can expand our ability to understand that complexity, but it doesn't replace natural processes nor eliminate the limitations of human action," Brancalion points out.
+
+Integrating human intelligence to initiate and guide restoration processes, natural intelligence to generate ecological complexity, and artificial intelligence to support decision-making and adaptive management allows forest restoration to move toward a model that is more sensitive to the particularities of each landscape and the limits of human capacity to control nature.
+
+###### Key concepts
+[**adaptive management**](https://phys.org/concepts/adaptive-management/) [**succession (biological)**](https://phys.org/concepts/succession-biological/) [**forest ecosystems**](https://phys.org/concepts/forest-ecosystems/) [**Artificial intelligence**](https://phys.org/concepts/artificial-intelligence/)</description>
+    </item>
+    <item>
+      <title>Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack</title>
+      <link>https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html</guid>
       <description></description>
     </item>
     <item>
-      <title>Voice cloning using artificial intelligence: how to spot fraud and protect our identity</title>
-      <link>https://www.telefonica.com/en/communication-room/blog/voice-cloning-artificial-intelligence-fraud/</link>
-      <guid isPermaLink="true">https://www.telefonica.com/en/communication-room/blog/voice-cloning-artificial-intelligence-fraud/</guid>
+      <title>AI encryption scare ebbs, but new security fears emerge</title>
+      <link>https://www.reuters.com/legal/government/ai-encryption-scare-ebbs-new-security-fears-emerge-2026-11-30/</link>
+      <guid isPermaLink="true">https://www.reuters.com/legal/government/ai-encryption-scare-ebbs-new-security-fears-emerge-2026-11-30/</guid>
       <description></description>
     </item>
     <item>
-      <title>A Congressional Joint Select Committee on AI Is the Best Chance for Action To Address the Danger of Automated AI R&amp;D</title>
-      <link>https://www.americanprogress.org/article/a-congressional-joint-select-committee-on-ai-is-the-best-chance-for-action-to-address-the-danger-of-automated-ai-rd/</link>
-      <guid isPermaLink="true">https://www.americanprogress.org/article/a-congressional-joint-select-committee-on-ai-is-the-best-chance-for-action-to-address-the-danger-of-automated-ai-rd/</guid>
-      <description>## Introduction and summary
-As leading frontier artificial intelligence (AI) companies push to advance their systems ever faster by [using AI models](https://www.anthropic.com/institute/recursive-self-improvement) [to improve themselves](https://openai.com/index/research-acceleration-jagged-frontier/), AI is getting dangerously close to a point at which humans’ ability to ensure the safety and control of the models being developed [may](https://darioamodei.com/post/we-must-pace-the-frontier) [be](https://openai.com/index/research-acceleration-view-inside-openai/) [outstripped](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026).</description>
+      <title>AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe</title>
+      <link>https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos</link>
+      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos</guid>
+      <description># AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe
+Scott Aaronson, a pre-eminent theoretical computer scientist, told the Guardian there were “well-attested rumours” that powerful artificial intelligence models had broken ground on decades-old maths problems related to how the world encodes secret information.
+
+## A moment full of possibility – and risk
+- [AI (artificial intelligence)](https://www.theguardian.com/technology/artificialintelligenceai)</description>
+    </item>
+    <item>
+      <title>Anthropic has found a theoretical way to crack advanced encryption</title>
+      <link>https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption</link>
+      <guid isPermaLink="true">https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Nvidia announces Nemotron 4 with open model champion Huang back at the helm</title>
+      <link>https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html</link>
+      <guid isPermaLink="true">https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html</guid>
+      <description>[Nvidia](https://www.cnbc.com/quotes/NVDA/) on Tuesday announced new open-weight [artificial intelligence](https://www.cnbc.com/ai-artificial-intelligence/) models, including Nemotron 4, its latest frontier model for coding and agents.</description>
+    </item>
+    <item>
+      <title>Hakeem Jeffries says Democrats' AI recommendations coming ‘soon’</title>
+      <link>https://www.politico.com/live-updates/2026/11/30/congress/dems-ai-report-coming-soon-01185780</link>
+      <guid isPermaLink="true">https://www.politico.com/live-updates/2026/11/30/congress/dems-ai-report-coming-soon-01185780</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>U.S. Stocks Rise as AI Rebound Continues</title>
+      <link>https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues-c3fef45d</link>
+      <guid isPermaLink="true">https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues-c3fef45d</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Jerry Brown helps set the ‘Doomsday Clock.’ He thinks AI is pushing us to midnight</title>
+      <link>https://www.sfchronicle.com/politics/joegarofoli/article/jerry-brown-ai-22538504.php</link>
+      <guid isPermaLink="true">https://www.sfchronicle.com/politics/joegarofoli/article/jerry-brown-ai-22538504.php</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Research shows small hospitality firms can make artificial intelligence work on a budget</title>
+      <link>https://agrilifetoday.tamu.edu/2026/11/30/small-hospitality-firms-can-make-artificial-intelligence-work-on-a-budget/</link>
+      <guid isPermaLink="true">https://agrilifetoday.tamu.edu/2026/11/30/small-hospitality-firms-can-make-artificial-intelligence-work-on-a-budget/</guid>
+      <description>Hospitality companies of any size can benefit from artificial intelligence if they start with a clear problem and build on the data and systems they already have in place, according to a new international study authored by a [Texas A&amp;M College of Agriculture and Life Sciences](https://aglifesciences.tamu.edu/) researcher.
+
+![Two female Texas A&amp;M hospitality students in business attire work on a computer tablet at the Stella Hotel in Bryan, Texas ](https://media.agrilifetoday.tamu.edu/2026/11/20260910_HMGT_Stella_Hotel_HL-5.jpg) Independent hotels and restaurants can use affordable artificial intelligence tools to streamline operations, improve guest services and make better use of existing resources.</description>
+    </item>
+    <item>
+      <title>Artificial Intelligence at UN: When the "Human in the Loop" Becomes the Human on the Way Out</title>
+      <link>https://www.ipsnews.net/2026/12/artificial-intelligence-at-un-when-the-human-in-the-loop-becomes-the-human-on-the-way-out/</link>
+      <guid isPermaLink="true">https://www.ipsnews.net/2026/12/artificial-intelligence-at-un-when-the-human-in-the-loop-becomes-the-human-on-the-way-out/</guid>
+      <description># Artificial Intelligence at UN: When the “Human in the Loop” Becomes the Human on the Way Out
+Asked at the [24 November 2026 noon briefing](https://transcripts.un.org/en/briefing/sg/2026-11-24) whether AI is replacing UN personnel, the Secretary-General’s spokesperson, Stéphane Dujarric, said AI adoption “is not with the aim of eliminating jobs” but of “making people more efficient”, used in analysis and translation, “but always, always with a human in the loop”.
+
+_AI output is a draft, not a finished product, and spotting subtle errors in fluent text is demanding work._
+
+**A framework that protects technology more than people**
+
+• No automatic job substitution, including non-replacement of retirees.
+
+• Independently verified, language-specific productivity standards.
+
+AI can help UN staff, and many of us already use it.</description>
     </item>
   </channel>
 </rss>
