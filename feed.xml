@@ -5,7 +5,7 @@
     <link>https://github.com/dimitryvolos/news-feed</link>
     <description>Latest news on artificial intelligence</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 22:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:31:17 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/dimitryvolos/news-feed/master/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Can Artificial Intelligence Teach Reading? At Alpha School, Answer Could Be Yes</title>
@@ -26,38 +26,24 @@
       <title>After cutting staff, Ed Department will use AI to screen civil rights cases</title>
       <link>https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence</link>
       <guid isPermaLink="true">https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence</guid>
-      <description># Trump administration turns to AI to screen civil rights complaints
+      <description># After cutting staff, Ed Department will use AI to screen civil rights cases
+Now, the Trump administration is quietly laying the groundwork for families' civil rights complaints to be reviewed by artificial intelligence.
+
 ### "More spending, less civil rights work"
 - [Artificial Intelligence](https://www.npr.org/tags/133775819/artificial-intelligence)</description>
     </item>
     <item>
-      <title>Maryland declares state of emergency as apparent AI-linked attack shuts some states’ unemployment systems</title>
-      <link>https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk</link>
-      <guid isPermaLink="true">https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk</guid>
-      <description></description>
+      <title>'Safety needs to catch up': Microsoft president urges action on AI risks</title>
+      <link>https://www.pbs.org/newshour/show/safety-needs-to-catch-up-microsoft-president-urges-action-on-ai-risks</link>
+      <guid isPermaLink="true">https://www.pbs.org/newshour/show/safety-needs-to-catch-up-microsoft-president-urges-action-on-ai-risks</guid>
+      <description># 'Safety needs to catch up': Microsoft president urges action on AI risks
+Microsoft President Brad Smith issued a warning that artificial intelligence is "slipping beyond our control."</description>
     </item>
     <item>
-      <title>Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates</title>
-      <link>https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html</link>
-      <guid isPermaLink="true">https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html</guid>
-      <description>- Bill Gates told CNBC’s Andrew Ross Sorkin that he’s warning folks in Washington, D.C., about cybersecurity risks brought on by increasingly sophisticated artificial intelligence models.
-
-Bill Gates foresees cyberattacks on a weekly basis in the next year as hackers tap increasingly sophisticated artificial intelligence models, the [Microsoft](https://www.cnbc.com/quotes/MSFT/) co-founder told Andrew Ross Sorkin on CNBC’s “Squawk Box.”</description>
-    </item>
-    <item>
-      <title>Boris Cherny: Here’s Where I Think A.I. Is Headed</title>
+      <title>I Built Claude Code. Here’s Where I Think A.I. Is Headed.</title>
       <link>https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html</guid>
       <description></description>
-    </item>
-    <item>
-      <title>Congress asks for billions for NSA after encryption threat briefings</title>
-      <link>https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043</link>
-      <guid isPermaLink="true">https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043</guid>
-      <description># Congress asks for billions for NSA after encryption threat briefings
-Lawmakers on Capitol Hill left classified briefings on artificial intelligence and its ability to crack encryption so rattled that they pushed to add billions more in funding for the National Security Administration, according to two lawmakers with direct knowledge of the effort.
-
-Anthropic said Tuesday it is [banning its most advanced artificial intelligence models](https://claude.com/changelog/cyber-safeguards-cryptanalysis) from being used to crack widely used encryption algorithms.</description>
     </item>
     <item>
       <title>Who is Time Person of The Year Dario Amodei?</title>
@@ -73,24 +59,74 @@ The American artificial intelligence company which created the AI assistant Clau
 [Artificial intelligence](https://www.bbc.com/news/topics/ce1qrvleleqt)</description>
     </item>
     <item>
-      <title>AI is top challenge for law firms in 2027, new report says​</title>
-      <link>https://www.reuters.com/legal/government/ai-is-top-challenge-law-firms-2027-new-report-says-2026-12-10/</link>
-      <guid isPermaLink="true">https://www.reuters.com/legal/government/ai-is-top-challenge-law-firms-2027-new-report-says-2026-12-10/</guid>
+      <title>Anthropic Raises AI Catastrophe Risk Concerns Over Model 7</title>
+      <link>https://gizmodo.com/anthropics-ai-doomsday-clock-just-ticked-a-little-closer-to-midnight-2000851851</link>
+      <guid isPermaLink="true">https://gizmodo.com/anthropics-ai-doomsday-clock-just-ticked-a-little-closer-to-midnight-2000851851</guid>
+      <description>[Artificial Intelligence](https://gizmodo.com/tech/artificial-intelligence)
+
+# Anthropic’s AI Doomsday Clock Just Ticked a Little Closer to Midnight
+Anthropic’s entire marketing scheme has for years been based on the implication that it’s the only company in the world that can be trusted to safely build artificial general intelligence, or AGI.
+
+## Related Articles
+[Artificial Intelligence](https://gizmodo.com/tech/artificial-intelligence)[Matt Novak](https://gizmodo.com/author/mattnovak)
+
+[Artificial Intelligence](https://gizmodo.com/tech/artificial-intelligence)[Tom McKay](https://gizmodo.com/author/tom_mckay)
+
+[Artificial Intelligence](https://gizmodo.com/tech/artificial-intelligence)[Tom McKay](https://gizmodo.com/author/tom_mckay)
+
+[Artificial Intelligence](https://gizmodo.com/tech/artificial-intelligence)[Webb Wright](https://gizmodo.com/author/wwright)</description>
+    </item>
+    <item>
+      <title>Dario Amodei Says He Consults With His Horse to Make Important Decisions for Anthropic</title>
+      <link>https://futurism.com/artificial-intelligence/dario-amodei-horse-advice</link>
+      <guid isPermaLink="true">https://futurism.com/artificial-intelligence/dario-amodei-horse-advice</guid>
       <description></description>
     </item>
     <item>
-      <title>AI Bust Would Hit Dollar Harder Than Dot-Com, Deutsche Bank Says</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-10/deutsche-bank-says-dollar-faces-faster-drop-on-ai-than-dot-com</link>
-      <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-10/deutsche-bank-says-dollar-faces-faster-drop-on-ai-than-dot-com</guid>
-      <description></description>
+      <title>Maryland declares state of emergency as apparent AI-linked attack shuts some states’ unemployment systems</title>
+      <link>https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk</link>
+      <guid isPermaLink="true">https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk</guid>
+      <description># Maryland declares state of emergency as apparent AI-linked attack shuts some states’ unemployment systems
+## ‘We need to be prepared’
+The attacks come amid [increasing alarm](https://www.cnn.com/2026/12/03/business/encryption-threat-post-quantum-computing-intl) about how the rapidly expanding capabilities of artificial intelligence could be harnessed for theft and invasion of privacy.
+
+[Related article\
+\
+\
+![The ChatGPT, Gemini, Claude, Meta AI, Grok, Perplexity, DeepSeek, Qwen and Kimi artificial intelligence app icons are seen grouped in an Artificial Intelligence folder on a phone screen.](https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2290627401.jpg?c=16x9&amp;q=h_720,w_1280,c_fill/w_256)\
+\
+The ChatGPT, Gemini, Claude, Meta AI, Grok, Perplexity, DeepSeek, Qwen and Kimi artificial intelligence app icons are seen grouped in an Artificial Intelligence folder on a phone screen.\
+\
+Matteo Della Torre/NurPhoto/Getty Images\
+\
+‘Do not ignore this’: World’s biggest tech, AI firms urge adoption of advanced encryption\
+\
+5 min read](https://edition.cnn.com/2026/12/03/business/encryption-threat-post-quantum-computing-intl)</description>
     </item>
     <item>
-      <title>What Pilots Learned from Autopilot Could Change How Doctors Use Artificial Intelligence</title>
-      <link>https://bidmc.org/news-stories/all-news-stories/news/2026/12/doctors-ai-endoscopy-lessons-from-autopilot</link>
-      <guid isPermaLink="true">https://bidmc.org/news-stories/all-news-stories/news/2026/12/doctors-ai-endoscopy-lessons-from-autopilot</guid>
-      <description># What Pilots Learned from Autopilot Could Change How Doctors Use Artificial Intelligence
-## I'd like to...
-[![Get Care icon](https://bidmc.org/-/media/icons/task-icons/icon-get-care.svg)**Get Care**](https://bidmc.org/patients-visitors/get-care) [![Find a Doctor icon](https://bidmc.org/-/media/icons/task-icons/icon-find-a-doc.svg)**Find a Doctor**](https://findadoc.bidmc.org/) [![Pay a Bill icon](https://bidmc.org/-/media/icons/task-icons/icon-pay-a-bill.svg)**Pay a Bill**](https://bidmc.org/patients-visitors/billing-financial-services/bill-pay) [![Patient Portal icon](https://bidmc.org/-/media/icons/task-icons/icon-patient-portal.svg)**Go to Patient Portal**](https://mychart.bilh.org/MyChart-BILH/Authentication/Login?) [![Medical Records Icon](https://bidmc.org/-/media/icons/task-icons/icon-medical-records.svg)**Get Medical Records**](https://bidmc.org/patients-visitors/medical-records) [![Careers icon](https://bidmc.org/-/media/icons/task-icons/icon-briefcase.svg)**Search Careers**](https://jobs.bilh.org/bidmc)</description>
+      <title>Texas Grid Delays 18 AI Projects, Adding to Data Center Concerns</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit</link>
+      <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit</guid>
+      <description># Texas Grid Delays 18 AI Projects, Adding to Data Center Concerns
+## **Takeaways** by Bloomberg AI [Subscribe](https://www.bloomberg.com/subscriptions)
+### For you
+[Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold![](https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iz2ZOFIp02AU/v0/100x-1.jpg)](https://www.bloomberg.com/news/articles/2026-12-11/goldman-eyes-junior-banker-hiring-cuts-as-ai-savings-take-hold) [Principal Cyberattack Causes 401(k) Blackout at Amex, Others![](https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iPDfBBt0Ctmg/v1/100x-1.jpg)](https://www.bloomberg.com/news/articles/2026-12-10/principal-security-incident-forces-blackouts-at-amex-mccormick) [Trump’s Net Worth Drops by More Than $100 Million in 2026 Low![](https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i.bBFvwCas4k/v1/100x-1.jpg)](https://www.bloomberg.com/news/articles/2026-12-08/trump-s-net-worth-drops-by-more-than-100-million-in-2026-low) [Huang’s Chip Controls Turn Nvidia Into World’s AI Gatekeeper![](https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i.Kxq4HebLB4/v0/100x-1.jpg)](https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership)</description>
+    </item>
+    <item>
+      <title>White House weighs new industry-backed AI safety group</title>
+      <link>https://www.politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240</link>
+      <guid isPermaLink="true">https://www.politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240</guid>
+      <description># White House weighs new industry-backed AI safety group
+In an emailed comment to POLITICO, an administration official said the White House frequently engages with industry to strengthen America’s cybersecurity in the era of artificial intelligence, and added that several of the proposal’s suggestions have already been implemented as part of the earlier accord.
+
+Lawmakers on Capitol Hill left briefings on artificial intelligence and its ability to crack encryption so rattled that they pushed to add billions more in funding for the National Security Administration, according to two lawmakers with direct knowledge of the effort.</description>
+    </item>
+    <item>
+      <title>Facing U.S. restrictions, Beijing’s AI sector turns to a familiar label: Made in China</title>
+      <link>https://www.nbcnews.com/world/china/china-artificial-intelligence-race-us-nvidia-jensen-huang-alice-spy-rcna614062</link>
+      <guid isPermaLink="true">https://www.nbcnews.com/world/china/china-artificial-intelligence-race-us-nvidia-jensen-huang-alice-spy-rcna614062</guid>
+      <description># Facing U.S. restrictions, Beijing’s AI sector turns to a familiar label: Made in China
+![](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMjAiIHZpZXdCb3g9IjAgMCAxNiAyMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE1LjgzMyAyMEw3LjkxNjk5IDEyLjI2NTZMMCAyMFYwSDE1LjgzM1YyMFoiIGZpbGw9IiMyQTJBMkEiLz4KPC9zdmc+Cg==)![Save hover state](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHZpZXdCb3g9IjAgMCAyMCAyMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwLjQyNzkgMTEuNjg4OUw5Ljk5MTcxIDExLjI2NzdMOS41NTM4OCAxMS42ODcyTDIuNTA1NDMgMTguNDM5N1YwLjYzMDQzNUgxNy40OTQ2VjE4LjUxMTlMMTAuNDI3OSAxMS42ODg5WiIgZmlsbD0iIzdDNEU5RiIgZmlsbC1vcGFjaXR5PSIwLjMiIHN0cm9rZT0iIzdDNEU5RiIgc3Ryb2tlLXdpZHRoPSIxLjI2MDg3Ii8+Cjwvc3ZnPgo=)![](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMjAiIHZpZXdCb3g9IjAgMCAxNiAyMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xNS44MzMzIDE5Ljk5OThWMEgwVjIwTDcuOTE2NzcgMTIuMjY1NEwxNS44MzMzIDE5Ljk5OThaTTAuOTU2NTk0IDE3Ljc0MzdMNy45MTY3NyAxMC45NDM3TDE0Ljg3NjcgMTcuNzQzNVYwLjkzNDU3N0gwLjk1NjU5NFYxNy43NDM3WiIgZmlsbD0iIzJBMkEyQSIvPgo8L3N2Zz4K)Savewith a NBCUniversal Profile</description>
     </item>
     <item>
       <title>What Can You Do with an Artificial Intelligence Degree? Career Opportunities Beyond the Hype</title>
@@ -106,6 +142,14 @@ You learn how machines learn from raw data to handle tasks that once required hu
 Keiser University’s AI program has you build AI models yourself, culminating in an artificial intelligence capstone.</description>
     </item>
     <item>
+      <title>What Pilots Learned from Autopilot Could Change How Doctors Use Artificial Intelligence</title>
+      <link>https://bidmc.org/news-stories/all-news-stories/news/2026/12/doctors-ai-endoscopy-lessons-from-autopilot</link>
+      <guid isPermaLink="true">https://bidmc.org/news-stories/all-news-stories/news/2026/12/doctors-ai-endoscopy-lessons-from-autopilot</guid>
+      <description># What Pilots Learned from Autopilot Could Change How Doctors Use Artificial Intelligence
+## I'd like to...
+[![Get Care icon](https://bidmc.org/-/media/icons/task-icons/icon-get-care.svg)**Get Care**](https://bidmc.org/patients-visitors/get-care) [![Find a Doctor icon](https://bidmc.org/-/media/icons/task-icons/icon-find-a-doc.svg)**Find a Doctor**](https://findadoc.bidmc.org/) [![Pay a Bill icon](https://bidmc.org/-/media/icons/task-icons/icon-pay-a-bill.svg)**Pay a Bill**](https://bidmc.org/patients-visitors/billing-financial-services/bill-pay) [![Patient Portal icon](https://bidmc.org/-/media/icons/task-icons/icon-patient-portal.svg)**Go to Patient Portal**](https://mychart.bilh.org/MyChart-BILH/Authentication/Login?) [![Medical Records Icon](https://bidmc.org/-/media/icons/task-icons/icon-medical-records.svg)**Get Medical Records**](https://bidmc.org/patients-visitors/medical-records) [![Careers icon](https://bidmc.org/-/media/icons/task-icons/icon-briefcase.svg)**Search Careers**](https://jobs.bilh.org/bidmc)</description>
+    </item>
+    <item>
       <title>Artificial Intelligence and the Ethics of Self-Study</title>
       <link>https://www.cpajournal.com/2026/12/11/artificial-intelligence-and-the-ethics-of-self-study-2/</link>
       <guid isPermaLink="true">https://www.cpajournal.com/2026/12/11/artificial-intelligence-and-the-ethics-of-self-study-2/</guid>
@@ -115,13 +159,10 @@ Keiser University’s AI program has you build AI models yourself, culminating i
 As artificial intelligence (AI) technology advances at a rapid pace, its implications for professional fields such as accounting are increasingly profound (R.</description>
     </item>
     <item>
-      <title>Five key points for using artificial intelligence on dairy farms</title>
-      <link>https://www.michiganfarmnews.com/about/news-media/five-key-points-using-artificial-intelligence-dairy-farms</link>
-      <guid isPermaLink="true">https://www.michiganfarmnews.com/about/news-media/five-key-points-using-artificial-intelligence-dairy-farms</guid>
-      <description># Five key points for using artificial intelligence on dairy farms
-Artificial intelligence on dairy farms can be a valuable tool for creating decision support tools, bilingual protocols and educational materials.
-
-Despite those limitations, AI can be a valuable tool for creating decision support tools, bilingual protocols and educational materials.</description>
+      <title>Agents of Change: The Current State of Artificial Intelligence Policy</title>
+      <link>https://judiciary.house.gov/committee-activity/hearings/agents-change-current-state-artificial-intelligence-policy</link>
+      <guid isPermaLink="true">https://judiciary.house.gov/committee-activity/hearings/agents-change-current-state-artificial-intelligence-policy</guid>
+      <description></description>
     </item>
     <item>
       <title>Artificial intelligence talks a good game, but it has nothing to lose</title>
@@ -140,70 +181,62 @@ It’s that nothing is at stake in their speech.
 It was not saved at all. Athens chose fluency over accountability and ran right over those standing in the way.</description>
     </item>
     <item>
-      <title>Agents of Change: The Current State of Artificial Intelligence Policy</title>
-      <link>https://judiciary.house.gov/committee-activity/hearings/agents-change-current-state-artificial-intelligence-policy</link>
-      <guid isPermaLink="true">https://judiciary.house.gov/committee-activity/hearings/agents-change-current-state-artificial-intelligence-policy</guid>
-      <description></description>
+      <title>Five key points for using artificial intelligence on dairy farms</title>
+      <link>https://www.michiganfarmnews.com/about/news-media/five-key-points-using-artificial-intelligence-dairy-farms</link>
+      <guid isPermaLink="true">https://www.michiganfarmnews.com/about/news-media/five-key-points-using-artificial-intelligence-dairy-farms</guid>
+      <description># Five key points for using artificial intelligence on dairy farms
+Artificial intelligence on dairy farms can be a valuable tool for creating decision support tools, bilingual protocols and educational materials.
+
+Despite those limitations, AI can be a valuable tool for creating decision support tools, bilingual protocols and educational materials.</description>
     </item>
     <item>
-      <title>AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says</title>
-      <link>https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e</link>
-      <guid isPermaLink="true">https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e</guid>
-      <description>[Artificial Intelligence](https://apnews.com/hub/artificial-intelligence) [Social Media](https://apnews.com/hub/social-media)
+      <title>C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027?</title>
+      <link>https://www.nasdaq.com/articles/c3ai-vs-uipath-which-artificial-intelligence-stock-better-buy-2027</link>
+      <guid isPermaLink="true">https://www.nasdaq.com/articles/c3ai-vs-uipath-which-artificial-intelligence-stock-better-buy-2027</guid>
+      <description># C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027?
+## Latest Articles
+### Key PointsC3.ai offers a purpose-built enterprise AI platform with deep ties to defense, government and energy customers.
+Key PointsC3.ai offers a purpose-built enterprise AI platform with deep ties to defense, government and energy customers.
 
-[Artificial Intelligence](https://apnews.com/hub/artificial-intelligence) [Social Media](https://apnews.com/hub/social-media)
-
-# AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says
-## AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says
-[Artificial intelligence](https://apnews.com/hub/artificial-intelligence) attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Press on Wednesday.</description>
+3 hours ago</description>
     </item>
     <item>
-      <title>Virginia governor proposes new artificial intelligence regulations</title>
-      <link>https://www.scworld.com/brief/virginia-governor-proposes-new-artificial-intelligence-regulations</link>
-      <guid isPermaLink="true">https://www.scworld.com/brief/virginia-governor-proposes-new-artificial-intelligence-regulations</guid>
-      <description># Virginia governor proposes new artificial intelligence regulations
+      <title>California governor issues executive order to regulate advanced artificial intelligence</title>
+      <link>https://www.scworld.com/brief/california-governor-issues-executive-order-to-regulate-advanced-artificial-intelligence</link>
+      <guid isPermaLink="true">https://www.scworld.com/brief/california-governor-issues-executive-order-to-regulate-advanced-artificial-intelligence</guid>
+      <description># California governor issues executive order to regulate advanced artificial intelligence
+December 11, 2026
+
 Share
 
-![](https://www.scworld.com/api/thumbor-proxy?width=1920&amp;src=https%3A%2F%2Ffiles.cyberriskalliance.com%2Fwp-content%2Fuploads%2F2026%2F12%2FAdobeStock_2125947003-1-scaled.jpeg)
+[By SCStaff](https://www.scworld.com/contributor/sc-staff)
 
-Abigail Spanberger is proposing a series of artificial intelligence regulations targeting how companies develop and use AI, including new restrictions on workplace surveillance, consumer pricing, and potentially dangerous AI models, Statescoop reports.
+(Adobe Stock)
 
-The legislative package, announced Thursday ahead of the 2027 session, would grant the governor authority to restrict computing power for AI models deemed dangerous during a declared state of emergency. The proposal leverages Virginia's status as a major hub for data centers, which handle roughly 70% of global internet traffic.
+Gavin Newsom is directing state agencies to implement new safety restrictions on advanced artificial intelligence systems, including emergency shutdown procedures and enhanced cybersecurity measures, based on information published by Statescoop.
 
-Furthermore, the plan prohibits using surveillance data to determine employee wages or engage in predatory consumer pricing. It also restricts algorithm-driven gambling promotions and allows victims of deepfakes to sue for damages. The proposal builds upon the existing Data Center Accountability Framework and a statewide task force focused on workforce displacement and cybersecurity.
+The executive order mandates that state agencies develop metrics to track recursive self-improvement in AI models and establish clear guidelines for containing potentially dangerous systems. A primary focus involves replacing outdated encryption methods with standards capable of resisting threats from quantum computing and AI-assisted cyberattacks. Additionally, the order directs the state to update hiring practices to recruit technical experts capable of evaluating AI risks. These directives align with proposed legislation, including the AI Safety Standards, Uniform Review and Enforcement Act, which seeks to grant officials greater authority to monitor frontier AI developers. These efforts reflect a broader push to ensure that rapid technological innovation does not outpace the government's ability to protect critical infrastructure and public safety.
 
 ### An In-Depth Guide to AI
+Get essential knowledge and practical strategies to use AI to better your security program.
+
 [Learn More](https://www.scworld.com/hub-artificial-intelligence)
 
+![SC Staff](https://www.scworld.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscm-person.0g0p3_.9sj9if.png&amp;w=1920&amp;q=75)
+
 ### Related
+Reported by Silicon Angle. Artificial intelligence stocks faced significant pressure this week as investors reacted to Federal Reserve interest rate hikes and growing concerns regarding the sustainability of high-cost data center and graphics processing unit infrastructure.
+
+In a report by The Register, GitLab is facing scrutiny for embedding hidden instructions within its software that direct AI agents to prioritize specific tools.
+
 [AI/ML](https://www.scworld.com/topic/aiml)
 
+Securing autonomous AI consists of more than just setting policies or approving applications.
+
 ### Get daily email updates
-You can skip this ad in 5 seconds
+Subscribe
 
-##### Cookies
-Accept cookies</description>
-    </item>
-    <item>
-      <title>Florida Supreme Court cites artificial intelligence in need for new judges</title>
-      <link>https://www.sun-sentinel.com/2026/12/11/florida-supreme-court-cites-artificial-intelligence-in-need-for-new-judges/</link>
-      <guid isPermaLink="true">https://www.sun-sentinel.com/2026/12/11/florida-supreme-court-cites-artificial-intelligence-in-need-for-new-judges/</guid>
-      <description># Florida Supreme Court cites artificial intelligence in need for new judges
-### Share this:
-###### What is article sharing?
-TALLAHASSEE — Artificial intelligence may be making it easier for lawyers to research cases and file lengthy briefs, but it’s putting more strain on judges, according to the Florida Supreme Court.
-
-In doing so, the bench cited the growing use of artificial intelligence by lawyers as contributing to the workload for judges.
-
-“A significant new factor emerged this year: the effect of generative artificial intelligence (AI) on judicial workload,” states the opinion from Chief Justice John Couriel, which was supported unanimously by the rest of the court.
-
-Couriel added that many chief judges of lower courts reported AI tools made it easier and faster for parties in cases to produce lengthy filings — and in increased numbers.</description>
-    </item>
-    <item>
-      <title>Towards Artificial Intelligence in the Service of the Common Good</title>
-      <link>https://www.counterpunch.org/2026/12/11/towards-artificial-intelligence-in-the-service-of-the-common-good/</link>
-      <guid isPermaLink="true">https://www.counterpunch.org/2026/12/11/towards-artificial-intelligence-in-the-service-of-the-common-good/</guid>
-      <description></description>
+You can skip this ad in 5 seconds</description>
     </item>
   </channel>
 </rss>
