@@ -5,7 +5,7 @@
     <link>https://github.com/dimitryvolos/news-feed</link>
     <description>Latest news on artificial intelligence</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:53:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:40:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/dimitryvolos/news-feed/master/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Altman wants safety rules to follow AI models from the start</title>
@@ -42,7 +42,16 @@ Though much recent scrutiny has focused on the ways that [AI](https://www.the-in
       <title>Safeguarding journalism requires critical AI literacy</title>
       <link>https://techxplore.com/news/2026-12-safeguarding-journalism-requires-critical-ai.html</link>
       <guid isPermaLink="true">https://techxplore.com/news/2026-12-safeguarding-journalism-requires-critical-ai.html</guid>
-      <description></description>
+      <description># Safeguarding journalism requires critical AI literacy
+## From critical AI literacy to assemblage transparency
+##### [Andrew Zinin](https://sciencex.com/help/editorial-team/andrew-zinin/)
+[![](https://scx1.b-cdn.net/csz/news/tmb/2026/pocket-sized-paradigm.jpg)**AI model generates 3D measurements with smartphone camera, blazing a trail toward faster, cheaper manufacturing**\
+\
+7 hours ago](https://techxplore.com/news/2026-12-ai-generates-3d-smartphone-camera.html) [![](https://scx1.b-cdn.net/csz/news/tmb/2026/kyon-the-italian-insti.jpg)**Italy's Kyon robot switches between feet and wheels with disaster response in mind**\
+\
+7 hours ago](https://techxplore.com/news/2026-12-italy-kyon-robot-feet-wheels.html) [![](https://scx1.b-cdn.net/csz/news/tmb/2026/new-route-to-a-key-ind-1.jpg)**UV light helps make formaldehyde—with a hydrogen bonus**\
+\
+7 hours ago](https://techxplore.com/news/2026-12-uv-formaldehyde-hydrogen-bonus.html)</description>
     </item>
     <item>
       <title>Point at which humans can no longer keep pace with AI has begun, Anthropic says</title>
@@ -90,7 +99,8 @@ President Donald Trump said he and Chinese President Xi Jinping will discuss pot
       <title>Trump open to AI guardrails, but only with China as other leaders voice concerns</title>
       <link>https://www.yahoo.com/news/politics/articles/trump-open-ai-guardrails-only-000928589.html</link>
       <guid isPermaLink="true">https://www.yahoo.com/news/politics/articles/trump-open-ai-guardrails-only-000928589.html</guid>
-      <description></description>
+      <description># Trump open to AI guardrails, but only with China as other leaders voice concerns
+US President Donald Trump said Washington could agree to guardrails on artificial intelligence if Beijing does too, as he held a dinner with Chinese President Xi Jinping after the G20 summit on Tuesday.</description>
     </item>
     <item>
       <title>Warner, Rounds seek AI expertise for Commerce</title>
@@ -156,7 +166,9 @@ The company's application-specific integrated circuits (ASICs) -- custom AI chip
       <title>Democrats Fight Internal War Over Regulating Artificial Intelligence</title>
       <link>https://www.washingtonsun.com/congress/democrats-struggle-artificial-intelligence-plan-legislation-committee</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/congress/democrats-struggle-artificial-intelligence-plan-legislation-committee</guid>
-      <description></description>
+      <description># Democrats Fight Internal War Over Regulating Artificial Intelligence
+## Welcome back!
+- [Sign in with Google](https://login.washingtonsun.com/authorize?response_type=code&amp;client_id=BsJqHls3ghWib5lAWLApDYWVpMMiyew6&amp;connection=google-oauth2&amp;redirect_uri=https%3A%2F%2Fwww.washingtonsun.com%2Faji%2Fauth%2Flogin&amp;state=eyJhZGRpdGlvbmFsRGF0YSI6eyJzb2NpYWxMb2dpbk1ldGhvZCI6Imdvb2dsZSJ9LCJwcm9wZXJ0eUlkIjoiMDAwMDAxOGQtMWQ5MC1kZTc3LWExZWYtOWY5ZmE4MmIwMDAwIiwic291cmNlUmVkaXJlY3RVcmwiOiJodHRwczovL3d3dy53YXNoaW5ndG9uc3VuLmNvbS9jb25ncmVzcy9kZW1vY3JhdHMtc3RydWdnbGUtYXJ0aWZpY2lhbC1pbnRlbGxpZ2VuY2UtcGxhbi1sZWdpc2xhdGlvbi1jb21taXR0ZWUiLCJzb2NpYWxMb2dpbk1ldGhvZCI6Imdvb2dsZSJ9)</description>
     </item>
     <item>
       <title>Can Artificial Intelligence Make Education More Human?</title>
