@@ -5,127 +5,98 @@
     <link>https://github.com/dimitryvolos/news-feed</link>
     <description>Latest news on artificial intelligence</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:40:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:20:14 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/dimitryvolos/news-feed/master/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Altman wants safety rules to follow AI models from the start</title>
-      <link>https://www.politico.com/news/2026/12/15/sam-altman-says-federal-ai-safety-plan-should-target-model-development-01211674</link>
-      <guid isPermaLink="true">https://www.politico.com/news/2026/12/15/sam-altman-says-federal-ai-safety-plan-should-target-model-development-01211674</guid>
-      <description># Altman wants safety rules to follow AI models from the start
-OpenAI CEO Sam Altman and President Greg Brockman are pitching Congress and the Trump administration Tuesday on a plan to regulate artificial intelligence.</description>
-    </item>
-    <item>
-      <title>OpenAI gives major warning about a new threat from artificial intelligence</title>
-      <link>https://www.independent.co.uk/tech/openai-ai-artificial-intelligence-warning-chatgpt-b3103254.html</link>
-      <guid isPermaLink="true">https://www.independent.co.uk/tech/openai-ai-artificial-intelligence-warning-chatgpt-b3103254.html</guid>
-      <description># OpenAI gives major warning about a new threat from artificial intelligence
-## Bookmark popover
-[OpenAI](https://www.the-independent.com/topic/openai) has given a major new warning about the dangers of artificial intelligence.
+      <title>Four US states sue American, Chinese AI giants, demand independent safety oversight</title>
+      <link>https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/</link>
+      <guid isPermaLink="true">https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/</guid>
+      <description># Four US states sue American, Chinese AI giants, demand independent safety oversight
+Item 2 of 2 The words "AI Artificial Intelligence" and a keyboard are shown in this illustration created on October 19, 2026.
 
-Though much recent scrutiny has focused on the ways that [AI](https://www.the-independent.com/topic/ai) firms such as OpenAI could be opening up security risks and other dangers, the company has pointed out the growing threat that the tools could undermine important human capacities.</description>
+**[2/2]** The words "AI Artificial Intelligence" and a keyboard are shown in this illustration created on October 19, 2026.</description>
     </item>
     <item>
-      <title>President Trump opens door to AI regulation as OpenAI pushes for new federal agency</title>
-      <link>https://www.wbaltv.com/article/trump-ai-regulation-openai-pushes-new-federal-agency/74713153</link>
-      <guid isPermaLink="true">https://www.wbaltv.com/article/trump-ai-regulation-openai-pushes-new-federal-agency/74713153</guid>
+      <title>States Sue A.I. Companies Over ‘Ultrahazardous Activity’</title>
+      <link>https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html</guid>
       <description></description>
     </item>
     <item>
-      <title>Artificial intelligence for peer review</title>
-      <link>https://www.nature.com/articles/s43588-026-01085-8</link>
-      <guid isPermaLink="true">https://www.nature.com/articles/s43588-026-01085-8</guid>
-      <description># Artificial intelligence for peer review
-## About this article
-[![Check for updates. Verify currency and authenticity via CrossMark](data:image/svg+xml;base64,PHN2ZyBoZWlnaHQ9IjgxIiB3aWR0aD0iNTciIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGcgZmlsbD0ibm9uZSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJtMTcuMzUgMzUuNDUgMjEuMy0xNC4ydi0xNy4wM2gtMjEuMyIgZmlsbD0iIzk4OTg5OCIvPjxwYXRoIGQ9Im0zOC42NSAzNS40NS0yMS4zLTE0LjJ2LTE3LjAzaDIxLjMiIGZpbGw9IiM3NDc0NzQiLz48cGF0aCBkPSJtMjggLjVjLTEyLjk4IDAtMjMuNSAxMC41Mi0yMy41IDIzLjVzMTAuNTIgMjMuNSAyMy41IDIzLjUgMjMuNS0xMC41MiAyMy41LTIzLjVjMC02LjIzLTIuNDgtMTIuMjEtNi44OC0xNi42Mi00LjQxLTQuNC0xMC4zOS02Ljg4LTE2LjYyLTYuODh6bTAgNDEuMjVjLTkuOCAwLTE3Ljc1LTcuOTUtMTcuNzUtMTcuNzVzNy45NS0xNy43NSAxNy43NS0xNy43NSAxNy43NSA3Ljk1IDE3Ljc1IDE3Ljc1YzAgNC43MS0xLjg3IDkuMjItNS4yIDEyLjU1cy03Ljg0IDUuMi0xMi41NSA1LjJ6IiBmaWxsPSIjNTM1MzUzIi8+PHBhdGggZD0ibTQxIDM2Yy01LjgxIDYuMjMtMTUuMjMgNy40NS0yMi40MyAyLjktNy4yMS00LjU1LTEwLjE2LTEzLjU3LTcuMDMtMjEuNWwtNC45Mi0zLjExYy00Ljk1IDEwLjctMS4xOSAyMy40MiA4Ljc4IDI5LjcxIDkuOTcgNi4zIDIzLjA3IDQuMjIgMzAuNi00Ljg2eiIgZmlsbD0iIzljOWM5YyIvPjxwYXRoIGQ9Im0uMiA1OC40NWMwLS43NS4xMS0xLjQyLjMzLTIuMDFzLjUyLTEuMDkuOTEtMS41Yy4zOC0uNDEuODMtLjczIDEuMzQtLjk0LjUxLS4yMiAxLjA2LS4zMiAxLjY1LS4zMi41NiAwIDEuMDYuMTEgMS41MS4zNS40NC4yMy44MS41IDEuMS44MWwtLjkxIDEuMDFjLS4yNC0uMjQtLjQ5LS40Mi0uNzUtLjU2LS4yNy0uMTMtLjU4LS4yLS45My0uMi0uMzkgMC0uNzMuMDgtMS4wNS4yMy0uMzEuMTYtLjU4LjM3LS44MS42Ni0uMjMuMjgtLjQxLjYzLS41MyAxLjA0LS4xMy40MS0uMTkuODgtLjE5IDEuMzkgMCAxLjA0LjIzIDEuODYuNjggMi40N...</description>
+      <title>States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks</title>
+      <link>https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic</link>
+      <guid isPermaLink="true">https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic</guid>
+      <description># States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks
+#### STATES SUE AI COMPANIES OVER SAFETY
+![ In this photo illustration, the app icons for ChatGPT, Meta’s Muse and Anthropic’s Claude are displayed in a folder labeled “Artificial Intelligence” on a smartphone screen ](https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6960x4640+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2Fe5%2F4f90f29749b6a7ba71f22b230aa1%2Fgettyimages-2296543622.jpg)</description>
     </item>
     <item>
-      <title>Safeguarding journalism requires critical AI literacy</title>
-      <link>https://techxplore.com/news/2026-12-safeguarding-journalism-requires-critical-ai.html</link>
-      <guid isPermaLink="true">https://techxplore.com/news/2026-12-safeguarding-journalism-requires-critical-ai.html</guid>
-      <description># Safeguarding journalism requires critical AI literacy
-## From critical AI literacy to assemblage transparency
-##### [Andrew Zinin](https://sciencex.com/help/editorial-team/andrew-zinin/)
-[![](https://scx1.b-cdn.net/csz/news/tmb/2026/pocket-sized-paradigm.jpg)**AI model generates 3D measurements with smartphone camera, blazing a trail toward faster, cheaper manufacturing**\
-\
-7 hours ago](https://techxplore.com/news/2026-12-ai-generates-3d-smartphone-camera.html) [![](https://scx1.b-cdn.net/csz/news/tmb/2026/kyon-the-italian-insti.jpg)**Italy's Kyon robot switches between feet and wheels with disaster response in mind**\
-\
-7 hours ago](https://techxplore.com/news/2026-12-italy-kyon-robot-feet-wheels.html) [![](https://scx1.b-cdn.net/csz/news/tmb/2026/new-route-to-a-key-ind-1.jpg)**UV light helps make formaldehyde—with a hydrogen bonus**\
-\
-7 hours ago](https://techxplore.com/news/2026-12-uv-formaldehyde-hydrogen-bonus.html)</description>
-    </item>
-    <item>
-      <title>Point at which humans can no longer keep pace with AI has begun, Anthropic says</title>
-      <link>https://www.bbc.com/news/articles/cq1436k00yvlo</link>
-      <guid isPermaLink="true">https://www.bbc.com/news/articles/cq1436k00yvlo</guid>
-      <description># Point at which humans can no longer keep pace with AI has begun, Anthropic says
-"AI is certainly doing things that humans do not understand and that has been the case for years," said author and broadcaster Dr Stephanie Hare.
+      <title>Artificial intelligence drives divergent emission futures</title>
+      <link>https://www.nature.com/articles/s41558-026-02793-9</link>
+      <guid isPermaLink="true">https://www.nature.com/articles/s41558-026-02793-9</guid>
+      <description># Artificial intelligence drives divergent emission futures
+## Main
+The use of artificial intelligence (AI) has increased dramatically in recent years[1](https://www.nature.com/articles/s41558-026-02793-9#ref-CR1), [2](https://www.nature.com/articles/s41558-026-02793-9#ref-CR2).
 
+We follow the IDEA protocol, designed to minimize individual overconfidence and collective groupthink while facilitating information exchange between experts[45](https://www.nature.com/articles/s41558-026-02793-9#ref-CR45).</description>
+    </item>
+    <item>
+      <title>How Hackers Are Stealing Your Deepest Secrets</title>
+      <link>https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Principal CEO: Signs ‘AI was involved’ in cyberattack</title>
+      <link>https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html</link>
+      <guid isPermaLink="true">https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html</guid>
+      <description>- An artificial intelligence cyberattack led to the roughly 12-day outage at Principal Financial Group, one of the country’s largest 401(k) providers, the company told CNBC on Wednesday.
+
+# An error has occurred
+An artificial intelligence cyberattack led to the roughly [12-day outage](https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html) at [Principal Financial Group](https://www.cnbc.com/quotes/PFG/), one of the country’s largest [401(k)](https://www.cnbc.com/401k/) providers, the company told CNBC on Wednesday.</description>
+    </item>
+    <item>
+      <title>Warner plans to challenge Iran war, address AI concerns as Senate Intel chair</title>
+      <link>https://www.politico.com/live-updates/2026/12/16/congress/warner-senate-intel-iran-ai-01216322</link>
+      <guid isPermaLink="true">https://www.politico.com/live-updates/2026/12/16/congress/warner-senate-intel-iran-ai-01216322</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.</title>
+      <link>https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Google says it will let schools turn off its AI features following a $1B settlement</title>
+      <link>https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27</link>
+      <guid isPermaLink="true">https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27</guid>
+      <description>[Artificial Intelligence](https://apnews.com/hub/artificial-intelligence) [Social Media](https://apnews.com/hub/social-media)
+
+[Artificial Intelligence](https://apnews.com/hub/artificial-intelligence) [Social Media](https://apnews.com/hub/social-media)
+
+# Google says it will let schools turn off its AI features following a $1B settlement
+Google said Wednesday it will let [schools turn off artificial intelligence features](https://apnews.com/article/ai-schools-classroom-students-google-7ba4219e505db1c11d672f6eefe7155a) in its search engine following a $1 billion settlement with the Federal Trade Commission, which accused the tech giant of deceptively integrating AI into software used widely by children.</description>
+    </item>
+    <item>
+      <title>Google to pay record $1bn over 'pushing' AI tools on children and schools</title>
+      <link>https://www.bbc.com/news/articles/cr782p8756ggo</link>
+      <guid isPermaLink="true">https://www.bbc.com/news/articles/cr782p8756ggo</guid>
+      <description># Google to pay record $1bn over 'pushing' AI tools on children and schools
 [Artificial intelligence](https://www.bbc.com/news/topics/ce1qrvleleqt)</description>
     </item>
     <item>
-      <title>AI could help prevent rheumatoid arthritis before the pain begins</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261213004652.htm</link>
-      <guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/12/261213004652.htm</guid>
-      <description># AI could help prevent rheumatoid arthritis before the pain begins
-Artificial intelligence could help scientists make sense of this enormous volume of information.
-
-One promising approach is machine learning, a branch of artificial intelligence that uses computational models to recognize patterns and relationships within large datasets.
-
-- [RELATED TERMS](https://www.sciencedaily.com/releases/2026/12/261213004652.htm#)  - [Arthritis](https://www.sciencedaily.com/terms/arthritis.htm)
-  - [Artificial intelligence](https://www.sciencedaily.com/terms/artificial_intelligence.htm)
-
-## Explore More
-21, 2023  The introduction of artificial intelligence is a significant part of the digital transformation bringing challenges and changes to the job descriptions among management.
-
-June 7, 2023  An international research team has developed an artificial intelligence (AI)-based model that uses genetic information to predict an individual's risk of developing Alzheimer's disease (AD) ...</description>
+      <title>Meta planned to scan and destroy books to train AI systems, documents show</title>
+      <link>https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show</link>
+      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show</guid>
+      <description># Meta planned to scan and destroy books to train AI systems, documents show
+## A moment full of possibility – and risk
+- [AI (artificial intelligence)](https://www.theguardian.com/technology/artificialintelligenceai)</description>
     </item>
     <item>
-      <title>Trump, Xi and Europeans differ over global AI rules</title>
-      <link>https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/</guid>
-      <description># Trump, Xi and Europeans differ over global AI rules
-## XI PITCHES BEIJING-LED FRAMEWORK
-"Be it artificial intelligence or superintelligence, it must remain people-centered, keep ​making advances, and be used for good," ​Xi said.</description>
-    </item>
-    <item>
-      <title>Trump, Xi to Discuss AI Safety as G20 Leaders Warn of Risks</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-15/trump-xi-to-discuss-ai-guardrails-as-g20-leaders-warn-of-risks</link>
-      <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-15/trump-xi-to-discuss-ai-guardrails-as-g20-leaders-warn-of-risks</guid>
-      <description># Trump, Xi to Discuss AI Safety as G20 Leaders Warn of Risks
-## **Takeaways** by Bloomberg AI [Subscribe](https://www.bloomberg.com/subscriptions)
-President Donald Trump said he and Chinese President Xi Jinping will discuss potential “guardrails” on artificial intelligence, signaling a renewed push by the world’s two leading AI powers to address the technology’s safety.</description>
-    </item>
-    <item>
-      <title>Trump open to AI guardrails, but only with China as other leaders voice concerns</title>
-      <link>https://www.yahoo.com/news/politics/articles/trump-open-ai-guardrails-only-000928589.html</link>
-      <guid isPermaLink="true">https://www.yahoo.com/news/politics/articles/trump-open-ai-guardrails-only-000928589.html</guid>
-      <description># Trump open to AI guardrails, but only with China as other leaders voice concerns
-US President Donald Trump said Washington could agree to guardrails on artificial intelligence if Beijing does too, as he held a dinner with Chinese President Xi Jinping after the G20 summit on Tuesday.</description>
-    </item>
-    <item>
-      <title>Warner, Rounds seek AI expertise for Commerce</title>
-      <link>https://www.politico.com/live-updates/2026/12/15/congress/ai-bill-nist-expertise-01211911</link>
-      <guid isPermaLink="true">https://www.politico.com/live-updates/2026/12/15/congress/ai-bill-nist-expertise-01211911</guid>
-      <description>## [Altman wants safety rules to follow AI models from the start](https://www.politico.com/news/2026/12/15/sam-altman-says-federal-ai-safety-plan-should-target-model-development-01211674)
-OpenAI CEO Sam Altman and President Greg Brockman are pitching Congress and the Trump administration Tuesday on a plan to regulate artificial intelligence.</description>
-    </item>
-    <item>
-      <title>AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?</title>
-      <link>https://finance.yahoo.com/technology/ai/articles/amd-vs-broadcom-artificial-intelligence-010102120.html</link>
-      <guid isPermaLink="true">https://finance.yahoo.com/technology/ai/articles/amd-vs-broadcom-artificial-intelligence-010102120.html</guid>
-      <description># Why AMD Could Be a Top AI Stock for 2027
-[Artificial intelligence (AI) stocks](https://www.fool.com/investing/stock-market/market-sectors/information-technology/ai-stocks/?utm_source=yahoo-host-full&amp;utm_medium=feed&amp;utm_campaign=article&amp;referring_guid=a8e7de1f-449b-469a-a2f1-49d0e3afa829) have fallen since October amid concerns that companies are overspending on AI infrastructure.</description>
-    </item>
-    <item>
-      <title>People from all walks of life are using AI more than ever before, CNBC survey finds</title>
-      <link>https://www.cnbc.com/2026/12/15/ai-usage-survey.html</link>
-      <guid isPermaLink="true">https://www.cnbc.com/2026/12/15/ai-usage-survey.html</guid>
-      <description>- Fifty-eight percent of registered voters reported using an artificial-intelligence platform in the past few months, the latest CNBC All-America Economic Survey found.</description>
-    </item>
-    <item>
-      <title>Get Ready for Banks to Collapse, Says Godfather of AI</title>
-      <link>https://futurism.com/artificial-intelligence/bank-collapse-finance-geoffrey-hinton-ai-godfather</link>
-      <guid isPermaLink="true">https://futurism.com/artificial-intelligence/bank-collapse-finance-geoffrey-hinton-ai-godfather</guid>
+      <title>OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input — successful guess achieved in four out of five tests filmed from a MacBook webcam</title>
+      <link>https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam</link>
+      <guid isPermaLink="true">https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam</guid>
       <description></description>
     </item>
     <item>
@@ -140,45 +111,95 @@ But artificial intelligence developments like ChatGPT, Claude, Gemini and other 
 One is by taking the computer science department’s 300-level artificial intelligence class, which has been offered since at least 2003.</description>
     </item>
     <item>
-      <title>On Record: Artificial Intelligence in Scientific Presentations</title>
-      <link>https://www.tctmd.com/videos/on-record-artificial-intelligence-in-scientific-presentations.6409529276112</link>
-      <guid isPermaLink="true">https://www.tctmd.com/videos/on-record-artificial-intelligence-in-scientific-presentations.6409529276112</guid>
-      <description># On Record: Artificial Intelligence in Scientific Presentations
-/
-
-Seek to live, currently behind liveLIVE</description>
-    </item>
-    <item>
-      <title>Galin Jones appointed vice provost for artificial intelligence</title>
-      <link>https://brief.umn.edu/awards-recognition/galin-jones-appointed-vice-provost-artificial-intelligence</link>
-      <guid isPermaLink="true">https://brief.umn.edu/awards-recognition/galin-jones-appointed-vice-provost-artificial-intelligence</guid>
+      <title>Asian Stocks Set for Gains as US Tech Firms Rally: Markets Wrap</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap</link>
+      <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap</guid>
       <description></description>
     </item>
     <item>
-      <title>The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic</title>
-      <link>https://www.fool.com/investing/2026/12/15/the-3-best-artificial-intelligence-ai-stocks-to-own-alongside-anthropic/</link>
-      <guid isPermaLink="true">https://www.fool.com/investing/2026/12/15/the-3-best-artificial-intelligence-ai-stocks-to-own-alongside-anthropic/</guid>
-      <description># The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic
-## 1. Marvell Technology
-The company's application-specific integrated circuits (ASICs) -- custom AI chips narrowly designed for its clients' expected workloads -- are gaining momentum, especially after a long-term deal with **Alphabet**( [GOOG](https://www.fool.com/quote/nasdaq/goog/)-1.57%)( [GOOGL](https://www.fool.com/quote/nasdaq/googl/)-1.51%) that could generate up to $120 billion in six years, depending on whether certain milestones are met.</description>
+      <title>ASU grad puts artificial intelligence in motion</title>
+      <link>https://news.asu.edu/20261216-sun-devil-community-asu-grad-puts-artificial-intelligence-motion</link>
+      <guid isPermaLink="true">https://news.asu.edu/20261216-sun-devil-community-asu-grad-puts-artificial-intelligence-motion</guid>
+      <description># ASU grad puts artificial intelligence in motion
+Jiqing Wen with her dog on a hike. Photo courtesy of Jiqing Wen
+
+December 16, 2026
+
+Watching the science fiction film “I, Robot” when she was younger sparked Jiqing Wen’s interest in artificial intelligence. Years later, after earning degrees in intelligent science and technology and computer engineering, Wen wanted to explore what else was possible if she combined her technical expertise with the arts.
+
+She earned her bachelor’s degree in intelligent science and technology — which she noted is essentially AI — from Peking University and a master’s degree in computer engineering from The Hong Kong University of Science and Technology.
+
+“I’d been thinking about combining computer technologies with media arts,” Wen said.
+
+For Wen, incorporating the arts into her research is about more than expanding her technical skill set.
+
+“I think it’s powerful because the technology alone feels cold or boring,” she said. “But bringing in arts, design and creativity can make it feel alive.”
+
+One component of her research involved capturing an athlete’s movements and re-creating them in virtual reality. This enables players or coaches to examine an athlete’s technique in three dimensions, where they can view movements from multiple angles, zoom and see analytical reports providing much more insight than a two-dimensional video.
+
+For the second component, Wen used motion capture technology to record the movements of martial arts practitioners and then train virtual characters to perform those actions. Those movements were then incorporated into an interactive martial arts sparring game developed using the Unity game engine.
+
+“Make the most of what ASU can provide and give yourself space to explore,” she said. “Like, take a class outside your major, visit a lab, talk to some professors and ask if you can get involved in a project. If something catches your attention, just try it. Because a class or a conversation can give you an idea for a project you've never thought of, or an opportunity you never expected to work on.”
+
+During the final year of her doctoral program, Wen had started incorporating robotics methods into her VR research. After that development came up in conversation, Turaga suggested she connect with [Ransalu Senanayake](https://search.asu.edu/profile/4843390), an assistant professor in the School of Computing and Augmented Intelligence working on humanoid control. Wen took Turaga’s advice, and it led to a research collaboration that resulted in a recently published paper.
+
+“I think it's hard to find such students at other universities,” Wen said, “because in other universities, they only focus on one specific skill. But here, you can work with art students as well as computer science students.”
+
+“I'm currently looking for some research positions in companies that do games, AI or robotics, or the intersection,” Wen said.
+
+### Once teacher and student, now lifelong learners
+![Kat Incle smiles in a hallway ](https://news.asu.edu/sites/default/files/styles/block_image_16_9_med/public/2026-12/Kat%20Incle%20%282%29.png?itok=onWz3z6p)</description>
     </item>
     <item>
-      <title>Democrats Fight Internal War Over Regulating Artificial Intelligence</title>
-      <link>https://www.washingtonsun.com/congress/democrats-struggle-artificial-intelligence-plan-legislation-committee</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/congress/democrats-struggle-artificial-intelligence-plan-legislation-committee</guid>
-      <description># Democrats Fight Internal War Over Regulating Artificial Intelligence
-## Welcome back!
-- [Sign in with Google](https://login.washingtonsun.com/authorize?response_type=code&amp;client_id=BsJqHls3ghWib5lAWLApDYWVpMMiyew6&amp;connection=google-oauth2&amp;redirect_uri=https%3A%2F%2Fwww.washingtonsun.com%2Faji%2Fauth%2Flogin&amp;state=eyJhZGRpdGlvbmFsRGF0YSI6eyJzb2NpYWxMb2dpbk1ldGhvZCI6Imdvb2dsZSJ9LCJwcm9wZXJ0eUlkIjoiMDAwMDAxOGQtMWQ5MC1kZTc3LWExZWYtOWY5ZmE4MmIwMDAwIiwic291cmNlUmVkaXJlY3RVcmwiOiJodHRwczovL3d3dy53YXNoaW5ndG9uc3VuLmNvbS9jb25ncmVzcy9kZW1vY3JhdHMtc3RydWdnbGUtYXJ0aWZpY2lhbC1pbnRlbGxpZ2VuY2UtcGxhbi1sZWdpc2xhdGlvbi1jb21taXR0ZWUiLCJzb2NpYWxMb2dpbk1ldGhvZCI6Imdvb2dsZSJ9)</description>
+      <title>How Is Artificial Intelligence Changing My Classroom as a Teacher?</title>
+      <link>https://www.ndnu.edu/articles/education/how-ai-is-changing-the-classroom.html</link>
+      <guid isPermaLink="true">https://www.ndnu.edu/articles/education/how-ai-is-changing-the-classroom.html</guid>
+      <description># How Is Artificial Intelligence Changing My Classroom as a Teacher?
+## How Is AI Changing Lesson Planning for Teachers?
+AI can assist with generating initial ideas and materials, giving educators a starting
+
+## How Is Artificial Intelligence Changing Student Assessment?
+AI can support teachers in creating assessment materials, identifying potential learning</description>
     </item>
     <item>
-      <title>Can Artificial Intelligence Make Education More Human?</title>
-      <link>https://www.forbes.com/sites/monicasanders/2026/12/15/can-artificial-intelligence-make-education-more-human/</link>
-      <guid isPermaLink="true">https://www.forbes.com/sites/monicasanders/2026/12/15/can-artificial-intelligence-make-education-more-human/</guid>
-      <description># Can Artificial Intelligence Make Education More Human?
-## Beyond AI’s Footprint: Measuring Its Touchprint
-|  |  |  |  |
-|-|-|-|-|
-| ![](https://www.google.com/recaptcha/api2/payload?p=06AIVhkDHWOiEOXJsfqwksmOgJnGxoYset1j2tTsXuj1NQOACBUwj0T2bh2n-ELYTVNGbmPcA8RKgk4HtpknoGY4Jk9w4SAgPRCVvqtpzw72Nk5ctIZj20RFTknF476FFRpWNwMHr0ZLhL2o_5QTAXc1-wC9nc0Oe6W25XbGy-phpSN0mIRWKxgibRh0xxrKFHdS8EtPxrmoz3&amp;k=6LeLC2wpAAAAAHxdEQ59hxseRouCtGrCo22PUjuu) | ![](https://www.google.com/recaptcha/api2/payload?p=06AIVhkDHWOiEOXJsfqwksmOgJnGxoYset1j2tTsXuj1NQOACBUwj0T2bh2n-ELYTVNGbmPcA8RKgk4HtpknoGY4Jk9w4SAgPRCVvqtpzw72Nk5ctIZj20RFTknF476FFRpWNwMHr0ZLhL2o_5QTAXc1-wC9nc0Oe6W25XbGy-phpSN0mIRWKxgibRh0xxrKFHdS8EtPxrmoz3&amp;k=6LeLC2wpAAAAAHxdEQ59hxseRouCtGrCo22PUjuu) | ![](https://www.google.com/recaptcha/api2/payload?p=06AIVhkDHWOiEOXJsfqwksmOgJnGxoYset1j2tTsXuj1NQOACBUwj0T2bh2n-ELYTVNGbmPcA8RKgk4HtpknoGY4Jk9w4SAgPRCVvqtpzw72Nk5ctIZj20RFTknF476FFRpWNwMHr0ZLhL2o_5QTAXc1-wC9nc0Oe6W25XbGy-phpSN0mIRWKxgibRh0xxrKFHdS8EtPxrmoz3&amp;k=6LeLC2wpAAAAAHxdEQ59hxseRouCtGrCo22PUjuu) | ![](https://www.google.com/recaptcha/api2/payload?p=06AIVhkDHWOiEOXJsfqwksmOgJnGxoYset1j2tTsXuj1NQOACBUwj0T2bh2n-ELYTVNGbmPcA8RKgk4HtpknoGY4Jk9w4SAgPRCVvqtpzw72Nk5ctIZj20RFTknF476FFRpWNwMHr0ZLhL2o_5QTAXc1-wC9nc0Oe6W25XbGy-phpSN0mIRWKxgibRh0xxrKFHdS8EtPxrmoz3&amp;k=6LeLC2wpAAAAAHxdEQ59hxseRouCtGrCo22PUjuu) |</description>
+      <title>NMSU launches BS in artificial intelligence, AI faculty cohort begins, MS to come in 2027</title>
+      <link>https://newsroom.nmsu.edu/news/nmsu-launches-bs-in-artificial-intelligence--ai-faculty-cohort-begins--ms-to-come-in-2027/s/0c910e69-2740-4cff-89cf-2e95cc885166</link>
+      <guid isPermaLink="true">https://newsroom.nmsu.edu/news/nmsu-launches-bs-in-artificial-intelligence--ai-faculty-cohort-begins--ms-to-come-in-2027/s/0c910e69-2740-4cff-89cf-2e95cc885166</guid>
+      <description># NMSU launches BS in artificial intelligence, AI faculty cohort begins, MS to come in 2027
+Designed to train AI professionals who can build, customize, and responsibly deploy AI systems, the courses cover machine learning, automated reasoning, human-computer interaction, data mining, natural language processing, autonomous agents and AI ethics.
+
+NMSU’s AI institute has more than 150 researchers engaged in AI projects in nine areas across the university ranging from agriculture to energy and healthcare to business.</description>
+    </item>
+    <item>
+      <title>AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream</title>
+      <link>https://apnews.com/article/ai-2026-doomsday-fears-83d3c16834d60f9d62fd783e3de51697</link>
+      <guid isPermaLink="true">https://apnews.com/article/ai-2026-doomsday-fears-83d3c16834d60f9d62fd783e3de51697</guid>
+      <description>[Artificial Intelligence](https://apnews.com/hub/artificial-intelligence) [Social Media](https://apnews.com/hub/social-media)
+
+[Artificial Intelligence](https://apnews.com/hub/artificial-intelligence) [Social Media](https://apnews.com/hub/social-media)</description>
+    </item>
+    <item>
+      <title>Artificial intelligence takes center stage at G20 Summit</title>
+      <link>https://www.nbcmiami.com/video/nbc-6-news/artificial-intelligence-takes-center-stage-at-g20-summit/3901564/</link>
+      <guid isPermaLink="true">https://www.nbcmiami.com/video/nbc-6-news/artificial-intelligence-takes-center-stage-at-g20-summit/3901564/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>HUMOR – ROSBY – Mogging Artificial Intelligence</title>
+      <link>https://villagerpublishing.com/humor-rosby-mogging-artificial-intelligence/</link>
+      <guid isPermaLink="true">https://villagerpublishing.com/humor-rosby-mogging-artificial-intelligence/</guid>
+      <description># HUMOR – ROSBY – Mogging Artificial Intelligence
+Every year dictionary companies study online searches, social media and news coverage to find trending words.
+
+But I am familiar with the two words that were combined to create it: slop and propaganda. In this case slop refers to low-quality content produced using artificial intelligence.
+
+It’s often combined with other words, for example looksmaxxing (optimizing one’s physical appearance), tokenmaxxing (using as much artificial intelligence at work as possible) and nonnamaxxing (bettering one’s life by adopting the habits of an Italian grandmother).
+
+Some of us anyway.
+
+It’s two words, and they’re not words of the year: artificial intelligence.
+
+I only hope that with enough humanmaxxing we can mog AI.</description>
     </item>
   </channel>
 </rss>
