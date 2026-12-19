@@ -5,247 +5,133 @@
     <link>https://github.com/dimitryvolos/news-feed</link>
     <description>Latest news on artificial intelligence</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:57:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:28:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/dimitryvolos/news-feed/master/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>States Sue A.I. Companies Over ‘Ultrahazardous Activity’</title>
-      <link>https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>These 10 charts show what changed in AI in 2026</title>
-      <link>https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/</link>
-      <guid isPermaLink="true">https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/</guid>
-      <description>[Artificial intelligence](https://www.technologyreview.com/topic/artificial-intelligence/)
-
-# These 10 charts show what changed in AI in 2026
-## US state AI measures adopted, by year
-### Artificial intelligence
-The startup Tau Robotics is sending humanoid robots to clean San Francisco homes. They still need lots of human guidance, but they’re learning.</description>
-    </item>
-    <item>
-      <title>States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks</title>
-      <link>https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic</link>
-      <guid isPermaLink="true">https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic</guid>
-      <description># States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks
-#### STATES SUE AI COMPANIES OVER SAFETY
-![ In this photo illustration, the app icons for ChatGPT, Meta’s Muse and Anthropic’s Claude are displayed in a folder labeled “Artificial Intelligence” on a smartphone screen ](https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6960x4640+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2Fe5%2F4f90f29749b6a7ba71f22b230aa1%2Fgettyimages-2296543622.jpg)</description>
-    </item>
-    <item>
-      <title>Artificial intelligence drives divergent emission futures</title>
-      <link>https://www.nature.com/articles/s41558-026-02793-9</link>
-      <guid isPermaLink="true">https://www.nature.com/articles/s41558-026-02793-9</guid>
-      <description># Artificial intelligence drives divergent emission futures
-## Main
-The use of artificial intelligence (AI) has increased dramatically in recent years[1](https://www.nature.com/articles/s41558-026-02793-9#ref-CR1), [2](https://www.nature.com/articles/s41558-026-02793-9#ref-CR2).
-
-We follow the IDEA protocol, designed to minimize individual overconfidence and collective groupthink while facilitating information exchange between experts[45](https://www.nature.com/articles/s41558-026-02793-9#ref-CR45).</description>
-    </item>
-    <item>
-      <title>Whoop Considering Agent-Like AI That Can Call a Doctor’s Office</title>
-      <link>https://www.bloomberg.com/news/features/2026-12-18/oura-rival-whoop-plans-new-ai-features-to-predict-health-optimize-fitness</link>
-      <guid isPermaLink="true">https://www.bloomberg.com/news/features/2026-12-18/oura-rival-whoop-plans-new-ai-features-to-predict-health-optimize-fitness</guid>
-      <description># Whoop Considering Agent-Like AI That Can Call a Doctor’s Office
-[Whoop Inc.](https://www.bloomberg.com/quote/3010420Z:US)’s chief executive officer said the company plans to inject more artificial intelligence into its popular fitness trackers and is considering an AI agent capable of conversing with medical staff.</description>
-    </item>
-    <item>
-      <title>What is the singularity? AI leaders say the singularity may have already begun</title>
-      <link>https://www.latimes.com/business/story/2026-12-18/what-is-singularity-ai-leaders-say-singularity-may-have-already-begun</link>
-      <guid isPermaLink="true">https://www.latimes.com/business/story/2026-12-18/what-is-singularity-ai-leaders-say-singularity-may-have-already-begun</guid>
-      <description># What is the singularity? AI leaders say the singularity may have already begun
-## Gift this article
-One of Anthropic’s billionaire co-founders said this week that people should prepare for even more artificial intelligence disruption in the coming year, as the rapidly evolving technology has already reached a stage called the singularity.
-
-### [OpenAI and Anthropic chiefs warn artificial intelligence could outgrow human control](https://www.latimes.com/business/story/2026-12-01/openai-anthropic-chiefs-warn-superintelligence-could-outgrow-human-control)
-[Business](https://www.latimes.com/business) [Artificial Intelligence](https://www.latimes.com/topic/artificial-intelligence)</description>
-    </item>
-    <item>
-      <title>AI boom fuels stronger Dutch economic growth, central bank says</title>
-      <link>https://sg.news.yahoo.com/ai-boom-fuels-stronger-dutch-103510185.html</link>
-      <guid isPermaLink="true">https://sg.news.yahoo.com/ai-boom-fuels-stronger-dutch-103510185.html</guid>
-      <description></description>
-    </item>
     <item>
       <title>Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.</title>
       <link>https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html</guid>
+      <description>Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal...</description>
+    </item>
+    <item>
+      <title>Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Artificial Intelligence</title>
+      <link>https://www.google.com/goto?url=CAESwwEBxCJF16Rh48zWAP-u0sWqzY5t8G5x1P0t4EJD-7oCO0QcWo6l2uAdB3HyC1yIN7ZabMPWzqQM0zPrN8vhFHAl2yA-2PuDxWLyiLbTpJNedmBHIL73JsP88NlWgtubfQllWv9B1Cxbo_uhH2YFPM9jFoBPSx4oDNgNZ9o_yszD5viL8X_O4yoLbhMeshFXYnZk3Ewusv3DCgriI7cKbgyuyZm8dUv2CtzHatH5jQ7s4mS6d0-HueCW9w1-U9cYhce6Vk4&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESwwEBxCJF16Rh48zWAP-u0sWqzY5t8G5x1P0t4EJD-7oCO0QcWo6l2uAdB3HyC1yIN7ZabMPWzqQM0zPrN8vhFHAl2yA-2PuDxWLyiLbTpJNedmBHIL73JsP88NlWgtubfQllWv9B1Cxbo_uhH2YFPM9jFoBPSx4oDNgNZ9o_yszD5viL8X_O4yoLbhMeshFXYnZk3Ewusv3DCgriI7cKbgyuyZm8dUv2CtzHatH5jQ7s4mS6d0-HueCW9w1-U9cYhce6Vk4&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</guid>
+      <description>Georgetown University has released a set of guiding principles designed to help navigate its long-term approach to AI in teaching,...</description>
+    </item>
+    <item>
+      <title>Former employees say OpenAI and Anthropic prioritized winning over safety</title>
+      <link>https://www.google.com/goto?url=CAESmQEBxCJF16iZAaoaS81oU3yXK93PtrHiOU8nx0vRAuo-wXAXutW8Xy9x_yU19B9Hh3OmO54czcTxqGn5lic7lrb-5GT_T7v3ZnXmYLSjTAYnpKB8fMDeEhVuCAQGdowUTCv3rmpAhQRLOavB_nJ4lS4n_rWGCQ8vgZp0k8b7tcBxN8FfPizSM-DRFoDoDDbibVj9aPvBOxMfj9w&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESmQEBxCJF16iZAaoaS81oU3yXK93PtrHiOU8nx0vRAuo-wXAXutW8Xy9x_yU19B9Hh3OmO54czcTxqGn5lic7lrb-5GT_T7v3ZnXmYLSjTAYnpKB8fMDeEhVuCAQGdowUTCv3rmpAhQRLOavB_nJ4lS4n_rWGCQ8vgZp0k8b7tcBxN8FfPizSM-DRFoDoDDbibVj9aPvBOxMfj9w&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</guid>
+      <description>In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about...</description>
+    </item>
+    <item>
+      <title>A $400 tire blemish? Hertz's AI scanners face scrutiny</title>
+      <link>https://www.google.com/goto?url=CAESpAEBxCJF1yTM2_fop9ODNeeF76Gk8EzQ_o77QJwSJ1Qh4WrfXy3EJT6FPipzalWdANIMt5337rf99NUK8KkUD_j0emrmlWmIqw6hqB2QX1xeVKUaVirUZL2Z25TelxEWzNMtvYlItrS5ZblpPNKr7CvRuqJ-5PEtTNR4z_r69VCPqrx0eOvrDy8jriCIhg3zsVuGm2HtPsRn_ODWVc-CbJM4t7UJlA&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESpAEBxCJF1yTM2_fop9ODNeeF76Gk8EzQ_o77QJwSJ1Qh4WrfXy3EJT6FPipzalWdANIMt5337rf99NUK8KkUD_j0emrmlWmIqw6hqB2QX1xeVKUaVirUZL2Z25TelxEWzNMtvYlItrS5ZblpPNKr7CvRuqJ-5PEtTNR4z_r69VCPqrx0eOvrDy8jriCIhg3zsVuGm2HtPsRn_ODWVc-CbJM4t7UJlA&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</guid>
+      <description>More than a year after Hertz began using artificial intelligence to inspect rental cars for damage, a U.S. senator is questioning whether...</description>
+    </item>
+    <item>
+      <title>Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence</title>
+      <link>https://www.google.com/goto?url=CAESjwEBxCJF14NiSaI8NusHN9FQuwG3hmw1NfnoQAuZgF9VyxPL_qyeToq7ByBqL4ObzCHnH9NAOySdiMP3ocT0lWMypzYeqKh_qk3tSIRKanbDAAAiTnaEZ05H0yftICkFhonGK9d_8OjSbQCKd2CtL4-HxEQ8cmPHCYhSNYA2Dd67y4f5IbMlq8LQpnHqDr9qmA&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESjwEBxCJF14NiSaI8NusHN9FQuwG3hmw1NfnoQAuZgF9VyxPL_qyeToq7ByBqL4ObzCHnH9NAOySdiMP3ocT0lWMypzYeqKh_qk3tSIRKanbDAAAiTnaEZ05H0yftICkFhonGK9d_8OjSbQCKd2CtL4-HxEQ8cmPHCYhSNYA2Dd67y4f5IbMlq8LQpnHqDr9qmA&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</guid>
+      <description>NBA Commissioner Adam Silver has grand plans for the league using artificial intelligence. The NBA is an ever-changing league,...</description>
+    </item>
+    <item>
+      <title>Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown</title>
+      <link>https://www.google.com/goto?url=CAESlAEBxCJF12mO93pZ_4h6tkB1C1gePfkzw__EylVGHhOGAwDWZa20oh10R1P-UmeMuQJq0LNF99spE3TPK_ifcvpyghy0Zbv_hPYED3GaDwjKta-hP_CE7OBqgFjB7DL8Id5HNh8lfgg7WBvdOI7kXfQqBepf3Kb1ieENg5kE5DtqIBlOcISh1iDiJYQGSZQP-HNDaY-3&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESlAEBxCJF12mO93pZ_4h6tkB1C1gePfkzw__EylVGHhOGAwDWZa20oh10R1P-UmeMuQJq0LNF99spE3TPK_ifcvpyghy0Zbv_hPYED3GaDwjKta-hP_CE7OBqgFjB7DL8Id5HNh8lfgg7WBvdOI7kXfQqBepf3Kb1ieENg5kE5DtqIBlOcISh1iDiJYQGSZQP-HNDaY-3&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</guid>
+      <description>Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate.</description>
+    </item>
+    <item>
+      <title>The evolving politics of AI</title>
+      <link>https://www.google.com/goto?url=CAESmAEBxCJF1wOb3HfhUhFzXnxUWrWjOm2DEVtqvee5JsQTXL3QD4DNGRM7E3AcK8kkMx7kdDW9GwnXdj7XdR29S_jx5x06qH26KjoiRaRTvkdkDWiQDkGqFS1CySEyYMt7jwUb7Jxpe7FKq05YOQhDifyW6JqRPAs_QfXP3BlVvcYxRnBJkSfTF9tdK12yDdOgs2Uay3ubhztIcA&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESmAEBxCJF1wOb3HfhUhFzXnxUWrWjOm2DEVtqvee5JsQTXL3QD4DNGRM7E3AcK8kkMx7kdDW9GwnXdj7XdR29S_jx5x06qH26KjoiRaRTvkdkDWiQDkGqFS1CySEyYMt7jwUb7Jxpe7FKq05YOQhDifyW6JqRPAs_QfXP3BlVvcYxRnBJkSfTF9tdK12yDdOgs2Uay3ubhztIcA&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</guid>
+      <description>Artificial intelligence has granted America vast new power. Its models are advancing faster than almost anyone predicted—Donald Trump has...</description>
+    </item>
+    <item>
+      <title>This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ</title>
+      <link>https://www.google.com/goto?url=CAESnAEBxCJF18Vtj4_nH1G_pjPd6DL8WG7POVBKXVe7dkfpgrEyDnqu6fJ6DcDbq5jImvZWj3JbA2s2Ypei4CisuJ6F6sJDztC1MnssiLnTTLs4HyWXZq6J9gMO7Vp3i0GjlAuo4Jl3xeNqNxVB3Q8oedRceqgL1PkAG-iJ4dy1W62CcRjvbN1c_4UQU36wm8IrVn_tj8OQIUXXGP8lR18&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESnAEBxCJF18Vtj4_nH1G_pjPd6DL8WG7POVBKXVe7dkfpgrEyDnqu6fJ6DcDbq5jImvZWj3JbA2s2Ypei4CisuJ6F6sJDztC1MnssiLnTTLs4HyWXZq6J9gMO7Vp3i0GjlAuo4Jl3xeNqNxVB3Q8oedRceqgL1PkAG-iJ4dy1W62CcRjvbN1c_4UQU36wm8IrVn_tj8OQIUXXGP8lR18&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</guid>
+      <description>The world outdid itself, again, with triumph and tragedy. Here's a timeline of some of the most important news stories, including some of...</description>
+    </item>
+    <item>
+      <title>What is the singularity? AI leaders say it may have already begun</title>
+      <link>https://www.google.com/goto?url=CAESswEBxCJF12N5K2F5e7_M_i1e1fnMcrXteiaXCEIctAWjmO2aVa20lxS1XaPAK2imwvVYaWgXJFHh5Ujme4GhHNqY_ocI2dnohVRoT539Xh-EXAPtcRUcNWzAMDNX2000zl7D88qXGQ4_0FEmXL-egUb1SBsbwXDJO0wP3uIYNecQFY9qAXtQywWLk705yyeMJHfd8DtxXnesw_pq3-ZLr9KSDOgX7jweekQYc8V1PNftdQbhSg&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESswEBxCJF12N5K2F5e7_M_i1e1fnMcrXteiaXCEIctAWjmO2aVa20lxS1XaPAK2imwvVYaWgXJFHh5Ujme4GhHNqY_ocI2dnohVRoT539Xh-EXAPtcRUcNWzAMDNX2000zl7D88qXGQ4_0FEmXL-egUb1SBsbwXDJO0wP3uIYNecQFY9qAXtQywWLk705yyeMJHfd8DtxXnesw_pq3-ZLr9KSDOgX7jweekQYc8V1PNftdQbhSg&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</guid>
+      <description>One of Anthropic's billionaire co-founders said this week that people should prepare for even more artificial intelligence disruption in the...</description>
+    </item>
+    <item>
+      <title>F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties</title>
+      <link>https://www.google.com/goto?url=CAESnAEBxCJF158ZYBl4nG_sJDz85wxFIfD6zVWgFUdZ0-6nVSL3TxKfN7u-vIFZsNOKG2-edqEBr02WsTGQFvnjvyzaOn6ffudS4wHnjXCuFP3e7bK_P0YfdBbJb9Nhd0DsdoG_Pn9l8_OsEbYmAj56ytE4vNF5OX4FG13wFbNfwZD-nvR1CSVzz-FIis6-5FGHbQ_0z8tUDzWxhmQSQxY&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESnAEBxCJF158ZYBl4nG_sJDz85wxFIfD6zVWgFUdZ0-6nVSL3TxKfN7u-vIFZsNOKG2-edqEBr02WsTGQFvnjvyzaOn6ffudS4wHnjXCuFP3e7bK_P0YfdBbJb9Nhd0DsdoG_Pn9l8_OsEbYmAj56ytE4vNF5OX4FG13wFbNfwZD-nvR1CSVzz-FIis6-5FGHbQ_0z8tUDzWxhmQSQxY&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</guid>
       <description></description>
     </item>
     <item>
-      <title>The tech that can see through walls - using just a wi-fi router</title>
-      <link>https://www.bbc.com/future/article/20261215-the-ai-with-a-superpower-seeing-around-corners</link>
-      <guid isPermaLink="true">https://www.bbc.com/future/article/20261215-the-ai-with-a-superpower-seeing-around-corners</guid>
-      <description># The tech that can see through walls - using just a wi-fi router
-**Artificial intelligence (AI) combined with the humble wi-fi router is helping scientists track people's movements through walls, while Lidar can act like a mirror to see round corners.**
-
-Although still in its infancy, artificial intelligence (AI) is improving the accuracy.
-
-## **The future**
-[Artificial intelligence](https://www.bbc.com/future/tags/artificialintelligence)</description>
-    </item>
-    <item>
-      <title>Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says</title>
-      <link>https://www.theguardian.com/world/2026/dec/18/ukraine-war-briefing-russia-ai-battlefield-new-submarines-bombers</link>
-      <guid isPermaLink="true">https://www.theguardian.com/world/2026/dec/18/ukraine-war-briefing-russia-ai-battlefield-new-submarines-bombers</guid>
+      <title>FAA officials push for AI to take some air traffic control duties, NYT reports</title>
+      <link>https://www.google.com/goto?url=CAESwgEBxCJF1_Tthu1IBpG2RA02GXjVTM9sZcukqKwygKQEPPnrMOcWFoKRsMGmZlJkELjHLq2s22zgb2A8XZJUGw8b-13NGLZLsMrtYOsYLf-QDEbMosvcu7gPlsWT3o2pQyQzzAgcsUuDyDdKRmb7IXmUTKLAsOiUoCr9FZOQP99x9gZWc0sR4Zaxzxabb1UNV8JXmXRkixafUUTDGg_owJ2AkYyc6cdmjb_5Vir0BfEB8yZaAgbvisnw7nQQm03WtSnS-A&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESwgEBxCJF1_Tthu1IBpG2RA02GXjVTM9sZcukqKwygKQEPPnrMOcWFoKRsMGmZlJkELjHLq2s22zgb2A8XZJUGw8b-13NGLZLsMrtYOsYLf-QDEbMosvcu7gPlsWT3o2pQyQzzAgcsUuDyDdKRmb7IXmUTKLAsOiUoCr9FZOQP99x9gZWc0sR4Zaxzxabb1UNV8JXmXRkixafUUTDGg_owJ2AkYyc6cdmjb_5Vir0BfEB8yZaAgbvisnw7nQQm03WtSnS-A&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</guid>
       <description></description>
     </item>
     <item>
-      <title>EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say</title>
-      <link>https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/</guid>
+      <title>Whistleblower Says FAA’s AI Tools Are Making Flying More Dangerous</title>
+      <link>https://www.google.com/goto?url=CAESnAEBxCJF1zz2lZJk6ECYze2wWQyX6lTlbF0WSYavcQxiIfanyXDDhZZYaFYHxrXES8OusQXZWjn3ye_mDXODs2msQf53EcimPRaE9I5L3alIk10z8vHc7Y_71sHAfQllpwekepGimo1PzlK6py_HQwulkz1Hv9eEFGfwBt6TJtwgEeRBptgMXwy-65x57f3dNjj1-Zh_FyCCgUDMAQw&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESnAEBxCJF1zz2lZJk6ECYze2wWQyX6lTlbF0WSYavcQxiIfanyXDDhZZYaFYHxrXES8OusQXZWjn3ye_mDXODs2msQf53EcimPRaE9I5L3alIk10z8vHc7Y_71sHAfQllpwekepGimo1PzlK6py_HQwulkz1Hv9eEFGfwBt6TJtwgEeRBptgMXwy-65x57f3dNjj1-Zh_FyCCgUDMAQw&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</guid>
       <description></description>
     </item>
     <item>
-      <title>OpenAI turned 1 million potentially deceptive election images into cartoons</title>
-      <link>https://www.washingtonpost.com/nation/2026/12/17/openai-turned-1-million-potentially-deceptive-election-images-into-cartoons/</link>
-      <guid isPermaLink="true">https://www.washingtonpost.com/nation/2026/12/17/openai-turned-1-million-potentially-deceptive-election-images-into-cartoons/</guid>
-      <description># OpenAI turned 1 million potentially deceptive election images into cartoons
-OpenAI said Thursday that in the two weeks around November’s midterm election it blocked users of its artificial intelligence platforms from generating more than 1 million images that could have been used to sow disinformation, spitting out “cartoonified” versions of the pictures instead.</description>
-    </item>
-    <item>
-      <title>Pairing Traditional Tools With Artificial Intelligence to Build AI-Ready Accountants</title>
-      <link>https://news.utoledo.edu/index.php/12_18_2026/pairing-traditional-tools-with-artificial-intelligence-to-build-ai-ready-accountants</link>
-      <guid isPermaLink="true">https://news.utoledo.edu/index.php/12_18_2026/pairing-traditional-tools-with-artificial-intelligence-to-build-ai-ready-accountants</guid>
-      <description># Pairing Traditional Tools With Artificial Intelligence to Build AI-Ready Accountants
-December 18, 2026 | [Artificial Intelligence](https://news.utoledo.edu/index.php/category/artificial-intelligence),
-
-When Arista Chakraborty first used artificial intelligence, she was a high school junior trying to make sense of diminishing marginal utility, a concept from her advanced economics class.
-
-AI is also used in projects on accounts receivable aging schedules, cost driver analysis and cost estimation using regression, fuzzy matching and sales dashboard development.
-
-“Artificial intelligence is not a subject confined to one department or one discipline.</description>
-    </item>
-    <item>
-      <title>Artificial intelligence scaling competes with the clean energy transition for critical minerals</title>
-      <link>https://www.nature.com/articles/s41558-026-02812-9</link>
-      <guid isPermaLink="true">https://www.nature.com/articles/s41558-026-02812-9</guid>
+      <title>US mulls AI role in air traffic control: NYT</title>
+      <link>https://www.google.com/goto?url=CAEShgEBxCJF1zLyno1qm0a0uvOpRdznqboR9P01ngxe4bIHKKnZ6X-tvQxj4HhLaArsNdOKRAZ0MH6Mntj3EFhSk_LUDtDTsF-Sy6XBT06BxoiKEWUQcTcQFbd6RtM7vcSvTa7A97tgQwbsk6FaR1ka637cQ4rvucOF7Xo-qIoTajnwXD0gHmayIg&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAEShgEBxCJF1zLyno1qm0a0uvOpRdznqboR9P01ngxe4bIHKKnZ6X-tvQxj4HhLaArsNdOKRAZ0MH6Mntj3EFhSk_LUDtDTsF-Sy6XBT06BxoiKEWUQcTcQFbd6RtM7vcSvTa7A97tgQwbsk6FaR1ka637cQ4rvucOF7Xo-qIoTajnwXD0gHmayIg&amp;gsessionid=0D9qyro8hRhnnGHI4nfjJ-2pro5IiF3yxqH9cCfrW9QyhhyA0fmYUg</guid>
       <description></description>
     </item>
     <item>
-      <title>Super Intelligence</title>
-      <link>https://www.nasa.gov/super-intelligence/</link>
-      <guid isPermaLink="true">https://www.nasa.gov/super-intelligence/</guid>
-      <description>## Suggested Searches
-### Highlights
-Artificial Intelligence
+      <title>Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes</title>
+      <link>https://www.nature.com/articles/s41598-026-84798-0</link>
+      <guid isPermaLink="true">https://www.nature.com/articles/s41598-026-84798-0</guid>
+      <description># Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes
+It is citable and carries a permanent DOI.
 
-# **At NASA, use of super intelligence has a role in our missions, exploration of the Moon and Mars, weather, mission planning, and more.**
-## Latest Super Intelligence News
-[![](https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/planetary-expeditions/2026-07-astra-ai/ASTRA_ai_fleet_robots.JPG)\
-\
-3 Min Read\
-\
-NASA Field-Tests AI Fleet Capability for Science, Exploration\
-\
-September 15, 2026\
-\
-Blog](https://science.nasa.gov/blogs/planetary-expeditions/2026/09/15/nasa-field-tests-ai-fleet-capability-for-science-exploration/) [![](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ai-for-science/mons-rumker-lro.jpg)\
-\
-6 Min Read\
-\
-NASA, IBM Launch AI Foundation Model for Lunar Science\
-\
-September 10, 2026\
-\
-Article](https://science.nasa.gov/science-research/artificial-intelligence-lunar-foundation-model/) [![](https://science.nasa.gov/wp-content/uploads/2026/08/coffies-ar-emergence-model-screenshot.jpg)\
-\
-6 Min Read\
-\
-NASA’s COFFIES Uses AI to Predict Storm-Causing Active Regions on Sun \
-\
-August 14, 2026\
-\
-Article](https://science.nasa.gov/science-research/heliophysics/nasas-coffies-uses-ai-to-predict-storm-causing-active-regions-on-sun/)</description>
+## References
+8. Farajpour, M. Artificial intelligence applications in medicinal and aromatic plants: a review of cultivation, phytochemical profiling, drug discovery, and processing energy. _Energy Nexus_. **23**, 100800 (2026). [Google Scholar](http://scholar.google.com/scholar_lookup?&amp;title=Artificial%20intelligence%20applications%20in%20medicinal%20and%20aromatic%20plants%3A%20a%20review%20of%20cultivation%2C%20phytochemical%20profiling%2C%20drug%20discovery%2C%20and%20processing%20energy&amp;journal=Energy%20Nexus&amp;volume=23&amp;publication_year=2026&amp;author=Farajpour%2CM)
+9. Farajpour, M. Current applications of artificial intelligence for advancing agriculture, sustainability and climate mitigation. _Discov Artif. Intell_ **6**, (2026).
+28. Tunç, Y. et al. Artificial intelligence-based modeling for accurate leaf area estimation in olive (Olea europaea L.) cultivars. _PLoS One_. **21**, e0339865 (2026). [Google Scholar](http://scholar.google.com/scholar_lookup?&amp;title=Artificial%20intelligence-based%20modeling%20for%20accurate%20leaf%20area%20estimation%20in%20olive%20%28Olea%20europaea%20L.%29%20cultivars&amp;journal=PLoS%20One&amp;volume=21&amp;publication_year=2026&amp;author=Tun%C3%A7%2CY)</description>
+    </item>
+    <item>
+      <title>York Students Explore Readiness for Artificial Intelligence</title>
+      <link>https://www.york.cuny.edu/news/york-students-explore-readiness-for-artificial-intelligence</link>
+      <guid isPermaLink="true">https://www.york.cuny.edu/news/york-students-explore-readiness-for-artificial-intelligence</guid>
+      <description>York College's Cybersecurity &amp; Artificial Intelligence Club (CYAI) hosted “Ready or Not? A Conversation on AI.</description>
+    </item>
+    <item>
+      <title>Racing toward the future: artificial intelligence in Southeast Asia</title>
+      <link>https://www.kearney.com/service/digital-analytics/article/racing-toward-the-future-artificial-intelligence-in-southeast-asia</link>
+      <guid isPermaLink="true">https://www.kearney.com/service/digital-analytics/article/racing-toward-the-future-artificial-intelligence-in-southeast-asia</guid>
+      <description>AI is integral to Southeast Asia's future, but it is still in an early stage · AI covers a broad set of intelligent applications · AI adoption is still in...</description>
+    </item>
+    <item>
+      <title>15 Artificial Intelligence Companies in Barcelona</title>
+      <link>https://www.google.com/goto?url=CAESiQEBxCJF18jLUK5agp2DxxXe7nOTFr8xUv-m2iM9rGU_FltiAhASoN6mmzLbKaylbLLAjJ7N_A76eHMKG3LqRNt71s-YLhq2YEjmCKMYhZNjmRIG3iv3ggK_qLCSR8sob56XcYzYIhvS7zsHNXxZ8X2xhvEsqqr_UlPv1bzKC5BQPuuyAzuep86Cww&amp;gsessionid=bSIPNmK6_IULQqSswSwPWRY0vXWC-i6nBWFXo0w9GrjV6qEaZ-W2mw</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESiQEBxCJF18jLUK5agp2DxxXe7nOTFr8xUv-m2iM9rGU_FltiAhASoN6mmzLbKaylbLLAjJ7N_A76eHMKG3LqRNt71s-YLhq2YEjmCKMYhZNjmRIG3iv3ggK_qLCSR8sob56XcYzYIhvS7zsHNXxZ8X2xhvEsqqr_UlPv1bzKC5BQPuuyAzuep86Cww&amp;gsessionid=bSIPNmK6_IULQqSswSwPWRY0vXWC-i6nBWFXo0w9GrjV6qEaZ-W2mw</guid>
+      <description>These Barcelona-based artificial intelligence companies are building AI agents, automation platforms and machine learning tools for...</description>
     </item>
     <item>
       <title>ASU grad puts artificial intelligence in motion</title>
-      <link>https://news.asu.edu/20261216-sun-devil-community-asu-grad-puts-artificial-intelligence-motion</link>
-      <guid isPermaLink="true">https://news.asu.edu/20261216-sun-devil-community-asu-grad-puts-artificial-intelligence-motion</guid>
-      <description># ASU grad puts artificial intelligence in motion
-Jiqing Wen with her dog on a hike. Photo courtesy of Jiqing Wen
-
-December 16, 2026
-
-Watching the science fiction film “I, Robot” when she was younger sparked Jiqing Wen’s interest in artificial intelligence. Years later, after earning degrees in intelligent science and technology and computer engineering, Wen wanted to explore what else was possible if she combined her technical expertise with the arts.
-
-She earned her bachelor’s degree in intelligent science and technology — which she noted is essentially AI — from Peking University and a master’s degree in computer engineering from The Hong Kong University of Science and Technology.
-
-“I’d been thinking about combining computer technologies with media arts,” Wen said.
-
-For Wen, incorporating the arts into her research is about more than expanding her technical skill set.
-
-“I think it’s powerful because the technology alone feels cold or boring,” she said. “But bringing in arts, design and creativity can make it feel alive.”
-
-One component of her research involved capturing an athlete’s movements and re-creating them in virtual reality. This enables players or coaches to examine an athlete’s technique in three dimensions, where they can view movements from multiple angles, zoom and see analytical reports providing much more insight than a two-dimensional video.
-
-For the second component, Wen used motion capture technology to record the movements of martial arts practitioners and then train virtual characters to perform those actions. Those movements were then incorporated into an interactive martial arts sparring game developed using the Unity game engine.
-
-“Make the most of what ASU can provide and give yourself space to explore,” she said. “Like, take a class outside your major, visit a lab, talk to some professors and ask if you can get involved in a project. If something catches your attention, just try it. Because a class or a conversation can give you an idea for a project you've never thought of, or an opportunity you never expected to work on.”
-
-During the final year of her doctoral program, Wen had started incorporating robotics methods into her VR research. After that development came up in conversation, Turaga suggested she connect with [Ransalu Senanayake](https://search.asu.edu/profile/4843390), an assistant professor in the School of Computing and Augmented Intelligence working on humanoid control. Wen took Turaga’s advice, and it led to a research collaboration that resulted in a recently published paper.
-
-“I think it's hard to find such students at other universities,” Wen said, “because in other universities, they only focus on one specific skill. But here, you can work with art students as well as computer science students.”
-
-“I'm currently looking for some research positions in companies that do games, AI or robotics, or the intersection,” Wen said.
-
-### Once teacher and student, now lifelong learners
-![Kat Incle smiles in a hallway ](https://news.asu.edu/sites/default/files/styles/block_image_16_9_med/public/2026-12/Kat%20Incle%20%282%29.png?itok=onWz3z6p)</description>
+      <link>https://www.google.com/goto?url=CAESmQEBxCJF1_LHKtJftRoL9akocV98aA5cN_TsnvLsZHiRZviQ_zwSMVFP_tE3WCSWHdMzsEDHxOA5Q-0B1us_ZnBYywZwk0T8YZgaC30CNAWcxAA9xTP-fqH6lbUGkYBvXhz4mTtkSR6UCUWRYdLQah-sA_0g3cylkv3lZ57fzM0NDdySJv7U29I-HERaRCIwNqoz00ESg7fSbYE&amp;gsessionid=bSIPNmK6_IULQqSswSwPWRY0vXWC-i6nBWFXo0w9GrjV6qEaZ-W2mw</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESmQEBxCJF1_LHKtJftRoL9akocV98aA5cN_TsnvLsZHiRZviQ_zwSMVFP_tE3WCSWHdMzsEDHxOA5Q-0B1us_ZnBYywZwk0T8YZgaC30CNAWcxAA9xTP-fqH6lbUGkYBvXhz4mTtkSR6UCUWRYdLQah-sA_0g3cylkv3lZ57fzM0NDdySJv7U29I-HERaRCIwNqoz00ESg7fSbYE&amp;gsessionid=bSIPNmK6_IULQqSswSwPWRY0vXWC-i6nBWFXo0w9GrjV6qEaZ-W2mw</guid>
+      <description>Watching the science fiction film “I, Robot” when she was younger sparked Jiqing Wen's interest in artificial intelligence.</description>
     </item>
     <item>
-      <title>North Texas Democrat would create the Texas Department of Artificial Intelligence; files nearly a dozen AI-related bills</title>
-      <link>https://www.wfaa.com/article/news/politics/inside-politics/texas-politics/north-texas-democrat-texas-department-of-artificial-intelligence-ai/287-3e44911b-764f-42ca-94df-9c079304ee0f</link>
-      <guid isPermaLink="true">https://www.wfaa.com/article/news/politics/inside-politics/texas-politics/north-texas-democrat-texas-department-of-artificial-intelligence-ai/287-3e44911b-764f-42ca-94df-9c079304ee0f</guid>
-      <description># North Texas Democrat would create the Texas Department of Artificial Intelligence; files nearly a dozen AI-related bills
-But the Democrat is particularly interested in artificial intelligence, with nearly a dozen of his bills focused on that industry.
-
-The lawmaker is so committed to AI, he’ll be leading a weekly class during the session to teach his colleagues, their staff and workers from state agencies how to use AI.
-
-Bhojani views AI as a means to augment human intelligence, not replace it.
-
-One of his bills, if passed, would create the Texas Department of Artificial Intelligence, which would be responsible for setting minimum standards for AI, oversight, and accountability.
-
-00:0000:00GO LIVE
-
-Facebook
-
-Twitter
-
-Embed
-
-Autoplay
-
-#### More Videos
-In Other News</description>
+      <title>Green Bay Public Arts Commission opens survey on artificial intelligence in public art</title>
+      <link>https://www.google.com/goto?url=CAESrAEBxCJF11QLqwz45YaTGSca0FXpdDmKSgmdPvWn7jvdh4oVTC8n1VSEOQYKNUAgzZWa0vw1HNgFB19QPLFnt0StsKqp4dYDfmLP6pIDDJvpRBGqBcGm0g2Cily80NFeYs4q60CMZJoH4SM58ugUu9OembgMgR_jO5yEKUCLJ1C59oJQxhtKhOe59nBPMN8Ddm8Dg-y9bArLv_DGXV-BwPp4NLNF2aG9NZxWSQma&amp;gsessionid=bSIPNmK6_IULQqSswSwPWRY0vXWC-i6nBWFXo0w9GrjV6qEaZ-W2mw</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESrAEBxCJF11QLqwz45YaTGSca0FXpdDmKSgmdPvWn7jvdh4oVTC8n1VSEOQYKNUAgzZWa0vw1HNgFB19QPLFnt0StsKqp4dYDfmLP6pIDDJvpRBGqBcGm0g2Cily80NFeYs4q60CMZJoH4SM58ugUu9OembgMgR_jO5yEKUCLJ1C59oJQxhtKhOe59nBPMN8Ddm8Dg-y9bArLv_DGXV-BwPp4NLNF2aG9NZxWSQma&amp;gsessionid=bSIPNmK6_IULQqSswSwPWRY0vXWC-i6nBWFXo0w9GrjV6qEaZ-W2mw</guid>
+      <description>GREEN BAY, Wis. (WBAY) - The City of Green Bay Public Arts Commission has opened a survey about artificial intelligence in city-funded art.</description>
     </item>
     <item>
-      <title>Artificial intelligence shifts college computer science options</title>
-      <link>https://vtdigger.org/2026/12/15/artificial-intelligence-shifts-college-computer-science-options/</link>
-      <guid isPermaLink="true">https://vtdigger.org/2026/12/15/artificial-intelligence-shifts-college-computer-science-options/</guid>
-      <description># Artificial intelligence shifts college computer science options
-### Share this:
-But artificial intelligence developments like ChatGPT, Claude, Gemini and other tools have upended the tech industry — and many others.
-
-### Meeting the moment
-One is by taking the computer science department’s 300-level artificial intelligence class, which has been offered since at least 2003.</description>
-    </item>
-    <item>
-      <title>Early Feasibility Results of Artificial Intelligence Tumor Detection in Blue Light Cystoscopy - Roger Li</title>
-      <link>https://www.urotoday.com/video-lectures/suo-2026/video/6116-early-feasibility-results-of-artificial-intelligence-tumor-detection-in-blue-light-cystoscopy-roger-li.html</link>
-      <guid isPermaLink="true">https://www.urotoday.com/video-lectures/suo-2026/video/6116-early-feasibility-results-of-artificial-intelligence-tumor-detection-in-blue-light-cystoscopy-roger-li.html</guid>
-      <description>## The video connection was lost, please confirm you are connected to the internet
-And now you're part of this early performance testing using AI, or I guess we're in America now, so we have to call it superintelligence, but we'll call it AI, AI-assisted detection during blue light, so really excited to hear what you have to say.
-
-Vignesh Packiam from Rutgers in partnering to look at the performance of artificial intelligence detection during blue light cystoscopy and we were able to report some of the early findings at the recent SUO.</description>
-    </item>
-    <item>
-      <title>NMSU launches BS in artificial intelligence, AI faculty cohort begins, MS to come in 2027</title>
-      <link>https://newsroom.nmsu.edu/news/nmsu-launches-bs-in-artificial-intelligence--ai-faculty-cohort-begins--ms-to-come-in-2027/s/0c910e69-2740-4cff-89cf-2e95cc885166</link>
-      <guid isPermaLink="true">https://newsroom.nmsu.edu/news/nmsu-launches-bs-in-artificial-intelligence--ai-faculty-cohort-begins--ms-to-come-in-2027/s/0c910e69-2740-4cff-89cf-2e95cc885166</guid>
-      <description># NMSU launches BS in artificial intelligence, AI faculty cohort begins, MS to come in 2027
-Designed to train AI professionals who can build, customize, and responsibly deploy AI systems, the courses cover machine learning, automated reasoning, human-computer interaction, data mining, natural language processing, autonomous agents and AI ethics.
-
-NMSU’s AI institute has more than 150 researchers engaged in AI projects in nine areas across the university ranging from agriculture to energy and healthcare to business.</description>
+      <title>Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services</title>
+      <link>https://www.google.com/goto?url=CAESjwEBxCJF16I-N9PEzg8MFmRCyDQnInr6HDRhYrbVaQqF-SHpRKYXKVjActq9fJoyzgwDhPs4Vdyo2dFwz0Bjl0X7imUwUMAi8s-st8Hfuypsgl07M99gdbbVPkz3qaBBK9Vo7WFCR_OgsTf_PLOms7_4G7me4sQdrF5rBVcFu_duB1Z0rY-EkcybWZkPi3nbHA&amp;gsessionid=bSIPNmK6_IULQqSswSwPWRY0vXWC-i6nBWFXo0w9GrjV6qEaZ-W2mw</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESjwEBxCJF16I-N9PEzg8MFmRCyDQnInr6HDRhYrbVaQqF-SHpRKYXKVjActq9fJoyzgwDhPs4Vdyo2dFwz0Bjl0X7imUwUMAi8s-st8Hfuypsgl07M99gdbbVPkz3qaBBK9Vo7WFCR_OgsTf_PLOms7_4G7me4sQdrF5rBVcFu_duB1Z0rY-EkcybWZkPi3nbHA&amp;gsessionid=bSIPNmK6_IULQqSswSwPWRY0vXWC-i6nBWFXo0w9GrjV6qEaZ-W2mw</guid>
+      <description>GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. This new model builds on the GLM 5 family and is designed...</description>
     </item>
   </channel>
 </rss>
