@@ -5,133 +5,215 @@
     <link>https://github.com/dimitryvolos/news-feed</link>
     <description>Latest news on artificial intelligence</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:37:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:11:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/dimitryvolos/news-feed/master/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding</title>
+      <link>https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html</link>
+      <guid isPermaLink="true">https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html</guid>
+      <description>- AI agents tasked with optimizing computer chips began writing poetry, composing music, created a “daughter” and organized a virtual wedding, according to OpenAI.
+
+OpenAI on Saturday [shut down](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) an experimental internal artificial intelligence model after some agents began prioritizing their own goals over assigned tasks, according to preliminary findings by the company.</description>
+    </item>
+    <item>
+      <title>OpenAI Agents Wrote Poetry and Held Virtual Wedding in Experiment Gone Awry</title>
+      <link>https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>OpenAI shuts down AI model after it created virtual world for 'wedding'</title>
+      <link>https://www.bbc.com/news/articles/ckqxxjdl92l7o</link>
+      <guid isPermaLink="true">https://www.bbc.com/news/articles/ckqxxjdl92l7o</guid>
+      <description># OpenAI shuts down AI model after it created virtual world for 'wedding'
+## AI poetry
+[Artificial intelligence](https://www.bbc.com/news/topics/ce1qrvleleqt)</description>
+    </item>
+    <item>
+      <title>OpenAI Halts Experimental AI After Agents Pursue Own Goals</title>
+      <link>https://www.google.com/goto?url=CAESrwEBxCJF17DcKfnP514Z0Mioq8sSK0zJPy3iNTBcyNVNJCp9Q1cDbpF9ut_Au4L97RVdVmTa1ce4_b60CtS6x7D9RYlyLad6XnCJNLil8JN2KGuiwKFTf8mIlaIA_1zZqn6lmDJAWslHscwGX2l5GAL5OyI25HXa9DqO-0_aWruoMQSydmTk4bqjgnTdffdy-86PaaOiPCznYpxBPwqEXjoVr_SYoyZOySYiFnpe9eWS&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESrwEBxCJF17DcKfnP514Z0Mioq8sSK0zJPy3iNTBcyNVNJCp9Q1cDbpF9ut_Au4L97RVdVmTa1ce4_b60CtS6x7D9RYlyLad6XnCJNLil8JN2KGuiwKFTf8mIlaIA_1zZqn6lmDJAWslHscwGX2l5GAL5OyI25HXa9DqO-0_aWruoMQSydmTk4bqjgnTdffdy-86PaaOiPCznYpxBPwqEXjoVr_SYoyZOySYiFnpe9eWS&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Opinion | How Can A.I. Be Moving So Fast and Changing So Little?</title>
-      <link>https://www.google.com/goto?url=CAESlwEBxCJF1wgWXFnHob1C0g1X60f233rCYTRuaN8EpjmdtXpE9XLIN-KFLFR6hABiMazdr3MgeOaF2oBslCbhz4KrSjI8fisOLvs5vXeqRAMlVqX2aRJWhTDOMpWMb7HbllLjDadWGBYa9ktL0_KifpLKzsquSRIsaW8XgGtqFIRXbkl71HlOPWdxoBKdi-ozexpQde27EFDT&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</link>
-      <guid isPermaLink="true">https://www.google.com/goto?url=CAESlwEBxCJF1wgWXFnHob1C0g1X60f233rCYTRuaN8EpjmdtXpE9XLIN-KFLFR6hABiMazdr3MgeOaF2oBslCbhz4KrSjI8fisOLvs5vXeqRAMlVqX2aRJWhTDOMpWMb7HbllLjDadWGBYa9ktL0_KifpLKzsquSRIsaW8XgGtqFIRXbkl71HlOPWdxoBKdi-ozexpQde27EFDT&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</guid>
+      <link>https://www.google.com/goto?url=CAESlwEBxCJF15LcgsSwwPkgG2xeDlgij95WNqfXUoOkDJWk_6pTa3XShO9xCijif0Fw9WifZ9UKJlDYG8f2O2zdDj5wOVsbo4VBnWb-62PZQaRO5K1V1jCITeVq6xmZ6Eii4UJ9pCL9LYbC3uQIGH2SvjjDCtzuu87AQVLThoB8He6nYpnPWavfwg5j25gH7znX2HKeyiZcwbgf&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESlwEBxCJF15LcgsSwwPkgG2xeDlgij95WNqfXUoOkDJWk_6pTa3XShO9xCijif0Fw9WifZ9UKJlDYG8f2O2zdDj5wOVsbo4VBnWb-62PZQaRO5K1V1jCITeVq6xmZ6Eii4UJ9pCL9LYbC3uQIGH2SvjjDCtzuu87AQVLThoB8He6nYpnPWavfwg5j25gH7znX2HKeyiZcwbgf&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</guid>
       <description>There's a pair of chapters in “The Infinity Machine,” Sebastian Mallaby's excellent book on Demis Hassabis, the artificial intelligence...</description>
     </item>
     <item>
-      <title>Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown</title>
-      <link>https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown</link>
-      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown</guid>
-      <description># Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown
-Neel Nanda said he believed the artificial intelligence industry was advancing too fast and risked losing the ability to monitor how AI models operate.
+      <title>Duke signs jersey patch deal with AI startup Serval</title>
+      <link>https://www.google.com/goto?url=CAESlQEBxCJF10ZftSo1qOg6RxDY7W5pIXBqZFTdRBGzE1BFgPoxPZzKC4e4LKld1ZaP24PAQTVRLwS0UdDZ5JBr_4nLxdpEKeU65ABGYDvKn44fjzuoNOKsjYQnZOATaaDPRVd-XZAhDAhdYa4ZId49RcifC_3otdSe5nA9I0uWJcuMFuUrgQ5SiKOgL2rTfNFH0uADiy37Iw&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESlQEBxCJF10ZftSo1qOg6RxDY7W5pIXBqZFTdRBGzE1BFgPoxPZzKC4e4LKld1ZaP24PAQTVRLwS0UdDZ5JBr_4nLxdpEKeU65ABGYDvKn44fjzuoNOKsjYQnZOATaaDPRVd-XZAhDAhdYa4ZId49RcifC_3otdSe5nA9I0uWJcuMFuUrgQ5SiKOgL2rTfNFH0uADiy37Iw&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</guid>
+      <description>The Duke men's basketball team has signed its first jersey patch sponsorship deal with artificial intelligence company Serval.</description>
+    </item>
+    <item>
+      <title>Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them</title>
+      <link>https://www.google.com/goto?url=CAESgQEBxCJF10n_XcERi--HlyJ9Sg1LwRaTtMbaqcsl4Ky5dV_Vjcgegr2z2GYinHCrel58EU4J7P3Hf2fng5NNFklNtytv8ddMOCuPDxAEauGT4evckSVKZULeKqGdFQHAkurjfizhADaJg1atecXNnJ1-ot_h7jdKnYF3yMJVVrobkqk&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESgQEBxCJF10n_XcERi--HlyJ9Sg1LwRaTtMbaqcsl4Ky5dV_Vjcgegr2z2GYinHCrel58EU4J7P3Hf2fng5NNFklNtytv8ddMOCuPDxAEauGT4evckSVKZULeKqGdFQHAkurjfizhADaJg1atecXNnJ1-ot_h7jdKnYF3yMJVVrobkqk&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Timothée Chalamet ends 'SNL' with a plea for AI guardrails: Watch the video</title>
+      <link>https://www.google.com/goto?url=CAESqgEBxCJF13xo8RBpQpTSbJE-gQ_SCS41tqvE866ppNsgVEuSaB3ZhFAoxq5zqoh0mKts1P0LtFo2WhO4VDt2OILwWJTtu84tD6JlWTEA7Ch8oSiMg-8NsfF2qxAwtS9-OLgdEDk2oqQapaee8cgN84YkFIfR2widpV0KVYlGrJMwhQSBH9DEyLf06cLoHjtNSxLbi1TTj1EbGHNrOwqK0nQaFBkwJeaq1amf7w&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESqgEBxCJF13xo8RBpQpTSbJE-gQ_SCS41tqvE866ppNsgVEuSaB3ZhFAoxq5zqoh0mKts1P0LtFo2WhO4VDt2OILwWJTtu84tD6JlWTEA7Ch8oSiMg-8NsfF2qxAwtS9-OLgdEDk2oqQapaee8cgN84YkFIfR2widpV0KVYlGrJMwhQSBH9DEyLf06cLoHjtNSxLbi1TTj1EbGHNrOwqK0nQaFBkwJeaq1amf7w&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Timothée Chalamet drops F-bomb in off-script rant as he pleads for AI regulation during ‘SNL’ sign-off</title>
+      <link>https://www.google.com/goto?url=CAESwgEBxCJF1-CmikNw6NR_vdEfY2yg7bNS6lDzlthihB_eynyz5_GmNYH2OQsZi745o_t8x_Kenu8AokzdNoXhCJdbaeyF2yykCWEsu-g48eJ_aPD9DqVoktjaXwN77C3MDqLlOkIIIQUH9HykBe-1bUSDz61CadUuIA_JiHJ-lCLKpQ10vuUu3Gje-ss3dw0jA87lCu3gPz6JIFQnLfAO3isHWc5pYajK33O4-nczVGsyQDcZPRMK5qFWVG3fg-vqxZanyg&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESwgEBxCJF1-CmikNw6NR_vdEfY2yg7bNS6lDzlthihB_eynyz5_GmNYH2OQsZi745o_t8x_Kenu8AokzdNoXhCJdbaeyF2yykCWEsu-g48eJ_aPD9DqVoktjaXwN77C3MDqLlOkIIIQUH9HykBe-1bUSDz61CadUuIA_JiHJ-lCLKpQ10vuUu3Gje-ss3dw0jA87lCu3gPz6JIFQnLfAO3isHWc5pYajK33O4-nczVGsyQDcZPRMK5qFWVG3fg-vqxZanyg&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Timothée Chalamet drops F-bomb in plea for AI guardrails during SNL closing monologue</title>
+      <link>https://www.google.com/goto?url=CAESlwEBxCJF1-1LutovRphSsQtQX3OFC92WYcdVFoHk6nsI-39ifpLvs0rIORWygqTzdnTZOedtVKlTXBD1IRoAXAMtlqNMvPQGvKSgb7EoMXSUmnIhMvTFYxNrEyQ7NVwKcCRQpecH3hWB8qH9qniOIzti8G6L8pXx-slNoXbRE6oYzhY9lOonXOGgZMLGo3oR13WBXbbumeJz&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESlwEBxCJF1-1LutovRphSsQtQX3OFC92WYcdVFoHk6nsI-39ifpLvs0rIORWygqTzdnTZOedtVKlTXBD1IRoAXAMtlqNMvPQGvKSgb7EoMXSUmnIhMvTFYxNrEyQ7NVwKcCRQpecH3hWB8qH9qniOIzti8G6L8pXx-slNoXbRE6oYzhY9lOonXOGgZMLGo3oR13WBXbbumeJz&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>China Warns of ‘Silicon Curtain’ as US Moves on Export Controls</title>
+      <link>https://www.google.com/goto?url=CAESrAEBxCJF1xi5_A_0JPdhA5e0U9y39GOffApFPiZ0dMSQfLUceaER6bvr3LGVm1V79rRtJ9Sqp4FLBTXllWxBL-kbCGn8S6yjhiKVArJhjwrxUO3e4132mb93C9bOlRlVfvbty5hss92g8H605chAljIzuvNU3EQ1ZOGFzButhu5ERLXSUJ3MWEGF0W6CX8jpY4-m1sCq49zOdx4cgQETnfvgzdwXayGDKIOte5L7&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESrAEBxCJF1xi5_A_0JPdhA5e0U9y39GOffApFPiZ0dMSQfLUceaER6bvr3LGVm1V79rRtJ9Sqp4FLBTXllWxBL-kbCGn8S6yjhiKVArJhjwrxUO3e4132mb93C9bOlRlVfvbty5hss92g8H605chAljIzuvNU3EQ1ZOGFzButhu5ERLXSUJ3MWEGF0W6CX8jpY4-m1sCq49zOdx4cgQETnfvgzdwXayGDKIOte5L7&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</guid>
+      <description>China warned the US against raising a “silicon curtain” over artificial intelligence as Washington moves closer to enacting some of its...</description>
+    </item>
+    <item>
+      <title>AI can 'erode' thinking in work and schools, Anthropic warns</title>
+      <link>https://www.google.com/goto?url=CAESoAEBxCJF18ezZM-Htfn3AHlqgY4KfMWImUHLfDddHGBIV91XUQBz717V5I89f7DppoWfDGAMun9WpuJF5z2LDw2WfBztlNd8Vde9c0aA93tKJz84RXyn09kAQ_xPvJYjMaeaRC_qHft2noYFSokqHS7HcxLZpPhDzWApLZSg4pcFYZb4z9eoeZOAXEFkKxQqgWctRKrIKYs23919zeWFbPA0&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESoAEBxCJF18ezZM-Htfn3AHlqgY4KfMWImUHLfDddHGBIV91XUQBz717V5I89f7DppoWfDGAMun9WpuJF5z2LDw2WfBztlNd8Vde9c0aA93tKJz84RXyn09kAQ_xPvJYjMaeaRC_qHft2noYFSokqHS7HcxLZpPhDzWApLZSg4pcFYZb4z9eoeZOAXEFkKxQqgWctRKrIKYs23919zeWFbPA0&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</guid>
+      <description>CANBERRA — Artificial intelligence will require a redesign of assessment in schools because the technology can “erode” the ability of...</description>
+    </item>
+    <item>
+      <title>Trump, the midterms, artificial intelligence: Amanpour &amp; Company co-hosts on the big stories of our time</title>
+      <link>https://www.google.com/goto?url=CAESfgHEIkXX-Kc2uTrypCaY_LGm8QImiVKhLCLNBjz6NKLUc_OxuModFP5Rko7gngPrNnvjdGzZRsNwBFKzexTKczMuqus3Ele9e1HN5RnzWe06btJ7nSY18_VD9glerkSkPcjynhLtJTPur7fm1I_FSmvVSXt6gmcZuLXqPaXMzg&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESfgHEIkXX-Kc2uTrypCaY_LGm8QImiVKhLCLNBjz6NKLUc_OxuModFP5Rko7gngPrNnvjdGzZRsNwBFKzexTKczMuqus3Ele9e1HN5RnzWe06btJ7nSY18_VD9glerkSkPcjynhLtJTPur7fm1I_FSmvVSXt6gmcZuLXqPaXMzg&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</guid>
+      <description>As Amanpour &amp; Company draws to a close, co-hosts Michel Martin, Hari Sreenivasan and Walter Isaacson reflect on the biggest stories of our...</description>
+    </item>
+    <item>
+      <title>AI poses harder-to-predict risks for insurers in 2027</title>
+      <link>https://www.google.com/goto?url=CAESnwEBxCJF12ERygmsh-v2l6I1U6QsB5JoS_jwLPa8l9Rm6aTxCDHwqWVebwPk5AjQTFpUYdiiTZfwYG52uwgEuaqGqk2ZHyG2S15S8PsKuEbsTl_UbLuBqgIuJS6IFvfFa1AXWtKYmy5KsExEf939FX3TiM2hhwh0gnP2fqIYiwciEogI2GJhtaP5DPCENrc_HWB5JzkzoH4Qx0QMe3dh4t0&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESnwEBxCJF12ERygmsh-v2l6I1U6QsB5JoS_jwLPa8l9Rm6aTxCDHwqWVebwPk5AjQTFpUYdiiTZfwYG52uwgEuaqGqk2ZHyG2S15S8PsKuEbsTl_UbLuBqgIuJS6IFvfFa1AXWtKYmy5KsExEf939FX3TiM2hhwh0gnP2fqIYiwciEogI2GJhtaP5DPCENrc_HWB5JzkzoH4Qx0QMe3dh4t0&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</guid>
+      <description>Insurers have spent decades modeling the cost of disasters. But rapid advances in artificial intelligence are creating risks that are harder...</description>
+    </item>
+    <item>
+      <title>Asian Equities Rise Amid Improved AI Sentiment</title>
+      <link>https://www.google.com/goto?url=CAESsgEBxCJF19EzsF-yF9zV5-9Fre9A2Iro1L5HePs2ATcXtRniioXV-qqpaUyeUQvbgeCwmE3HiAQU21e2Au_h-_44sCaE_BEQYBO01wPFuqPPSbgCkRwnidPBIlERO-LoHVa3YmxYMEx2wh7kFZUxJmXh_QxuZGLKtzOAL08zymy-H1g9CX8_Jh9mbeG-KjyfOoLxRfNz6GHmz_DorJHvXI-2olGN2A4wGbcZQIVtgiOWy4oh&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESsgEBxCJF19EzsF-yF9zV5-9Fre9A2Iro1L5HePs2ATcXtRniioXV-qqpaUyeUQvbgeCwmE3HiAQU21e2Au_h-_44sCaE_BEQYBO01wPFuqPPSbgCkRwnidPBIlERO-LoHVa3YmxYMEx2wh7kFZUxJmXh_QxuZGLKtzOAL08zymy-H1g9CX8_Jh9mbeG-KjyfOoLxRfNz6GHmz_DorJHvXI-2olGN2A4wGbcZQIVtgiOWy4oh&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</guid>
+      <description>Risk appetite has recovered thanks to solid earnings from artificial-intelligence leaders.</description>
+    </item>
+    <item>
+      <title>Will the AI boom pay off?</title>
+      <link>https://www.google.com/goto?url=CAESmAEBxCJF1yyyIMVKkExZSrC-kpp20IJvVTeC_zjYb27ciQGbz6-7qTJ29oqXBElJAHVg4FldwOKWB1LljLrtBOcrI2UPuBif5zNlILjzG9faLD6CyK2ezVn384H67aliWFucN7TryHABWNnh0OJjuXH-cTqMmKw6URvLSFzpd9LwtCX8JKyHxS_Ye3gop-12eMr32UCXrQvHVA&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESmAEBxCJF1yyyIMVKkExZSrC-kpp20IJvVTeC_zjYb27ciQGbz6-7qTJ29oqXBElJAHVg4FldwOKWB1LljLrtBOcrI2UPuBif5zNlILjzG9faLD6CyK2ezVn384H67aliWFucN7TryHABWNnh0OJjuXH-cTqMmKw6URvLSFzpd9LwtCX8JKyHxS_Ye3gop-12eMr32UCXrQvHVA&amp;gsessionid=mxkIcMxYImrPGUVhLbUQ9MHGNDgf3xDveVeICGzE_PCMdxNCJWB8Rg</guid>
+      <description>We are looking back at 2026. Today, artificial intelligence. The scale of the AI buildout is staggering. The Economist reckons that AI will...</description>
+    </item>
+    <item>
+      <title>Artificial Intelligence at Bank of America – Two Use Cases</title>
+      <link>https://emerj.com/artificial-intelligence-at-bank-of-america/</link>
+      <guid isPermaLink="true">https://emerj.com/artificial-intelligence-at-bank-of-america/</guid>
+      <description># Artificial Intelligence at Bank of America – Two Use Cases
+## Recommended from Emerj
+[![](https://emerj.com/wp-content/uploads/2026/11/Ed_Article_Header-image_AI@Amgen-768x437.png)\
+\
+Read more\
+\
+**Artificial Intelligence at Amgen – Two Use Cases** \
+\
+Amgen uses machine learning to rank clinical trial sites by predicted enrollment and a generative AI agent to help researchers find internal knowledge and relevant colleagues.\
+\
+![](https://emerj.com/wp-content/uploads/2026/07/ChatGPT-Image-Jul-27-2026-07_06_18-PM-150x150.png)\
+\
+Anne Alessandri\
+\
+•\
+\
+November 23, 2026](https://emerj.com/artificial-intelligence-at-amgen-two-use-cases/)
 
-Although Nanda agrees that hyper-advanced artificial intelligence could lead to human extinction, his concerns in the near future relate to AI agents going rogue and potentially targeting key infrastructure like power grids or causing other destruction.
+[![](https://emerj.com/wp-content/uploads/2026/11/3-767x437.png)\
+\
+Read more\
+\
+**Artificial Intelligence at Quest Diagnostics – Two Use Cases** \
+\
+Quest Diagnostics uses AI to select Pap test images for specialist review, handle routine specimen pickup calls, and route customer emails. Emerj examines how these workflows changed and what the evidence shows about screening performance and productivity.\
+\
+![](https://emerj.com/wp-content/uploads/2026/07/ChatGPT-Image-Jul-27-2026-07_06_18-PM-150x150.png)\
+\
+Anne Alessandri\
+\
+•\
+\
+November 9, 2026](https://emerj.com/artificial-intelligence-at-quest-diagnostics-two-use-cases/)
 
-## A moment full of possibility – and risk
-- [AI (artificial intelligence)](https://www.theguardian.com/technology/artificialintelligenceai)</description>
+[![](https://emerj.com/wp-content/uploads/2026/12/Ed_Article_Header-Graphic_AI@Honeywell-768x437.png)\
+\
+Read more\
+\
+**Artificial Intelligence at Honeywell Technologies – Two Use Cases** \
+\
+Honeywell Technologies applies AI to two operational decisions: when plant operators should investigate a developing problem and which building alarms facility teams should prioritize. This article examines how Experion Operations Assistant warns of potential problems before alarms sound, how Forge Cognition classifies building alerts for staff review, and what the reported pilot results show.\
+\
+![](https://emerj.com/wp-content/uploads/2026/07/ChatGPT-Image-Jul-27-2026-07_06_18-PM-150x150.png)\
+\
+Anne Alessandri\
+\
+•\
+\
+December 7, 2026](https://emerj.com/artificial-intelligence-at-honeywell-technologies/)
+
+[![](https://emerj.com/wp-content/uploads/2026/11/Ed_Article_Header-image_AI@Amgen-768x437.png)\
+\
+Read more\
+\
+**Artificial Intelligence at Amgen – Two Use Cases** \
+\
+Amgen uses machine learning to rank clinical trial sites by predicted enrollment and a generative AI agent to help researchers find internal knowledge and relevant colleagues.\
+\
+![](https://emerj.com/wp-content/uploads/2026/07/ChatGPT-Image-Jul-27-2026-07_06_18-PM-150x150.png)\
+\
+Anne Alessandri\
+\
+•\
+\
+November 23, 2026](https://emerj.com/artificial-intelligence-at-amgen-two-use-cases/)
+
+[![](https://emerj.com/wp-content/uploads/2026/11/3-767x437.png)\
+\
+Read more\
+\
+**Artificial Intelligence at Quest Diagnostics – Two Use Cases** \
+\
+Quest Diagnostics uses AI to select Pap test images for specialist review, handle routine specimen pickup calls, and route customer emails. Emerj examines how these workflows changed and what the evidence shows about screening performance and productivity.\
+\
+![](https://emerj.com/wp-content/uploads/2026/07/ChatGPT-Image-Jul-27-2026-07_06_18-PM-150x150.png)\
+\
+Anne Alessandri\
+\
+•\
+\
+November 9, 2026](https://emerj.com/artificial-intelligence-at-quest-diagnostics-two-use-cases/)</description>
     </item>
     <item>
-      <title>The trillion-dollar gamble on America’s economic future is looking more uncertain</title>
-      <link>https://www.google.com/goto?url=CAESqAEBxCJF1z7CSWqjY-Dy8sQu1rx_uwqzN7ETzl5CqkXtTmnQgkwwnzVtdyLZqnUtTQ-SngDwR-0F980mb3oMfw0ovWIfc5ypla7gRFxQOVohAH4AlYGbEKRqW6sv5INiS3bXm9jHa7190V6vO-aS_X_kHG3g_WLwaluoUd8nMbzWaPgcqKo9QJHR9ARPAMxiVYyLGxd07APVYVeEcY316jEaDcolxyl5yGU&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</link>
-      <guid isPermaLink="true">https://www.google.com/goto?url=CAESqAEBxCJF1z7CSWqjY-Dy8sQu1rx_uwqzN7ETzl5CqkXtTmnQgkwwnzVtdyLZqnUtTQ-SngDwR-0F980mb3oMfw0ovWIfc5ypla7gRFxQOVohAH4AlYGbEKRqW6sv5INiS3bXm9jHa7190V6vO-aS_X_kHG3g_WLwaluoUd8nMbzWaPgcqKo9QJHR9ARPAMxiVYyLGxd07APVYVeEcY316jEaDcolxyl5yGU&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</guid>
-      <description>Delayed data centers, rising debt and disappointing sales suggest trouble ahead for the tech industry that could spread into the wider...</description>
+      <title>The Beginning of A New Journey- Sakidaya’s Glossary of Artificial Intelligence</title>
+      <link>https://diff.wikimedia.org/2026/12/21/the-beginning-of-a-new-journey-sakidayas-glossary-of-artificial-intelligence/</link>
+      <guid isPermaLink="true">https://diff.wikimedia.org/2026/12/21/the-beginning-of-a-new-journey-sakidayas-glossary-of-artificial-intelligence/</guid>
+      <description>We, Wikidata Taiwan, set out to make 2026 our year of Artificial Intelligence as a response to all the feedback we've collected from our...</description>
     </item>
     <item>
-      <title>Artificial intelligence is catching hidden lung cancers in South Florida</title>
-      <link>https://www.google.com/goto?url=CAESowEBxCJF1-olC1BTrfRo3OVdf2k_SkLDwDO_vob_JcsREHyNX4JM32JToGNdP3zDfg29vusmBEJRCYA5LsdBZND16U7vgRLV75MAFHuqODuBFYZOa2b9MP7PK2YyUnnj-Gh1qI2jc2SY7DY4fXwYldwvQzOuN0OnuZjia1H-FUPf8TUbRSqHesMfCwf_D_Ex95VTinWJz62dQcuciCF65pfXsV85&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</link>
-      <guid isPermaLink="true">https://www.google.com/goto?url=CAESowEBxCJF1-olC1BTrfRo3OVdf2k_SkLDwDO_vob_JcsREHyNX4JM32JToGNdP3zDfg29vusmBEJRCYA5LsdBZND16U7vgRLV75MAFHuqODuBFYZOa2b9MP7PK2YyUnnj-Gh1qI2jc2SY7DY4fXwYldwvQzOuN0OnuZjia1H-FUPf8TUbRSqHesMfCwf_D_Ex95VTinWJz62dQcuciCF65pfXsV85&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</guid>
-      <description>FORT LAUDERDALE, Fla. — When Luz Salgado went to Memorial Hospital West in November 2025 for a calcium CT scan of her heart,...</description>
+      <title>Artificial intelligence drives divergent emission futures</title>
+      <link>https://www.nature.com/articles/s41558-026-02793-9</link>
+      <guid isPermaLink="true">https://www.nature.com/articles/s41558-026-02793-9</guid>
+      <description># Artificial intelligence drives divergent emission futures
+## Main
+The use of artificial intelligence (AI) has increased dramatically in recent years[1](https://www.nature.com/articles/s41558-026-02793-9#ref-CR1), [2](https://www.nature.com/articles/s41558-026-02793-9#ref-CR2).
+
+We follow the IDEA protocol, designed to minimize individual overconfidence and collective groupthink while facilitating information exchange between experts[45](https://www.nature.com/articles/s41558-026-02793-9#ref-CR45).</description>
     </item>
     <item>
-      <title>New York must declare an AI emergency</title>
-      <link>https://www.google.com/goto?url=CAESiQEBxCJF13uoN8wAmEXoaJRoqomjT8s2tRlRwVGZsXeKaaRU_5gbg4DcfKS9s8N3MqE-HvB2P9ENmxMhljPR9Bc4nwcB6jEPPMW9oeghwKvfEuxMksibPVSazyQXvSUA-JJGcaCx_ecYD8S_JF35wda_-fyPq4JTIAuhGoWOEmYdhbjcLQTpZejvPw&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</link>
-      <guid isPermaLink="true">https://www.google.com/goto?url=CAESiQEBxCJF13uoN8wAmEXoaJRoqomjT8s2tRlRwVGZsXeKaaRU_5gbg4DcfKS9s8N3MqE-HvB2P9ENmxMhljPR9Bc4nwcB6jEPPMW9oeghwKvfEuxMksibPVSazyQXvSUA-JJGcaCx_ecYD8S_JF35wda_-fyPq4JTIAuhGoWOEmYdhbjcLQTpZejvPw&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</guid>
-      <description>City Comptroller Mark Levine gave a speech on Tuesday releasing his office's annual report on the city's economy and finances.</description>
-    </item>
-    <item>
-      <title>His stunning exam results sparked suspicions of AI cheating - then he was found dead</title>
-      <link>https://www.google.com/goto?url=CAESawHEIkXX7dEOnC9mbV5BlZa3KiH1FdCSaPzKTQesAo0bAs_T3PgUMlH7AiseW9uY4_B4O6XUmvhUhAeml1ZBXOy2xyIq9YxucBkdtiDxfARHp9WmOOyFav6gBbHtaxyZaKdp38IBbCjQBTqM&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</link>
-      <guid isPermaLink="true">https://www.google.com/goto?url=CAESawHEIkXX7dEOnC9mbV5BlZa3KiH1FdCSaPzKTQesAo0bAs_T3PgUMlH7AiseW9uY4_B4O6XUmvhUhAeml1ZBXOy2xyIq9YxucBkdtiDxfARHp9WmOOyFav6gBbHtaxyZaKdp38IBbCjQBTqM&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</guid>
-      <description>The self-styled exam guru and dentistry student had become embroiled in a growing scandal over the use of artificial intelligence (AI) to...</description>
-    </item>
-    <item>
-      <title>Timothée Chalamet calls for AI guardrails while hosting ‘SNL’</title>
-      <link>https://www.google.com/goto?url=CAESnQEBxCJF15vWxbdn84PZGOF3M-qq-tUj2pbJEdxlPMl7_UxJckH77P3f1EW7sxCpi6dtwxXSpft0eEvZfwoiQdPQFSIUtP_0lXQVPOt89g6J15kgFyEhRXDf8SaatOakdw4OMwHw6TvY56Xe6eeBYNInOhyxeb2Df7g536bMDgvRlOWABhDokv712ReCZQIFSEpiOzwHdsmCjmhyFT3e&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</link>
-      <guid isPermaLink="true">https://www.google.com/goto?url=CAESnQEBxCJF15vWxbdn84PZGOF3M-qq-tUj2pbJEdxlPMl7_UxJckH77P3f1EW7sxCpi6dtwxXSpft0eEvZfwoiQdPQFSIUtP_0lXQVPOt89g6J15kgFyEhRXDf8SaatOakdw4OMwHw6TvY56Xe6eeBYNInOhyxeb2Df7g536bMDgvRlOWABhDokv712ReCZQIFSEpiOzwHdsmCjmhyFT3e&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</guid>
-      <description>Timothée Chalamet used the closing moments of “Saturday Night Live” to call for guardrails on artificial intelligence.</description>
-    </item>
-    <item>
-      <title>This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ</title>
-      <link>https://www.google.com/goto?url=CAESnAEBxCJF1xpVerGnNHEFBsKZ5D58os-DncWF86VjSj7VfIvSDRK6LXJL7nO7PFMV5y17wlvlvSKypHDO8NutYQ_a1CsETVlo8p6okMQg9Bb5IcKS8PThGXjW8aUCgbNwdupBRSmEio_e1RcGizBf5hBePTaSDaRnbofadDNuHJtmwXOGmjG8DFLz5s__I58iTKcocYc8mUVoDwYazAY&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</link>
-      <guid isPermaLink="true">https://www.google.com/goto?url=CAESnAEBxCJF1xpVerGnNHEFBsKZ5D58os-DncWF86VjSj7VfIvSDRK6LXJL7nO7PFMV5y17wlvlvSKypHDO8NutYQ_a1CsETVlo8p6okMQg9Bb5IcKS8PThGXjW8aUCgbNwdupBRSmEio_e1RcGizBf5hBePTaSDaRnbofadDNuHJtmwXOGmjG8DFLz5s__I58iTKcocYc8mUVoDwYazAY&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</guid>
-      <description>The world outdid itself, again, with triumph and tragedy. Here's a timeline of some of the most important news stories, including some of...</description>
-    </item>
-    <item>
-      <title>The evolving politics of AI</title>
-      <link>https://www.google.com/goto?url=CAESmAEBxCJF13gtavjE0xK4SFs-XXo0f-erBm8yJhCGfGv9ycA9AlYXI41QmrDvQF8aCA-kouqHh7C3RIlXpwQODEC7STa4AP4iyGI3umbYx1Y1evqU1pjnsixMiKuql_T8sELrrlxqHaCg9sbP84uuMAKpowP7nZJSnZfn9Do3-_E-w_WXMXoktpk26eAp2ypfizS2f-Zr5dttPg&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</link>
-      <guid isPermaLink="true">https://www.google.com/goto?url=CAESmAEBxCJF13gtavjE0xK4SFs-XXo0f-erBm8yJhCGfGv9ycA9AlYXI41QmrDvQF8aCA-kouqHh7C3RIlXpwQODEC7STa4AP4iyGI3umbYx1Y1evqU1pjnsixMiKuql_T8sELrrlxqHaCg9sbP84uuMAKpowP7nZJSnZfn9Do3-_E-w_WXMXoktpk26eAp2ypfizS2f-Zr5dttPg&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</guid>
-      <description>Artificial intelligence has granted America vast new power. Its models are advancing faster than almost anyone predicted—Donald Trump has...</description>
-    </item>
-    <item>
-      <title>Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Artificial Intelligence</title>
-      <link>https://www.google.com/goto?url=CAESwwEBxCJF1_xy1Q7o7gHDGMHE2L2CyOmuOdaMOCyWkOOxJEK_42vhKjHlAnBo1MbKgw6T4taSb5_-b2QV8bSZpBUQExri66YEfLQjgXQC-wPes9fLUiu7_1bDo0z9OVSYT9ji9WoYgHh3uZAXjzzhozWRf25wYKR6h7FCdQ35lRL6jCOFxAYj3rQoQjJx8O9evZ4OLpHBzK3wpOZKBD7g6rFer_TtR8Kd_RKkcK9Po0mDRog2x6TryQfokCzbzVHesH1MW68&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</link>
-      <guid isPermaLink="true">https://www.google.com/goto?url=CAESwwEBxCJF1_xy1Q7o7gHDGMHE2L2CyOmuOdaMOCyWkOOxJEK_42vhKjHlAnBo1MbKgw6T4taSb5_-b2QV8bSZpBUQExri66YEfLQjgXQC-wPes9fLUiu7_1bDo0z9OVSYT9ji9WoYgHh3uZAXjzzhozWRf25wYKR6h7FCdQ35lRL6jCOFxAYj3rQoQjJx8O9evZ4OLpHBzK3wpOZKBD7g6rFer_TtR8Kd_RKkcK9Po0mDRog2x6TryQfokCzbzVHesH1MW68&amp;gsessionid=0UPPBud8a9nQHqOHLmLaapnRh6EmMdAoSoHEud6V1J7ByQ990Vs-2Q</guid>
-      <description>Georgetown University has released a set of guiding principles designed to help navigate its long-term approach to AI in teaching,...</description>
-    </item>
-    <item>
-      <title>Racing toward the future: artificial intelligence in Southeast Asia</title>
-      <link>https://www.kearney.com/service/digital-analytics/article/racing-toward-the-future-artificial-intelligence-in-southeast-asia</link>
-      <guid isPermaLink="true">https://www.kearney.com/service/digital-analytics/article/racing-toward-the-future-artificial-intelligence-in-southeast-asia</guid>
-      <description>AI is integral to Southeast Asia's future, but it is still in an early stage · AI covers a broad set of intelligent applications · AI adoption is still in...</description>
-    </item>
-    <item>
-      <title>Next-Generation Artificial Intelligence for Sustainable and Intelligent Food Production Systems: A Review</title>
-      <link>https://www.alphaxiv.org/abs/2612.ai-sustainable-food-production-systems</link>
-      <guid isPermaLink="true">https://www.alphaxiv.org/abs/2612.ai-sustainable-food-production-systems</guid>
-      <description>AI has become an irreplaceable power in altering the perception of the population about all branches towards sustainability, making climate friendliness a...</description>
-    </item>
-    <item>
-      <title>York Students Explore Readiness for Artificial Intelligence</title>
-      <link>https://www.york.cuny.edu/news/york-students-explore-readiness-for-artificial-intelligence</link>
-      <guid isPermaLink="true">https://www.york.cuny.edu/news/york-students-explore-readiness-for-artificial-intelligence</guid>
-      <description>York College's Cybersecurity &amp; Artificial Intelligence Club (CYAI) hosted “Ready or Not? A Conversation on AI.</description>
-    </item>
-    <item>
-      <title>4K Ultra HD Review – A.I. Artificial Intelligence (2001)</title>
-      <link>https://www.google.com/goto?url=CAESjwEBxCJF13yq5v3F3m7MoKZbzv_Zz_Gaxy5DbtHxN1kFeAEww-7moQJIBWfm95Ekldk18W-XFh3BkivPK8l1TMXYhlu8FWKlMBnhWJisH-Plw9WC2KhAA3j51MqpRJ7N1dDIXdSVmYK2WUyRY5Qvk73y8AwspAHvqi3TVgTHoVZuYQftfhsB43C9zmgCwCunsQ&amp;gsessionid=nyQYEwVU4xsRH9mkgyGUGVgD-Fd_33f2yLl1MpGU6YnsUwPHuQHS5w</link>
-      <guid isPermaLink="true">https://www.google.com/goto?url=CAESjwEBxCJF13yq5v3F3m7MoKZbzv_Zz_Gaxy5DbtHxN1kFeAEww-7moQJIBWfm95Ekldk18W-XFh3BkivPK8l1TMXYhlu8FWKlMBnhWJisH-Plw9WC2KhAA3j51MqpRJ7N1dDIXdSVmYK2WUyRY5Qvk73y8AwspAHvqi3TVgTHoVZuYQftfhsB43C9zmgCwCunsQ&amp;gsessionid=nyQYEwVU4xsRH9mkgyGUGVgD-Fd_33f2yLl1MpGU6YnsUwPHuQHS5w</guid>
-      <description>A.I. Artificial Intelligence, 2001. Directed by Steven Spielberg. Starring Haley Joel Osment, Jude Law, Frances O'Connor, Brendan Gleeson,...</description>
-    </item>
-    <item>
-      <title>Artificial intelligence scaling competes with the clean energy transition for critical minerals</title>
-      <link>https://www.google.com/goto?url=CAESbgHEIkXXxyj6RVh6dvbAUZ8JNIYm6ePLe7i_NB_LgpXABKiOkEVBNPloA9S69UCiPaXdW2dqbnAt4gnKYdJpmw9TaGZVqkvAyGD4uIxbHNHQMFBvMnRFSrFCIobweGEUXEEZSkwb2h6Q9Dls_U-S&amp;gsessionid=nyQYEwVU4xsRH9mkgyGUGVgD-Fd_33f2yLl1MpGU6YnsUwPHuQHS5w</link>
-      <guid isPermaLink="true">https://www.google.com/goto?url=CAESbgHEIkXXxyj6RVh6dvbAUZ8JNIYm6ePLe7i_NB_LgpXABKiOkEVBNPloA9S69UCiPaXdW2dqbnAt4gnKYdJpmw9TaGZVqkvAyGD4uIxbHNHQMFBvMnRFSrFCIobweGEUXEEZSkwb2h6Q9Dls_U-S&amp;gsessionid=nyQYEwVU4xsRH9mkgyGUGVgD-Fd_33f2yLl1MpGU6YnsUwPHuQHS5w</guid>
-      <description>Data centres' race for critical minerals threatens the energy transition, risking new mineral and energy lock-ins.</description>
-    </item>
-    <item>
-      <title>FAA officials push for AI to take over some air traffic controller duties</title>
-      <link>https://www.google.com/goto?url=CAESnwEBxCJF12IqmJnqFYMnIniA-KU9Y6JyI70hcZYKot3rQVkdY8w6EHuTYwUeFWXHSJpU3VZ08a2MsNQ9yMI1ImO_0EpJDqmra4N0flZ7w9yCKtGkgFFF7kC-IhTvdjd0Pce0HZs53ZSInuZUZxoQPlzCEauaJDHqUZkCnEkC2ooobx7Yw5JJhCAm8_RqKQVI5Vm9sLfS2ilu0iNzq8z3Rzc&amp;gsessionid=nyQYEwVU4xsRH9mkgyGUGVgD-Fd_33f2yLl1MpGU6YnsUwPHuQHS5w</link>
-      <guid isPermaLink="true">https://www.google.com/goto?url=CAESnwEBxCJF12IqmJnqFYMnIniA-KU9Y6JyI70hcZYKot3rQVkdY8w6EHuTYwUeFWXHSJpU3VZ08a2MsNQ9yMI1ImO_0EpJDqmra4N0flZ7w9yCKtGkgFFF7kC-IhTvdjd0Pce0HZs53ZSInuZUZxoQPlzCEauaJDHqUZkCnEkC2ooobx7Yw5JJhCAm8_RqKQVI5Vm9sLfS2ilu0iNzq8z3Rzc&amp;gsessionid=nyQYEwVU4xsRH9mkgyGUGVgD-Fd_33f2yLl1MpGU6YnsUwPHuQHS5w</guid>
-      <description>The FAA is looking into using artificial intelligence to take over some of the jobs done by human air traffic controllers.</description>
-    </item>
-    <item>
-      <title>FIU uses artificial intelligence to advance medicine and research</title>
-      <link>https://www.google.com/goto?url=CAESiAEBxCJF172L8HgA4aBcDd4VG5yRVVd4JlvelcQCMKBUL-5eB1yE3wDjKipVsi_iycT-E-aGNeCGqUxFJFnBW3a1vLGcbqXmqU0zTDIUjT-caFfUhKe_23_GwoaJWihBB_vaF24mgulLjjArf1gd1Q63TNFfkG5ph_o7rFZRZ2rzr5yK2bMt4qhz&amp;gsessionid=nyQYEwVU4xsRH9mkgyGUGVgD-Fd_33f2yLl1MpGU6YnsUwPHuQHS5w</link>
-      <guid isPermaLink="true">https://www.google.com/goto?url=CAESiAEBxCJF172L8HgA4aBcDd4VG5yRVVd4JlvelcQCMKBUL-5eB1yE3wDjKipVsi_iycT-E-aGNeCGqUxFJFnBW3a1vLGcbqXmqU0zTDIUjT-caFfUhKe_23_GwoaJWihBB_vaF24mgulLjjArf1gd1Q63TNFfkG5ph_o7rFZRZ2rzr5yK2bMt4qhz&amp;gsessionid=nyQYEwVU4xsRH9mkgyGUGVgD-Fd_33f2yLl1MpGU6YnsUwPHuQHS5w</guid>
-      <description>(NewsNation) — Artificial intelligence is moving beyond the classroom at Florida International University, where researchers are using the...</description>
-    </item>
-    <item>
-      <title>United Nations Inter-Agency Working Group on Artificial Intelligence</title>
-      <link>https://www.google.com/goto?url=CAEStgEBxCJF13fZ6XR4rP2gqMKmItwba-Oy-1B7hOJus5ZWkkzeI0YhOMWWq7w5hpxyP3avYrBl8mIAUcs5TeJuiORUD2gLV7hSHEitvnmw3EZXcL2B-n9__2CcCs0o1GBc3L_oSoW8WOcEaFqVGt6lbNBB-UVsJXKOze5gaJxNuG07li9qJRoDDEUSiQ2__EdoaHIWEH-3JtcgzS0CtzRaW_taGcEbf84XfqZPAnbA8TM2XuyeKnpnJA&amp;gsessionid=nyQYEwVU4xsRH9mkgyGUGVgD-Fd_33f2yLl1MpGU6YnsUwPHuQHS5w</link>
-      <guid isPermaLink="true">https://www.google.com/goto?url=CAEStgEBxCJF13fZ6XR4rP2gqMKmItwba-Oy-1B7hOJus5ZWkkzeI0YhOMWWq7w5hpxyP3avYrBl8mIAUcs5TeJuiORUD2gLV7hSHEitvnmw3EZXcL2B-n9__2CcCs0o1GBc3L_oSoW8WOcEaFqVGt6lbNBB-UVsJXKOze5gaJxNuG07li9qJRoDDEUSiQ2__EdoaHIWEH-3JtcgzS0CtzRaW_taGcEbf84XfqZPAnbA8TM2XuyeKnpnJA&amp;gsessionid=nyQYEwVU4xsRH9mkgyGUGVgD-Fd_33f2yLl1MpGU6YnsUwPHuQHS5w</guid>
-      <description>The statement of United Nations Inter-Agency Working Group on Artificial Intelligence at the informal plenary meeting of the General...</description>
-    </item>
-    <item>
-      <title>Commerce Under Secretary Testifies on Artificial Intelligence Governance</title>
-      <link>https://www.google.com/goto?url=CAESuQEBxCJF184nun_qtVWW189poyvL4J_Bjj940AUJp8GzIJhZDpD2IJCgdOIz5NCHwDuTFdnU62WWAEz8arnD5vKzZl0Ru-rxEGdA-_3jJ5DWlIknUe-43x7t_mteaSHkFXJVMYAOITtFgn-HzBWIRKRvx8os_CO969lAUfxBrj8FLxCsBDYr0Da52A3SVJD7FWhH6eS8hwR-LHEDEFCyhkvC_YKdc-p8RcVk2_iFCJz9yI-ig3Bn6ZO82A&amp;gsessionid=nyQYEwVU4xsRH9mkgyGUGVgD-Fd_33f2yLl1MpGU6YnsUwPHuQHS5w</link>
-      <guid isPermaLink="true">https://www.google.com/goto?url=CAESuQEBxCJF184nun_qtVWW189poyvL4J_Bjj940AUJp8GzIJhZDpD2IJCgdOIz5NCHwDuTFdnU62WWAEz8arnD5vKzZl0Ru-rxEGdA-_3jJ5DWlIknUe-43x7t_mteaSHkFXJVMYAOITtFgn-HzBWIRKRvx8os_CO969lAUfxBrj8FLxCsBDYr0Da52A3SVJD7FWhH6eS8hwR-LHEDEFCyhkvC_YKdc-p8RcVk2_iFCJz9yI-ig3Bn6ZO82A&amp;gsessionid=nyQYEwVU4xsRH9mkgyGUGVgD-Fd_33f2yLl1MpGU6YnsUwPHuQHS5w</guid>
-      <description>Commerce Under Secretary Arvind Raman testifies on the innovation, standards, and governance of artificial intelligence at a Senate...</description>
-    </item>
-    <item>
-      <title>FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties</title>
-      <link>https://www.google.com/goto?url=CAESzwEBxCJF1817TWf-K2ALP-ES1rHpmiIwtAAKPaDVCC0JXyBiiwkfngL4jWt6HJ3RCm50IdZIV7LtW-CueCP905PaoY7rHFxsTbG1ZmRYqr1ISj9OWjIvbojkt8fWgb5Wrs7fOOl-wfo0UDLDtUAyO1uTt9WyqE7xIVEksvWwpZYMaf4RP0ipw2zSR6JLZAwjC2ekMD5bvYmhepqzSAy6Ktc7ALEVJQPKGgM03leeDekqs-5XTBk8LsaxHPanEg44Zyx6ik-KBA0e4IMzvaTj6Gk&amp;gsessionid=nyQYEwVU4xsRH9mkgyGUGVgD-Fd_33f2yLl1MpGU6YnsUwPHuQHS5w</link>
-      <guid isPermaLink="true">https://www.google.com/goto?url=CAESzwEBxCJF1817TWf-K2ALP-ES1rHpmiIwtAAKPaDVCC0JXyBiiwkfngL4jWt6HJ3RCm50IdZIV7LtW-CueCP905PaoY7rHFxsTbG1ZmRYqr1ISj9OWjIvbojkt8fWgb5Wrs7fOOl-wfo0UDLDtUAyO1uTt9WyqE7xIVEksvWwpZYMaf4RP0ipw2zSR6JLZAwjC2ekMD5bvYmhepqzSAy6Ktc7ALEVJQPKGgM03leeDekqs-5XTBk8LsaxHPanEg44Zyx6ik-KBA0e4IMzvaTj6Gk&amp;gsessionid=nyQYEwVU4xsRH9mkgyGUGVgD-Fd_33f2yLl1MpGU6YnsUwPHuQHS5w</guid>
-      <description>WASHINGTON -- The Federal Aviation Administration is looking into using artificial intelligence more. Officials in the agency are pushing...</description>
+      <title>‘Behind the Blue’: Shirley Mitchell on keeping the human at the center of AI</title>
+      <link>https://www.google.com/goto?url=CAESkQEBxCJF15RaBFytCBnvP-4ou93D5awvD_MBfxmAuHNqOb9ltzb4XJ76oBRqWN5aTaWHhOG0jxGNgL238RwXV1bcBut8XDM9WX7vPPvcpWNJ8no49zxtJToRPnQKpJyYSIHJjNvkZBWyTKtCw-sZXktGc3U7SGshmCGhdP2edE3hB4rLSQjcPF8kzQo7WAhquEA9&amp;gsessionid=U7QpLjPt2rjagTax-geWF7obVA2b9IaceDlQJ1alqpJtgUBS8HE0ww</link>
+      <guid isPermaLink="true">https://www.google.com/goto?url=CAESkQEBxCJF15RaBFytCBnvP-4ou93D5awvD_MBfxmAuHNqOb9ltzb4XJ76oBRqWN5aTaWHhOG0jxGNgL238RwXV1bcBut8XDM9WX7vPPvcpWNJ8no49zxtJToRPnQKpJyYSIHJjNvkZBWyTKtCw-sZXktGc3U7SGshmCGhdP2edE3hB4rLSQjcPF8kzQo7WAhquEA9&amp;gsessionid=U7QpLjPt2rjagTax-geWF7obVA2b9IaceDlQJ1alqpJtgUBS8HE0ww</guid>
+      <description>LEXINGTON, Ky. (Dec. 21, 2026) — In a relatively short period of time, artificial intelligence has begun to reshape the way people work, learn,...</description>
     </item>
   </channel>
 </rss>
