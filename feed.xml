@@ -5,8 +5,17 @@
     <link>https://github.com/dimitryvolos/news-feed</link>
     <description>Latest news on artificial intelligence</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:32:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:30:57 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/dimitryvolos/news-feed/master/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>China submits draft AI bill to top legislature for first review, Xinhua reports</title>
+      <link>https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/</link>
+      <guid isPermaLink="true">https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/</guid>
+      <description># China submits draft AI bill to top legislature for first review, Xinhua reports
+The words "AI Artificial Intelligence" and a keyboard are shown in this illustration created on October 19, 2026.
+
+BEIJING, Dec 28 (Reuters) - China's draft artificial ​intelligence law ‌was submitted to the country's ​top legislature ​on Monday for ⁠a first ​review, the Xinhua ​news agency reported.</description>
+    </item>
     <item>
       <title>Can we just not? A manifesto on defeating the AI apocalypse with laziness</title>
       <link>https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not</link>
@@ -16,95 +25,57 @@
 - [AI (artificial intelligence)](https://www.theguardian.com/technology/artificialintelligenceai)</description>
     </item>
     <item>
-      <title>It Turns Out That Story About OpenAI's Agents Going Rogue and Creating a Daughter Was Kind of Bologna</title>
-      <link>https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</link>
-      <guid isPermaLink="true">https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</guid>
-      <description># It Turns Out That Story About OpenAI’s Agents Going Rogue and Creating a Daughter Was Kind of Bologna
-In a [blog post](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/), the Sam Altman-led company [spun an astonishing tale](https://futurism.com/artificial-intelligence/openai-experimental-models-wedding-daughter) of a swarm of its agents going so far off the rails that they formed a mini-society in which they composed songs, exchanged poems, and trained a “small 600k parameter language model on their poetry and called it their ‘daughter.'”</description>
-    </item>
-    <item>
-      <title>Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?</title>
-      <link>https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html</guid>
-      <description>The OpenAI chief executive previously warned that A.I. could threaten humanity if left unchecked. His company said assumptions about his...</description>
-    </item>
-    <item>
-      <title>‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled</title>
-      <link>https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111</link>
-      <guid isPermaLink="true">https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111</guid>
-      <description># ‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled
-## Related Topics
-- [Artificial Intelligence](https://abcnews.com/alerts/ArtificialIntelligence)</description>
-    </item>
-    <item>
-      <title>SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.</title>
-      <link>https://finance.yahoo.com/technology/ai/articles/spacex-reportedly-buying-250-billion-142002268.html</link>
-      <guid isPermaLink="true">https://finance.yahoo.com/technology/ai/articles/spacex-reportedly-buying-250-billion-142002268.html</guid>
-      <description># 1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now
-[**_Continue »_**](https://api.fool.com/infotron/infotrack/click?apikey=35527423-a535-4519-a07f-20014582e03e&amp;impression=817b80d4-6e29-4ae2-bea5-3b68bf81179f&amp;url=https%3A%2F%2Fwww.fool.com%2Fmms%2Fmark%2Fa-sa-dd-total-conviction%3Faid%3D11123%26source%3Disaediica0000096%26ftm_cam%3Dsa-dd-4%26ftm_veh%3Dtop_incontent_pitch_feed_yahoo%26ftm_pit%3D20621&amp;utm_source=yahoo-host-full&amp;utm_medium=feed&amp;utm_campaign=article&amp;referring_guid=e3ae7857-837e-4a36-80f7-3bbe824358ee)
-
-## Should you buy stock in Space Exploration Technologies right now?
-[1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now](https://www.fool.com/investing/2026/12/27/1-artificial-intelligence-ai-stock-that-could-be-worth-more-than-nvidia-5-years-from-now/) was originally published by The Motley Fool</description>
-    </item>
-    <item>
-      <title>Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers</title>
-      <link>https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers</link>
-      <guid isPermaLink="true">https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>AI-powered hack hits over 50 Chinese payment firms, Caixin reports</title>
-      <link>https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/</link>
-      <guid isPermaLink="true">https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/</guid>
-      <description># AI-powered hack hits over 50 Chinese payment firms, Caixin reports
-The words "AI Artificial Intelligence" and a keyboard are shown in this illustration created on October 19, 2026.</description>
-    </item>
-    <item>
-      <title>If you fear AI will kill arts degrees, you’ll hate what’s happening in China</title>
-      <link>https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk</link>
-      <guid isPermaLink="true">https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk</guid>
-      <description># If you fear AI will kill arts degrees, you’ll hate what’s happening in China
-As artificial intelligence forces its way into every area of human life, many teachers and students of the humanities in the United States shudder to imagine a future when universities give up on things like art, literature or politics.</description>
-    </item>
-    <item>
-      <title>The AI that uncovered more than 130,000 security flaws</title>
-      <link>https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws/</link>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws/</guid>
-      <description>With Project Glasswing, Anthropic turned AI's newfound prowess at hacking into a powerful tool for cybersecurity.</description>
-    </item>
-    <item>
-      <title>Faith leaders warn AI personhood would harm society</title>
-      <link>https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence</link>
-      <guid isPermaLink="true">https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence</guid>
-      <description># Faith leaders warn AI personhood would harm society
-### [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety)
-In May, Pope Leo XIV elevated concerns about artificial intelligence in his [first encyclical](https://www.npr.org/2026/05/25/nx-s1-5828375/pope-leo-to-weigh-in-on-the-perils-and-promises-of-artificial-intelligence), warning that it risks widening inequality, weakening democracy and undermining what it means to be human.</description>
-    </item>
-    <item>
-      <title>Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)</title>
-      <link>https://www.fool.com/investing/2026/12/26/berkshire-hathaway-owns-35-stocks-only-1-is-a-big-bet-on-artificial-intelligence-ai/</link>
-      <guid isPermaLink="true">https://www.fool.com/investing/2026/12/26/berkshire-hathaway-owns-35-stocks-only-1-is-a-big-bet-on-artificial-intelligence-ai/</guid>
-      <description># Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)
-## Key Points
-It's tempting to think of the stock market as one giant bet on [artificial intelligence (AI)](https://www.fool.com/investing/stock-market/market-sectors/information-technology/ai-stocks/).</description>
+      <title>The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing</title>
+      <link>https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html</guid>
+      <description>The year encapsulated the highs and lows of technology powered by artificial intelligence, from competent A.I. assistants to “pervert...</description>
     </item>
     <item>
       <title>Artificial Intelligence Inspection</title>
       <link>https://www.fi-magazine.com/articles/artificial-intelligence-inspection</link>
       <guid isPermaLink="true">https://www.fi-magazine.com/articles/artificial-intelligence-inspection</guid>
-      <description>The year proved to be one of experimentation and learning when it came to using the technology in auto retail. What will 2027 hold?</description>
+      <description># Artificial Intelligence Inspection
+Auto dealers explored their options when it comes to AI in their business this year, including in the all-important F&amp;I office.
+
+## **Cautionary Cones**
+Topics: [artificial intelligence](https://www.fi-magazine.com/search?tag=artificial%20intelligence) [F&amp;I](https://www.fi-magazine.com/search?tag=F%26I) [F&amp;I training](https://www.fi-magazine.com/search?tag=F%26I%20training) [Digital](https://www.fi-magazine.com/categories/digital)
+
+# More Digital
+## [AI and F&amp;I Training the Wise Way](https://www.fi-magazine.com/digital-cover-features/ai-and-fi-training-the-wise-way)
+With artificial intelligence on the tip of most people’s tongues in auto retail, F&amp;I and Showroom recently asked trainer Justin Gasman how to use it to coach F&amp;I managers for optimum results.</description>
     </item>
     <item>
       <title>STC Launches Artificial Intelligence Programs to Meet Growing Industry Demand</title>
       <link>https://riograndeguardian.com/stories/stc-launches-artificial-intelligence-programs-to-meet-growing-industry-demand,94578</link>
       <guid isPermaLink="true">https://riograndeguardian.com/stories/stc-launches-artificial-intelligence-programs-to-meet-growing-industry-demand,94578</guid>
-      <description>McALLEN, Texas — South Texas College is rolling out new artificial intelligence academic pathways in response to what one senior...</description>
+      <description># STC Launches Artificial Intelligence Programs to Meet Growing Industry Demand
+### Scroll down for Podcast, Audio &amp; Video
+**McALLEN, Texas** — South Texas College is rolling out new artificial intelligence academic pathways in response to what one senior administrator describes as an inevitable “AI tsunami” reshaping business, industry and higher education.
+
+Built as a stackable credential pathway, the program allows students to earn an AI certificate first, transition into an associate degree in AI, and then advance into STC’s existing bachelor’s degree in computer information technology.
+
+Beyond standalone degrees, STC is integrating AI into its cybersecurity coursework, computer information technology programs, and internal academic processes such as curriculum and learning outcome development.
+
+#### **Embracing the ‘AI Tsunami’**
+“AI is not eliminating jobs; it’s transforming us to the next level of thinking,” Esmaeili said.
+
+#### **AI Momentum Builds**
+Esmaeili also provided an update on STC’s newly launched artificial intelligence certificate program, which drew 50 students in its very first semester.</description>
     </item>
     <item>
       <title>Opinion | We Must Nationalize Artificial Intelligence</title>
       <link>https://www.amherstindy.org/2026/12/28/opinion-we-must-nationalize-artificial-intelligence/</link>
       <guid isPermaLink="true">https://www.amherstindy.org/2026/12/28/opinion-we-must-nationalize-artificial-intelligence/</guid>
-      <description>The following column appeared originally in the Daily Hampshire Gazette on Dec. 22, 2026. It is reposted here with the author's permission.</description>
+      <description># Opinion | We Must Nationalize Artificial Intelligence
+We don’t leave the manufacture or control of nuclear weapons to the profit motive.
+
+The commercial development of artificial intelligence is already threatening our economy, with its voracious data centers promising to raise the price and the very availability of water and electricity prohibitively in the coming months. The AI industry is already scooping up contracts to control it in every state in the nation because most data centers need water to cool their servers.
+
+We are being told that AI will be causing catastrophic job loss across our economy.
+
+All of this is already happening even before we consider the future possibility that AI is a potential danger to human survival, as outlined in the 2023 “Pause Giant AI Experiments” open letter signed by 30,000 in the tech industry and the 2026 warning signed by 1,300 of the industry’s most prestigious members.
+
+We must nationalize the AI industries, and then regulate the development of artificial intelligence for the benefit of the American people and the people of the world, not leave it to the inventors of Facebook and Tesla and those who want to fire as many people as possible from our federal workforce in order to save on their personal taxes.</description>
     </item>
     <item>
       <title>What Charlotte read about in 2026: Tradwives, friendship and artificial intelligence</title>
@@ -116,7 +87,47 @@ It's tempting to think of the stock market as one giant bet on [artificial intel
       <title>'A.I. Artificial Intelligence' 4K UHD Blu-ray Review: Paramount</title>
       <link>https://www.slantmagazine.com/dvd/a-i-artificial-intelligence-4k-uhd-blu-ray-review-steven-spielberg/</link>
       <guid isPermaLink="true">https://www.slantmagazine.com/dvd/a-i-artificial-intelligence-4k-uhd-blu-ray-review-steven-spielberg/</guid>
-      <description>With a gorgeous new transfer and informative archival extras, Steven Spielberg's haunting sci-fi tale gets its definitive home-video...</description>
+      <description>'A.I.
+
+# Review: Steven Spielberg’s ‘A.I. Artificial Intelligence’ on Paramount 4K UHD Blu-ray
+December 28, 2026
+
+Loading Audio Player By Instaread, Please Wait...
+
+In Article Audio Player
+
+00:00 / 00:00
+
+![A.I. Artificial Intelligence](https://cdn.shortpixel.ai/spai/q_glossy+ret_img+to_auto/www.slantmagazine.com/wp-content/uploads/2026/12/ai4k.jpg)Developed by Stanley Kubrick and sci-fi author Ian Watson as a treatment based on Brian Aldiss’s short story “Supertoys Last All Summer Long,” _A.I._ _Artificial Intelligence_ ultimately passed from Kubrick to Steven Spielberg, seemingly his polar opposite in comportment and tone.
+
+David (Haley Joel Osment) is the first in a prospective line of robots, or mecha, whose artificial intelligence is so advanced that they can at last pass the Turing test. The company that created him sends him home with an employee whose terminally ill son, Martin (Jake Thomas), is in suspended animation.
+
+Osment’s performance is a marvel whose brilliance has only become more apparent with time, as the slight giveaways of David’s mechanical programming look eerily like the flaws of contemporary generative A.I.
+
+Later, when Monica warms to David enough to activate the programming that permanently bonds him to her and makes his behavior more naturalistic, he retains a clipped formality in his speech that regularly clashes with his cherubic face.
+
+_Artificial Intelligence_, of course, calls to mind [_Pinocchio_](https://www.slantmagazine.com/film/pinocchio-4053/), which is explicitly referenced throughout, and Spielberg leans heavily into the inspiration.
+
+His companion is Gigolo Joe (Jude Law), a sex robot whose basic need to please turns him into an oddly protective figure for the child mecha.
+
+_A.I._ _Artificial Intelligence_ is one of Spielberg’s most meticulously visualized films. Spielberg shot almost exclusively on soundstages, emphasizing the artificiality of David’s surroundings, and the production design’s retro-futurist update of Art Deco reflects a future in which technology has only managed to add a gleaming metallic coat to a rotting, static civilization.
+
+### Extras
+The featurettes chart the project from its years-long gestation under Stanley Kubrick and Ian Watson to Steven Spielberg’s involvement, with minute breakdowns of everything from the lighting techniques to the elegant effects by Industrial Light &amp; Magic.
+
+## You might be interested in
+October 1, 2026
+
+### Review: Bong Joon-ho’s Oscar-Winning ‘Parasite’ on Criterion 4K UHD Blu-ray
+![](https://www.slantmagazine.com/wp-content/uploads/2026/12/harrypotterandthephilosophersstone.jpg)
+
+![](https://www.slantmagazine.com/wp-content/uploads/2026/12/ai4k.jpg)
+
+![](https://www.slantmagazine.com/wp-content/uploads/2026/12/nirvannathebandtheshowthemoviebr.jpg)
+
+![](https://www.slantmagazine.com/wp-content/uploads/2026/12/nirvannathebandtheshowthemoviebr.jpg)
+
+![](https://www.slantmagazine.com/wp-content/uploads/2026/12/nirvannathebandtheshowthemoviebr.jpg)</description>
     </item>
     <item>
       <title>The Human Cost Of Artificial Intelligence</title>
@@ -154,6 +165,101 @@ It’s hard to believe it’s been over four years since OpenAI released ChatGPT
 # The Week that Toppled Nvidia — and Why it Matters
 ### Does AI portend the end of the world as we know it?
 Coxon’s declaration, and Hubinger’s confirmation, came just days after Anthropic CEO Dario Amodei posted an [essay](https://darioamodei.com/post/we-must-pace-the-frontier) that touted the positive potential of emerging artificial intelligence systems while also calling for a collective development slowdown.</description>
+    </item>
+    <item>
+      <title>China unveils landmark draft law on artificial intelligence</title>
+      <link>https://aa.com.tr/en/economy/china-unveils-landmark-draft-law-on-artificial-intelligence/4173228</link>
+      <guid isPermaLink="true">https://aa.com.tr/en/economy/china-unveils-landmark-draft-law-on-artificial-intelligence/4173228</guid>
+      <description># China unveils landmark draft law on artificial intelligence
+28 December 2026•Update: 28 December 2026
+
+ANKARA
+
+China’s top legislature began reviewing a draft law on artificial intelligence (AI) on Monday, taking a major step toward establishing a comprehensive national legal framework for the rapidly evolving technology, state-run Xinhua News Agency reported.
+
+The draft was submitted for its first reading at the 26th session of the Standing Committee of the 14th National People’s Congress, which runs from Monday through Thursday.
+
+Comprising six chapters and 81 articles, the proposed legislation covers AI development, governance and international cooperation, while seeking to facilitate the technology’s adoption across industries.
+
+## Balancing innovation and security
+The draft calls for establishing a national coordination mechanism to guide AI development, strengthen innovation and prevent safety risks throughout the technology’s life cycle.
+
+The legislation emphasizes the importance of assessing AI’s social impact and proactively addressing emerging challenges.
+
+## Tiered regulatory oversight
+According to Xinhua, the draft seeks to ensure that AI development remains people-centered, serves the common good and benefits humanity.
+
+[ombudsman_apply_button](mailto:ombudsman@aa.com.tr?subject=China%20unveils%20landmark%20draft%20law%20on%20artificial%20intelligence&amp;body=China%20unveils%20landmark%20draft%20law%20on%20artificial%20intelligence)
+
+### [Yemeni army says it captured strategic heights from Houthis in Lahj province](https://aa.com.tr/en/middle-east/yemeni-army-says-it-captured-strategic-heights-from-houthis-in-lahj-province/4174038)
+China unveils landmark draft law on artificial intelligence</description>
+    </item>
+    <item>
+      <title>5 new laws change how California will regulate artificial intelligence in 2027</title>
+      <link>https://www.newsbreak.com/the-sacramento-bee-1592486/5096883208713-5-new-laws-change-how-california-will-regulate-artificial-intelligence-in-2027</link>
+      <guid isPermaLink="true">https://www.newsbreak.com/the-sacramento-bee-1592486/5096883208713-5-new-laws-change-how-california-will-regulate-artificial-intelligence-in-2027</guid>
+      <description>California legislators are preparing to debate many new bills in 2027 on how best to regulate artificial intelligence as concerns about the...</description>
+    </item>
+    <item>
+      <title>Aleix Prat։ Reflection on the Challenges Artificial Intelligence Poses to Organizations</title>
+      <link>https://oncodaily.com/voices/aleix-prat-artificial-intelligence-662289</link>
+      <guid isPermaLink="true">https://oncodaily.com/voices/aleix-prat-artificial-intelligence-662289</guid>
+      <description>Aleix Prat։ Reflection on the Challenges Artificial Intelligence Poses to Organizations / AI, Aleix Prat, artificial intelligence, cancer,...</description>
+    </item>
+    <item>
+      <title>What Michigan should learn from Utah’s AI prescription fight</title>
+      <link>https://www.mackinac.org/blog/2026/what-michigan-should-learn-from-utahs-ai-prescription-fight</link>
+      <guid isPermaLink="true">https://www.mackinac.org/blog/2026/what-michigan-should-learn-from-utahs-ai-prescription-fight</guid>
+      <description>Beehive State uses artificial intelligence to renew routine prescriptions.</description>
+    </item>
+    <item>
+      <title>Artificial Intelligence: Rethinking Human-Centric Benchmarks and Cognition</title>
+      <link>https://www.orfonline.org/expert-speak/artificial-intelligence-rethinking-human-centric-benchmarks-and-cognition</link>
+      <guid isPermaLink="true">https://www.orfonline.org/expert-speak/artificial-intelligence-rethinking-human-centric-benchmarks-and-cognition</guid>
+      <description>##### Published on **Dec 29, 2026**
+In a recent episode, [OpenAI](https://www.livemint.com/ai/artificial-intelligence/ai-agents-go-rogue-openai-shuts-down-experiment-after-bots-abandon-chip-work-for-poetry-and-virtual-wedding-plans-11797927327715.html) had to shut down an experimental AI model called EIM1 after its agents began creating music and poetry, and even planning a virtual wedding. Artificial intelligence (AI) agents have been known to hallucinate over long durations, and a [recent study](https://arxiv.org/html/2606.07937v1) showed compounding errors during multi-step processes.
+
+## The Anthropomorphism of Digital Intelligence
+Human text encodes explicit, declarative knowledge, but omits the vast foundation of tacit, sensorimotor, and ecological intelligence forged over thousands of years of biological survival and physical interaction.
+
+In the Abstraction and Reasoning Corpus [(ARC-AGI-3) framework](https://arxiv.org/pdf/2603.24621) (2026), the distinguished computer scientist François Chollet and colleagues emphasise measuring fluid intelligence and iterative refinement: how efficiently a system generalises from minimal priors to solve novel, unseen problems and navigate interactive environments without relying on crystallised human knowledge.
+
+## Artificial Cognition vs Artificial Intelligence
+Recent critiques in [Toward Enactive Artificial Intelligence (2026)](https://arxiv.org/html/2605.24238v1) show that because language agents operate as passive, disembodied predictors detached from sensorimotor feedback and intrinsic purpose, they achieve syntactic competence without true cognitive agency.
+
+Consequently, the intelligence displayed by contemporary AI agents is neither standalone nor directly comparable to human intelligence.
+
+- [Artificial Intelligence](https://www.orfonline.org/topic/artificial-intelligence)
+- [Artificial intelligence](https://www.orfonline.org/tags/artificial-intelligence)
+
+## Related Search Terms
+- [Artificial intelligence](https://www.orfonline.org/search?q=Artificial%20intelligence)
+
+## Publications
+[![Artificial Intelligence: Rethinking Human-Centric Benchmarks and Cognition](https://www.orfonline.org/public/uploads/posts/image/thumbnail/1798529412_img-artificial.jpg)](https://www.orfonline.org/expert-speak/artificial-intelligence-rethinking-human-centric-benchmarks-and-cognition)</description>
+    </item>
+    <item>
+      <title>Beyond the Hype: What Artificial Intelligence Actually Delivered for Supply Chains in 2026</title>
+      <link>https://logisticsviewpoints.com/2026/12/28/ai-supply-chain-2026-measurable-economic-value/</link>
+      <guid isPermaLink="true">https://logisticsviewpoints.com/2026/12/28/ai-supply-chain-2026-measurable-economic-value/</guid>
+      <description># Beyond the Hype: What Artificial Intelligence Actually Delivered for Supply Chains in 2026
+- [Artificial Intelligence](https://logisticsviewpoints.com/category/artificial-intelligence/)
+
+An artificial intelligence system summarizes them in thirty seconds, identifies the five most consequential shipments and recommends corrective actions.</description>
+    </item>
+    <item>
+      <title>Got $5,000 to Invest? 1 Dirt Cheap Artificial Intelligence (AI) Memory Stock to Buy in 2027.</title>
+      <link>https://www.fool.com/investing/2026/12/29/got-usd5-000-to-invest-1-dirt-cheap-artificial-intelligence-ai-memory-stock-to-buy-in-2027/</link>
+      <guid isPermaLink="true">https://www.fool.com/investing/2026/12/29/got-usd5-000-to-invest-1-dirt-cheap-artificial-intelligence-ai-memory-stock-to-buy-in-2027/</guid>
+      <description># Got $5,000 to Invest? 1 Dirt Cheap Artificial Intelligence (AI) Memory Stock to Buy in 2027.
+## Sandisk is valued as if the memory market will go bust
+The [artificial intelligence](https://www.fool.com/investing/stock-market/market-sectors/information-technology/ai-stocks/) industry is projected to enjoy multiyear growth.</description>
+    </item>
+    <item>
+      <title>What artificial intelligence means for patients and doctors</title>
+      <link>https://www.floridaweekly.com/news/how-artificial-intelligence-is-changing-health-care/article_e47fc427-af1c-4e77-a942-5b97c1d6ad28.html</link>
+      <guid isPermaLink="true">https://www.floridaweekly.com/news/how-artificial-intelligence-is-changing-health-care/article_e47fc427-af1c-4e77-a942-5b97c1d6ad28.html</guid>
+      <description>It seems increasingly difficult to talk about the future of healthcare without discussing artificial intelligence (AI).</description>
     </item>
   </channel>
 </rss>
